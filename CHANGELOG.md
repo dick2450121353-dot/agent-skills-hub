@@ -1,0 +1,27 @@
+# Changelog
+
+## 2026-12-11 — 首版发布
+
+将既有 26 个自定义技能整合为 10 个主技能，全部并入主技能，无遗留辅助技能。
+
+### 主技能与合并来源
+
+| 主技能 | 合并来源技能 |
+| --- | --- |
+| 01 信息核实 | source-four-checks、verify_before_recommending |
+| 02 找信息与爬虫 | lightpanda-fetch、x-reader、last30days、dataset-selection |
+| 03 监控巡逻 | monitor-patterns、channel-patrol-sources |
+| 04 赚钱评估 | customer-validation、method-validity-check、free-tier-cost、project-radar |
+| 05 内容增长 | geo-article-writer、geo-doctor、seo-on-page、seo-title-optimization、seo-internal-linking |
+| 06 内容生产 | content-pipeline、service-product-template |
+| 07 节点与服务器 | client_server_compatibility、account_claim_execution |
+| 08 问题处理 | active-learning、autonomous-problem-solving、agent-state-diagnostics |
+| 09 自动化交付 | n8n-delivery |
+| 10 对话总结 | conversation-summary |
+
+### 整合处理
+
+- 每技能统一为"定位/触发场景/核心方法/检查清单/来源"五段结构。
+- 重复方法去重：如"核实"在四查法与推荐前核实中重叠部分合并为一条流水线；SEO 三件套的工具适配说明合并去除。
+- 脱敏：清除全部账号、密钥、UUID、订阅链接、具体服务器与个人标识；本地路径与环境专属工具名改为通用表述；具体服务个案改为类别示例。
+- 保留全部关键步骤、阈值与检查项（如验证两轮硬停、t 值 < 2 不成立、标题 40–55 字符、内链锚文本规则）。
