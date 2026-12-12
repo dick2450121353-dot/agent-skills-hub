@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — 技能雷达 05:20 轮整合
+
+- 02：新增 ParseHub 聚合解析备用面与公众号 cgiDataNew 第二取数面（item_show_type 分流、json5 清洗两处 JS 语法，离线实测通）；其 cookie/TLS 指纹/游客签名腿标注不用。
+- 06：新增爆款选题蒸馏法（横赛道+竖频道+听观众、中位数、选题带依据、先免费后付费报价）；新增视频技能分类路由法（662 技能 10 分类、SAFE/CAUTION 评级、渐进加载，二手快照引用前复核）。
+
 ## 2026-12-12 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 30 个，当天新增/改动 douyin-fetch、platform-fetch、memory-curator、verify_before_recommending；主技能 02/03/04/07/08 当天已由雷达轮次更新。
