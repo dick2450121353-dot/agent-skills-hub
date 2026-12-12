@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12 — 技能雷达 23:20 轮整合
+
+- 02：新增国内热榜统一 JSON 法（微博/抖音/小红书三榜一源、约 10 分钟刷新、引用前核新鲜度、标题过筛查门）。
+
 ## 2026-12-12 — 节点服务端屏蔽大陆域名/IP 学习整合（用户发帖核实）
 
 - 07：新增「服务端屏蔽大陆域名/IP 与客户端分流双保险」（mack-a/v2ray-agent 域名黑名单，AGPL-3.0 只提炼原理）：回源暴露原理、客户端国内直连+服务端 reject/blackhole 兜底双层分工、v2ray-agent 一键屏蔽实现（geosite:cn+geoip:cn、白名单置顶、自定义域名匹配预定义类别、geo 数据定时更新）、Xray 路由写法（domainStrategy IPIfNonMatch、规则顺序、sniffing 还原域名）、sing-box 写法（服务端 reject/旧版 block、客户端 direct、规则集远程更新）、纯转发实现无路由引擎时的自查要点、误伤与例外（海外服务国内落点、CDN anycast 误判、国内服务海外版、确需回源白名单、geo 数据源口径）、与 v2ray-agent 异同、上线回滚纪律。
