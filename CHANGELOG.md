@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-12 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 30 个，当天新增/改动 douyin-fetch、platform-fetch、memory-curator、verify_before_recommending；主技能 02/03/04/07/08 当天已由雷达轮次更新。
+- 02：并入平台链接读取矩阵（抖音/快手/B站/知乎 BugPk 与 yt-dlp 实测路线、小红书解析失效与登录态兜底、微博只解视频、公众号出口拦截路线序、TikTok/Reddit/IG 等国外路线、已实测走不通清单），合并来源补 parallel-scrapling/douyin-fetch/platform-fetch 入口指针；Scrapling 补渲染档出口代理失败已知坑。
+- 08：合并来源补 memory-curator 入口指针。
+- 候选/备用小节（保留功能+重评触发，不删除）：02 记 BugPk 新系统 Key、微博图文、头条/皮皮虾未实测接口、rsrc Reddit 归档腿、parse.shenzjd 自部署解析；06 记 machinas UGC 拆解卡法；08 记 TrumanBox 隔离浏览器盒（Mem0、Daming-OS 本体触发条件已有）；09 记 BrewPage 免费静态托管。
+- README 索引与 aux 状态同步：30 个本地技能全部映射进 10 主技能，aux 仍为空。
+
 ## 2026-12-12 — 技能雷达 23:20 轮整合
 
 - 02：新增国内热榜统一 JSON 法（微博/抖音/小红书三榜一源、约 10 分钟刷新、引用前核新鲜度、标题过筛查门）。
