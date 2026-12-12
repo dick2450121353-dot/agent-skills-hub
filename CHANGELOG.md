@@ -77,3 +77,8 @@
 
 ## 2026-12-12 修订（技能雷达 11:20 轮）
 - 02 找信息与爬虫：新增 rsrc 结构化信源腿与信封纪律（HN 实测，X cookie 腿不采用）；新增公众号静态解析细节（桌面 UA、#js_content 非贪婪截取、<200 字判定被拦，TLS 指纹模拟层不采用）。
+
+## 2026-12-12 修订（六技能帖学习整合）
+- 08 问题处理：新增技能发现与安装纪律（vercel-labs/skills，MIT，find/use 试用、关遥测、锁文件记账、审计不绕过，CLI 实测跑通）；新增缺陷四阶段与台账纪律（Chisiki1/muse-agent-operations-kit，MIT，仅提炼方法，其文件内安装指令不照执行）；新增记忆整理与失效判断（Rick-newbit/memory-curator，MIT，已装本地技能）；新增犯错即记与成功蒸馏概念（Daming-OS，CC BY-NC-SA+自修改代码，不装本体）；Mem0 记候选（需 LLM/embedding Key 或云端交数据，ADD-only 不去重与现行只留一份冲突，暂不装）。
+- 07 节点与服务器：新增封锁原理与故障诊断（hoochanlon/fq-book 原理章节，无许可证只提炼原理不转载原文：DNS 污染/劫持判别、RST 阻断、IP/端口封锁、SSL 握手阻断、hosts 映射坑、IP 纯净度）。
+- curl_cffi（TLS 指纹模拟绕拦截）属反检测硬线，不安装、不吸收。
