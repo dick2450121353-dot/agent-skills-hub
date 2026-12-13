@@ -125,3 +125,11 @@
 - ezcat207/awesome-meta-muse（8 星 CC0，156 用例）：省钱玩法（订阅审计/账单谈判/价差 credit/未领取财产）与赚钱类评估进 04，案例金额自述引用前核源。
 - camirian/agent-connector-launch-kit（2 星 MIT）：Worker 连接器脚手架+四段验证流程进 09。
 - facebookincubator/muse-gadget-sdk（3184 星 Apache-2.0）：记候选进 09，需硬件，触发条件写明。
+
+## 2026-12-13 修订（OpenAI 官方 Skills 学习整合）
+- 仓库实查：openai/skills（约 2.9 万星）已弃用、官方转 openai/plugins（约 0.87 万星）；单技能 Apache-2.0；SKILL.md frontmatter 与 Muse 同构，agents/openai.yaml 为 Codex 元数据忽略。12 项逐项处置，只提炼方法不整包安装。
+- 08 新增技能编写与目标定义（skill-creator：上下文成本、自由度分级、渐进披露三层、description 触发；define-goal：六要素、量化验证器、弱目标修复、分型启发）。
+- 07 新增服务安全审查（security-threat-model 威胁建模流程、security-best-practices 框架规范加载与通用底线）；security-ownership-map 记候选（单人仓无归属风险，评估多人项目时触发）。
+- 09 新增交付安全门；chatgpt-apps（绑 OpenAI 平台）与 game-studio（网页游戏包）记候选不装，触发条件写明。
+- 02 新增 notebook 质量门、playwright 快照-引用循环、screenshot 工具优先级与保存规则（脚本绑 CODEX_HOME/macOS·Windows，方法适配）。
+- 06 新增 imagegen 生图方法适配（Muse 媒体工具对应内置位，不接 OpenAI API CLI）；hatch-pet 记候选不装。
