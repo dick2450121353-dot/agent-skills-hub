@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 — 50 网站清单合法部分整合（用户发帖核实）
+
+- 02：新增免费工具站速查（alternativeto、archive.org/archive.ph、gutenberg、openculture、wolframalpha、photopea、squoosh、carbon/ray.so、haveibeenpwned、virustotal、similarsites、connectedpapers、semanticscholar、scispace、explainshell、regex101、jsonformatter、downdetector、tineye、fast.com、smallpdf/ilovepdf），按场景选站并标注隐私边界（敏感文件/JSON 不上传第三方）；盗版/绕付费墙/临时邮箱类跳过不收录。
+
 ## 2026-12-13 — 小红书虚拟商品指南整合（用户发帖核实）
 
 - 04：新增小红书虚拟商品小节（个人售卖 vs 个人店铺门槛、搜索成交特点、选品与自动发货；案例 2278 单为作者自述未独立验证，收益不确定、需真人实名运营、α 不代运营账号）。
