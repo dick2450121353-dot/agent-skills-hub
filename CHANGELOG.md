@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 — 技能雷达 11:20 轮整合
+
+- 04：新增 FDE 交付法（CRAZY 五步客户链+七步答题法，源 priyankavergadia/fde-cookbook 无许可证只提炼方法、含付费课推广码已标注；真调用套服务样例逐项产出决策）。Daily_Digest_for_OpenClaw（92 源 RSS 摘要、暂停维护、无许可证）与 wxgzh（Markdown→公众号草稿箱，需认证公众号 AppID/AppSecret+IP 白名单）记候选未整合。
+
 ## 2026-12-13 — LibreGet 核实记候选（用户发帖核实）
 
 - 02/06：OpenSelena/libreget（7,898 星、GPL-3.0、Tauri+Rust+Svelte）记候选——yt-dlp+gallery-dl+FFmpeg 的 GUI 封装（批量队列、Whisper 转写、158 工具、MCP），与现有下载路线高度重叠、桌面应用不适合无头环境、扩展转发 cookie 腿不用；触发条件为批量素材下载或字幕提取需求出现时试装验收。
