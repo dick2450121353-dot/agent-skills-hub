@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 — 技能雷达 17:20 轮整合
+
+- 08：新增确定性护栏法（零 token 脚本硬拦、大文件 AST 骨架、MCP 工具面折叠、不可见 Unicode Tag 技能扫描、多 Agent 写锁、slop 门，源 mikaozhao-dot/hardfence MIT，demo 实测通；curl|sh 安装红旗点名只走克隆手动）。
+- 06：新增竖屏视频 QA 门与风格路由（自动查分辨率/响度/冻结/黑帧+接触表，人工查安全区/字幕/尾帧，源 satyaxbt/reel-skills MIT，qa 脚本合成视频实测通）。
+- 候选未整合：AgriciDaniel/prompting-master-brain（提示词知识库脚手架，lint 实测通，与现有记忆/知识组织法重叠）；V2EX menshen 本地 AI 网关、Mearl 复用 Chrome 登录态调试（国内参考级，与模型轮换/Chrome 扩展路线重叠，未实测）。
+
 ## 2026-12-13 — 技能雷达 11:20 轮整合
 
 - 04：新增 FDE 交付法（CRAZY 五步客户链+七步答题法，源 priyankavergadia/fde-cookbook 无许可证只提炼方法、含付费课推广码已标注；真调用套服务样例逐项产出决策）。Daily_Digest_for_OpenClaw（92 源 RSS 摘要、暂停维护、无许可证）与 wxgzh（Markdown→公众号草稿箱，需认证公众号 AppID/AppSecret+IP 白名单）记候选未整合。
@@ -162,3 +168,9 @@
 
 ## 2026-12-13 修订（Muse4AI 核实）
 - 08/09：andrew-babo/muse4ai 2,592 星 MIT，Muse 账号变 AI 员工+MCP/REST/CLI 程序化派活，与双 Agent 手动派活重叠、增量在接口与档案迁移；非官方/条款自负/staff Key 风险记明，候选不装，触发=常开电脑+批量程序化派活需求时单账号试装。
+
+## 2026-12-13 修订（社交账号运营调研）
+- 05 新增社交账号运营打法：养号节奏、防封、选题支柱、70/30互动、Bluesky/Dev.to/Reddit/X平台差异、邀请转化≤10%、周复盘。
+
+## 2026-12-13 修订（账号风格案例库）
+- 05 新增八、账号风格案例库：资讯速报/技能实测/优惠邀请/个人IP/AI透明/社区参与/图文收藏七种风格的钩子结构语气配图链接打法+账号分工表+文案自检。
