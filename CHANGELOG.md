@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 — LibreGet 核实记候选（用户发帖核实）
+
+- 02/06：OpenSelena/libreget（7,898 星、GPL-3.0、Tauri+Rust+Svelte）记候选——yt-dlp+gallery-dl+FFmpeg 的 GUI 封装（批量队列、Whisper 转写、158 工具、MCP），与现有下载路线高度重叠、桌面应用不适合无头环境、扩展转发 cookie 腿不用；触发条件为批量素材下载或字幕提取需求出现时试装验收。
+
 ## 2026-12-13 — 50 网站清单合法部分整合（用户发帖核实）
 
 - 02：新增免费工具站速查（alternativeto、archive.org/archive.ph、gutenberg、openculture、wolframalpha、photopea、squoosh、carbon/ray.so、haveibeenpwned、virustotal、similarsites、connectedpapers、semanticscholar、scispace、explainshell、regex101、jsonformatter、downdetector、tineye、fast.com、smallpdf/ilovepdf），按场景选站并标注隐私边界（敏感文件/JSON 不上传第三方）；盗版/绕付费墙/临时邮箱类跳过不收录。
