@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 30 个，全部映射进 10 主技能（合并来源指针齐全，aux 仍为空）；当天改动的本地技能（service-product-template、agent-state-diagnostics、platform-fetch、content-pipeline、geo-doctor）对应主技能 04/08/02/06/05 已同步更新，无未合并项。
+- 当天新增方法已随各轮整合入对应主技能：雷达四轮（02 参数对照验证/ParseHub 备用面、04 FDE 交付法、05 中文 AI 引擎信源数据集、06 爆款选题蒸馏/视频技能路由/竖屏 QA 门/五闸门状态机、08 确定性护栏法）及用户发帖核实整合（01 平台去水分与账单入口、02 免费工具站速查/深度检索三件套候选、03 到期总管、04 佣金台账/小红书虚拟商品、05 社交运营/风格案例库/多账号系统、06 MoneyPrinterTurbo 候选、07 服务安全审查、08 技能编写与目标定义、09 连接器脚手架/交付安全门）。
+- 候选/备用保留（功能+重评触发，不删除）：02 LibreGet/深度检索三件套/Muse 生态工具、03 无连接器到期项、06 UGC 拆解卡/hatch-pet/MoneyPrinterTurbo、07 security-ownership-map、08 Mem0/DeerFlow/Muse4AI、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：全库无账号、密钥、个人标识；本地与远端逐文件一致后补本条记账推送。
+
 ## 2026-12-13 — 技能雷达 23:20 轮整合
 
 - 02：新增参数变更对照验证与接口漂移分诊（换参数重叠率 ≥85% 判假成功、401/漂移分诊、inspect→probe→patch→verify，源 warmsum/web2cli MIT，HN 公开 API 实测通；其 cookie 落盘/签名桥不用）。
