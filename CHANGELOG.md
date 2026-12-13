@@ -156,3 +156,6 @@
 
 ## 2026-12-13 修订（DeerFlow 核实）
 - 08/09：bytedance/deer-flow 86,402 星 MIT，LangGraph 子Agent/沙盒/技能底座，Docker+自备模型Key，记候选不装，触发=真VPS+免费模型Key评估第三Agent。
+
+## 2026-12-13 修订（深度检索三件套核实）
+- 02：Tavily（2,518 星 MIT，免费 1,000 credits/月不绑卡需 Key）/Playwright MCP（40,964 星 Apache-2.0，免费无 Key）/Firecrawl（8,055 星 MIT，免费 1,000 credits/月不绑卡需 Key）串联打法与重叠分析记候选，触发条件写明，未注册未装。
