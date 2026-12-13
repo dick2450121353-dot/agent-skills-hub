@@ -119,3 +119,9 @@
 - 03 新增到期总管法（证件/订阅/优惠券/信用卡还款台账+分级提醒、自动续费大扫除）；京东保价/12306 等无连接器条目记候选触发条件，不索要 Cookie。
 - 04 新增佣金日报与应收台账（推广佣金汇总、报价单拼装、催款台账、汇率到价提醒）。
 - 01 新增平台内容去水分与账单邮件入口（小红书/知乎/微博/雪球判读、二手卖家核查、历史低价对照、支付宝/淘宝账单邮件对账、分期真年化、合同数字核对、价保盯守）。
+
+## 2026-12-13 修订（Muse 生态四仓学习整合）
+- cszach/awesome-muse（42 星 CC0）：候选工具进 02（Ship with Muse/Musecases/dowser/muse-local-gateway/burner/wechat-ilink-bridge/muse-discord/PIL/涂鸦），任务四要素与安全事件清单进 08；逆向 shim 类不用。
+- ezcat207/awesome-meta-muse（8 星 CC0，156 用例）：省钱玩法（订阅审计/账单谈判/价差 credit/未领取财产）与赚钱类评估进 04，案例金额自述引用前核源。
+- camirian/agent-connector-launch-kit（2 星 MIT）：Worker 连接器脚手架+四段验证流程进 09。
+- facebookincubator/muse-gadget-sdk（3184 星 Apache-2.0）：记候选进 09，需硬件，触发条件写明。
