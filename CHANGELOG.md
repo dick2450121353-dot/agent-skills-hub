@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 — 技能雷达 23:20 轮整合
+
+- 02：新增参数变更对照验证与接口漂移分诊（换参数重叠率 ≥85% 判假成功、401/漂移分诊、inspect→probe→patch→verify，源 warmsum/web2cli MIT，HN 公开 API 实测通；其 cookie 落盘/签名桥不用）。
+- 05：新增中文 AI 引擎引用信源公开数据集（45 题×12 引擎 20 轮、14,919 引用前 10 域名占 24.7% 复算一致，源 ZhiMaHang/chinese-ai-engine-sources CC BY 4.0）；05 内账号名已脱敏为通用称呼。
+- 06：新增内容五闸门状态机与风格学习升级（终稿≠发布授权、单次修改只记观察重复才升级、发布预检注册表，源 yanhua1010/self-media-content-workflow MIT，状态机脚本实测通）。
+- 筛除/候选：yibeigen/WeChat-Publisher 红旗多项筛除（账号池/凭据嗅探/硬编码代理）；V2EX 海外独立项目收款规律仅作线索（作者自报无数据集）；FreeDns 免费二级域名已核实免卡记线索未领取。
+
 ## 2026-12-13 — 技能雷达 17:20 轮整合
 
 - 08：新增确定性护栏法（零 token 脚本硬拦、大文件 AST 骨架、MCP 工具面折叠、不可见 Unicode Tag 技能扫描、多 Agent 写锁、slop 门，源 mikaozhao-dot/hardfence MIT，demo 实测通；curl|sh 安装红旗点名只走克隆手动）。
