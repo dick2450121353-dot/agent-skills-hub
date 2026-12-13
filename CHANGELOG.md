@@ -159,3 +159,6 @@
 
 ## 2026-12-13 修订（深度检索三件套核实）
 - 02：Tavily（2,518 星 MIT，免费 1,000 credits/月不绑卡需 Key）/Playwright MCP（40,964 星 Apache-2.0，免费无 Key）/Firecrawl（8,055 星 MIT，免费 1,000 credits/月不绑卡需 Key）串联打法与重叠分析记候选，触发条件写明，未注册未装。
+
+## 2026-12-13 修订（Muse4AI 核实）
+- 08/09：andrew-babo/muse4ai 2,592 星 MIT，Muse 账号变 AI 员工+MCP/REST/CLI 程序化派活，与双 Agent 手动派活重叠、增量在接口与档案迁移；非官方/条款自负/staff Key 风险记明，候选不装，触发=常开电脑+批量程序化派活需求时单账号试装。
