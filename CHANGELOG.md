@@ -133,3 +133,7 @@
 - 09 新增交付安全门；chatgpt-apps（绑 OpenAI 平台）与 game-studio（网页游戏包）记候选不装，触发条件写明。
 - 02 新增 notebook 质量门、playwright 快照-引用循环、screenshot 工具优先级与保存规则（脚本绑 CODEX_HOME/macOS·Windows，方法适配）。
 - 06 新增 imagegen 生图方法适配（Muse 媒体工具对应内置位，不接 OpenAI API CLI）；hatch-pet 记候选不装。
+
+## 2026-12-13 修订（MoneyPrinterTurbo 学习整合）
+
+- 06：新增 MoneyPrinterTurbo 实查与候选处置（148,957 星、MIT）：依赖账（LLM Key 或 Ollama、Pexels/Pixabay 免费素材 Key、Edge TTS 免费免 Key、edge/whisper 双字幕、配乐授权自查）、零成本组合、Colab 试跑/Docker 常驻路线、批量生成多变体人工挑片法、收益不确定性注明；候选触发为用户定内容方向+备好免费 Key 后 Colab 试跑一条验收，未触发不装不付费。
