@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 — 技能雷达 05:20 轮整合
+
+- 01：新增 Agent 配置文件红旗扫描（SessionStart hooks、alwaysApply 规则要求跑命令、.github 大体积 JS 加载器/不明自有 Action 索要 token、伪造提交日期看 push 时间；源 AI Hulud 报告，报告方卖扫描器冲突已标注，IOC 独立复核；真调用扫本地三目录零命中、合成样本正对照全中）。
+- 候选未整合：HyunSeob/droidpod（备用安卓机变远程 MCP，MIT，早期仅一台设备实测、无备用机未实测）；CharlesPikachu/videodl（多平台视频解析，PolyForm 非商用许可+代理赞助，与现有下载路线重叠）；zhouxiaoka/autoclip（本地 AI 切片桌面应用 MIT，与内容流水线重叠、无头环境不合）。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 24 条人工复核无新的免卡可领 VPS/云/域名/AI 额度；FreeDns 限时兑换码帖为已报服务的先到先得码，未领取。
+
 ## 2026-12-13 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 30 个，全部映射进 10 主技能（合并来源指针齐全，aux 仍为空）；当天改动的本地技能（service-product-template、agent-state-diagnostics、platform-fetch、content-pipeline、geo-doctor）对应主技能 04/08/02/06/05 已同步更新，无未合并项。
