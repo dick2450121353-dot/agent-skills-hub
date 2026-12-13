@@ -153,3 +153,6 @@
 ## 2026-12-13 修订（MoneyPrinterTurbo 学习整合）
 
 - 06：新增 MoneyPrinterTurbo 实查与候选处置（148,957 星、MIT）：依赖账（LLM Key 或 Ollama、Pexels/Pixabay 免费素材 Key、Edge TTS 免费免 Key、edge/whisper 双字幕、配乐授权自查）、零成本组合、Colab 试跑/Docker 常驻路线、批量生成多变体人工挑片法、收益不确定性注明；候选触发为用户定内容方向+备好免费 Key 后 Colab 试跑一条验收，未触发不装不付费。
+
+## 2026-12-13 修订（DeerFlow 核实）
+- 08/09：bytedance/deer-flow 86,402 星 MIT，LangGraph 子Agent/沙盒/技能底座，Docker+自备模型Key，记候选不装，触发=真VPS+免费模型Key评估第三Agent。
