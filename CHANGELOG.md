@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — 技能雷达 05:20 轮整合
+
+- 08：新增 Brain-Hands 分包护栏分级（护栏五档写场景门槛、上下文税账、状态私有化、熔断预算账、一句话回执；源 JazzuLu/agent-offload MIT，curl|bash 红旗点名，仓库代码未运行、方法自写检查器验证 5/5，不整包安装）。
+- 候选未整合：PopostAI/popost（爆款复刻 Post-to-code，与内容流水线重叠，生成依赖托管模型/API Key+npm 后台自动更新，无真实调用）；Janusilver/multiplatform-downloader（PolyForm 非商用+Cookie 导出必需+curl_cffi+Windows GUI，不采用）。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 25 条人工复核：交易/促销/抽奖/限免/资讯噪声剔除；SysLock 免费监控档（$0/5 台 beta）仅论坛帖标题、官网未核实记线索未领取；无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-14 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 31 个（较昨日 +1），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、parallel-scrapling、platform-fetch、content-pipeline）对应主技能 01/02/06 已同步，无未合并项。
