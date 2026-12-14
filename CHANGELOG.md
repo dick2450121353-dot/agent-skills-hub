@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-14 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 31 个（较昨日 +1），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、parallel-scrapling、platform-fetch、content-pipeline）对应主技能 01/02/06 已同步，无未合并项。
+- 08：并入新增本地技能 learn_before_building（先学再做与交互契约：先学材料/复述契约/界面可点击决策/多平台账号清单纪律/对契约验收），合并来源补入口指针；其界面与账号运营细节与 05/06 既有小节互为补充、方法只留一份。
+- 当天新增方法已随各轮整合入对应主技能：雷达四轮（01 Agent 配置红旗扫描、02 免 Key 后端解析腿/技能目录安全扫描、06 竖屏短片纪律/多平台草稿隔离与发前预检）及学习整合（02/06 LibreGet 无头 CLI 实测与 Cobalt 素材下载、06 前端/UI 工程纪律/better-ui/视频提示词闭环、07 封锁诊断升级、08 工程验证门/会话重锚与交接交付对抗审查/MEIS 进化层/Mem0 中文模型与去重层优化、09 交付上线门）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/Muse 生态工具/解析备用腿、06 UGC 拆解卡/hatch-pet/MoneyPrinterTurbo/LibreGet GUI 与 Whisper、07 security-ownership-map/WireGuard 备用、08 Mem0（中文优化后仍候选）/DeerFlow/Muse4AI/TrumanBox、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio；候选未整合项（media-parser、droidpod、videodl、autoclip、daihuo-fanpai、gzh-article-pipeline）处置与触发见各轮条目。
+- 脱敏复查：全库无账号、密钥、个人标识；攒批一次推送今日改动文件。
+
 ## 2026-12-14 — 技能雷达 23:20 轮整合
 
 - 06：新增多平台草稿隔离与发前预检校准（草稿停发布前+最终按钮守卫未启用不报 READY、单平台 blocker 只冻结该平台、恢复先查真页面再复用/修复/重传、预检命中带来源与置信上限且 AI 不解除 hard_block、发后审核/分发/内容三轴登记与校准冻结；源 oil-oil/video-publisher-skill 与 oil-oil/xhs-check 均 MIT，后者 preflight 本机实测良性 PASS/站外交易 BLOCK，前者方法独立检查器验证隔离与守卫逻辑，均不整包安装）。
