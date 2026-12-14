@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 — 技能雷达 23:20 轮整合
+
+- 06：新增多平台草稿隔离与发前预检校准（草稿停发布前+最终按钮守卫未启用不报 READY、单平台 blocker 只冻结该平台、恢复先查真页面再复用/修复/重传、预检命中带来源与置信上限且 AI 不解除 hard_block、发后审核/分发/内容三轴登记与校准冻结；源 oil-oil/video-publisher-skill 与 oil-oil/xhs-check 均 MIT，后者 preflight 本机实测良性 PASS/站外交易 BLOCK，前者方法独立检查器验证隔离与守卫逻辑，均不整包安装）。
+- 候选未整合：lukaizj/gzh-article-pipeline（MIT 95 星，公众号流水线与现有内容法重叠；RED FLAG curl|sh 与 irm|iex 一键安装、vendored X 搜索索取 authToken/ct0、复用 Chrome 登录态拉后台数据，未安装）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403），新增 26 条人工复核；GetIP 免费 IPv6 WireGuard 官网核实（100GB/peer/月、免卡、手动续期，台湾家宽说法官网未确认）记线索未领取（需注册账号）；其余交易/促销/资讯噪声剔除，无其他新的免卡可领 VPS/云/域名/AI 额度。
+
 ## 2026-12-14 — 技能雷达 17:20 轮整合
 
 - 06：新增代码驱动竖屏短片生产纪律（单数值源 layout 场景与检查器同读、用户批注变编号规则与 PASS/FAIL 检查、先测后看接触表、一建一判独立复核、四停点确认；源 WinkLore/cartoon-shorts-kit MIT，仓库代码未运行、方法用自写检查器独立验证好样本全 PASS/负对照正确 FAIL，不整包安装）。
