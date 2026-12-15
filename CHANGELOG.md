@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — 技能雷达 11:20 轮整合
+
+- 01：新增 SKILL.md 静态体检法（规则引官方原文+自定阈值明示 ourCall、四区检查、frontmatter 缺失封顶、每条规则只落一桶、note 不扣分；源 skillland-io/skill-validator MIT，HN 27 分；自写子集检查器扫本地 32 技能：7 缺 frontmatter、3 无触发语，正负对照正确，仓库代码未运行）。
+- 候选未整合：sunnyhuihui/jarvis（本地 Markdown 记忆+MCP 跨助手，与现有记忆系统重叠，53 星 fork0，无真实调用）；A7s-AI/a7s-builder（Cloudflare 全栈脚手架，赞助返佣链接重、fork 比 51% 异常，只作线索）；HN AgentJam（YC，agent 互通产品，无开源仓仅新闻线索）。
+- 免费资源腿：18 源 17 成功 1 失败（DeepFlood 403 已知），新增 37 条人工复核：出/收交易、成品号、抽奖、付费促销、资讯噪声全剔除；无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-15 — 技能雷达 05:20 轮整合
 
 - 08：新增 Brain-Hands 分包护栏分级（护栏五档写场景门槛、上下文税账、状态私有化、熔断预算账、一句话回执；源 JazzuLu/agent-offload MIT，curl|bash 红旗点名，仓库代码未运行、方法自写检查器验证 5/5，不整包安装）。
