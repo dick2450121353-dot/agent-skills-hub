@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-15 — 技能雷达 23:20 轮整合
+
+- 02：新增多源对冲调度与长文精读（single/hedged/fused 三档按额度选、1.2 秒对冲取消慢路、熔断只计真故障半开单探针、BM25 切块精读+章节目录+页面指纹校验；源 A3Boy/dsh-web-tools MIT，社媒登录态腿红旗隔离，仓库代码未运行、自写检查器验证）。
+- 04：新增评论证据链选题法（阶段闸门打回薄数据、角度带原文证据链无源标 speculative、缺口明说、竞品三层与角度 40/40/20；源 Zcv11/review-analysis-kit MIT，仓库代码未运行、自写检查器验证，作者实测量自报未复现）。
+- 08：新增上线审计两步裁决（自动干净不单独放行、覆盖率分母、READY 双查全覆盖门槛、状态机复核问句、探针基线 INCONCLUSIVE、只读默认；源 qianshuixia/ship-audit-skill MIT 当日新建，仓库代码未运行、自写检查器验证）。
+- 候选/筛除：facebookresearch/code-proof（Lean 证明无 bug，139 星，方法重且与现有验证门重叠记线索）；walidboulanouar/freefall 与 EschatiaLabs/localdive（Skydive 类语音屏控，当日新建高星，无对应桌面环境记线索）；liangdabiao/xianyu-assistant（闲鱼已登录浏览器辅助，登录态自动化边界筛除）；0xSero/obliterate-model（拒绝方向消融，硬线相邻筛除）。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 35 条人工复核：出/收交易、成品号求购、付费促销、抽奖、资讯噪声全剔除；FreeDns/DNSHE 为已报服务动态、GPT 额度帖未核实不报可领。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-15 — 技能雷达 17:20 轮整合
 
 - 06：新增小红书图文轮播法（分镜表单停点、配图三来源标注、20 母版可扩展守同一套设计、渲染检查器查溢出/字号/强调色/占位后人工对自查表；源 helloianneo/ian-xhs-carousel MIT 371 星，仓库代码未运行、自写检查器核实母版与自查表结构，不整包安装）。
