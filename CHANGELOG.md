@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-15 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 32 个（较昨日 +1），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、content-pipeline、platform-fetch、customer-validation、agent-state-diagnostics）对应主技能 01/06/02/04/08 已随雷达轮次同步。
+- 06：并入新增本地技能 reference_video_replication（参考视频只替换人物复刻：先锁原片建拉片表、标全背景分身、关键帧第 1/15 帧替换、角色资产卡防串、原音轨+自烧字幕、分段交付逐帧对表自查、工具撑不住换路线），合并来源与 README 索引补入口指针；与 06 既有六段式视频提示词/视频提示词闭环/竖屏 QA 门互为补充，方法只留一份。
+- 当天新增方法已随雷达四轮整合入对应主技能：05:20（08 Brain-Hands 分包护栏分级）、11:20（01 SKILL.md 静态体检法）、17:20（06 小红书图文轮播法、04 多方书面竞价采购法）、23:20（02 多源对冲调度与长文精读、04 评论证据链选题法、08 上线审计两步裁决）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/Muse 生态工具/解析备用腿、06 UGC 拆解卡/hatch-pet/MoneyPrinterTurbo/LibreGet GUI 与 Whisper、07 security-ownership-map/WireGuard 备用、08 Mem0/DeerFlow/Muse4AI/TrumanBox、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio；当天候选未整合项（PopostAI、Janusilver、sunnyhuihui、a7s-builder、KITEG21、code-proof、freefall/localdive 等）处置与触发见各轮条目。
+- 脱敏复查：全库无账号、密钥、个人标识；攒批一次推送今日整理改动文件。
+
 ## 2026-12-15 — 技能雷达 23:20 轮整合
 
 - 02：新增多源对冲调度与长文精读（single/hedged/fused 三档按额度选、1.2 秒对冲取消慢路、熔断只计真故障半开单探针、BM25 切块精读+章节目录+页面指纹校验；源 A3Boy/dsh-web-tools MIT，社媒登录态腿红旗隔离，仓库代码未运行、自写检查器验证）。
