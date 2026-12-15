@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — 技能雷达 05:20 轮整合
+
+- 02：新增公众号解析分型与搜狗发现、中文研究覆盖标注（display_type 先分型再取正文、is_valid 允许 article_sn 为空、付费标记只报不绕、组件转可读文字；搜狗微信发现两跳还原、blocked 显式回报不伪装 0 条、去重给原因、双键缓存；跨平台结果标来源档、热榜/公开搜索兜底不引用互动数字。源 huanjuedadehen/wechat-article-parser、xiaciyiding24/wechat-article-scraper、Jesseovo/last30days-skill-cn 均 MIT，登录 Cookie 腿红旗隔离，仓库代码未运行、自写检查器验证，搜狗腿本环境探针空体未实测通）。
+- 候选/筛除：mingzhizhiren/teeho（小红书笔记诊断，与既有发前预检重叠记线索）；yan9651688/yituo-hub-studio（公众号排版 AGPL，与内容生产重叠记线索）；coregold-usdt-vcc 重复仓（垃圾筛除）；HN Perplexity Browser in the Agent API（新闻线索）。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 21 条人工复核：出/收交易、AFF 推广、共享成品号、刷额度注册机帖全剔除；OpenRouter 新增免费模型 ScaleDown Toolcall Fast (free) 官网 API 核实定价 0（API 方向降级，只记不推进）。无新的免卡可领 VPS/云/域名，要卡清单无。free-for-dev 无新增。
+
 ## 2026-12-15 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 32 个（较昨日 +1），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、content-pipeline、platform-fetch、customer-validation、agent-state-diagnostics）对应主技能 01/06/02/04/08 已随雷达轮次同步。
