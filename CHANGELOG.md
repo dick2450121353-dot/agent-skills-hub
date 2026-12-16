@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17 — 技能雷达 05:20 轮整合
+
+- 07：新增免费 PaaS 悬崖阈值与休眠 VM 额度燃烧账（Cloady 官网 free-tier 文档实读：合计阈值超限整仓计费、月限 10GB/4 CPU 时/360GB·h、7 天无流量暂停、一人一份，第三方清单 200GB 口径与官网冲突以官网为准；Dedalus Machines Hobby 一次性 $20 免卡额度燃烧账 1c1g 约 334 小时、休眠不计、定位按需工人；awesome-free-ai-resources 638 条作第二发现源、领取前回官网复核）。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood/LowEndSpirit/NodeSeek 已知、free-for-dev 403），新增 17 条人工复核：交易/付费促销/资讯噪声剔除；NodeLoc 免费 VPS 补量帖为已知 NeoHeberg 服务动态（不重复领取）；Cloady 免卡免费档当场试领卡 Turnstile 两轮未建号、排队待换路线；Dedalus $20 额度未领取待复核准入。要卡清单无。
+- 候选/筛除：X 线无过 scout 门槛新帖（x-scraper-no-api 需自有浏览器登录态、与现有 x-reader 重叠记线索，auth_token 类技能红旗不采用）；GitHub 近 7 天星>10 多为已处理仓，平台常驻无新仓；HN Dedalus 外无新合格帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-16 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 34 个（较昨日 +2：x_post_fetch、learned-2026-12-16），全部映射进 10 主技能，aux 仍为空；当天雷达 05:20 轮已整合入 02。
