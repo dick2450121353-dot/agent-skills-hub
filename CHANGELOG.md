@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-18 — 技能雷达 05:20 轮整合
+
+- 08 新增文档标记纪律/收敛任务（project-blueprint 只借方法）与单目录桥/哈希前置写权限模型（Unlimited-Astra 只借方法）。
+- 02 新增截图文字置信标注（mosaic-lens 只借方法：同分留 □、校准先行、争议读法重打码比较）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 17 条人工复核：付费促销/抽奖/资讯噪声剔除，route64 wg 代理帖为 promo 未核实不报可领。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（xactions/Scweet auth_token 类红旗不采用，x-scraper-no-api 已知）；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格；HN/V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-17 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空（aux 索引计数由 32 更新为 34）；当天改动的本地技能（free-tier-cost、content-pipeline、platform-fetch、parallel-scrapling、learned-2026-12-16）对应主技能 07/06/02 已随雷达轮次同步，本轮补齐未合并项。
