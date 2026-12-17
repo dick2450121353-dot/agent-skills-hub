@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-17 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空（aux 索引计数由 32 更新为 34）；当天改动的本地技能（free-tier-cost、content-pipeline、platform-fetch、parallel-scrapling、learned-2026-12-16）对应主技能 07/06/02 已随雷达轮次同步，本轮补齐未合并项。
+- 06：并入 hyperframes HTML 确定性渲染候选（doctor/init 实测通、render 卡缓存目录权限策略未绕过，触发=视频恢复时私有缓存环境复测）；Popost 候选更新为实测口径（本地免费链路零积分跑通，注册赠送宣称 140、账本实际 30 算力，衔接段小段封顶试跑触发）。
+- 07：并入同邮箱加号别名不凑赠送份数教训（条款按滥用免费额度、未激活别名号不点验证）；awesome-free-cloud 记候选/备用第二发现源。
+- 当天雷达整合已入主技能：05:20（07 悬崖阈值/休眠额度燃烧账）、11:20（06 先测量后建模证据表）、17:20（02 收藏夹增量整理/先探后下）、23:20（02 抓取 SSRF 与公众号质检、06 SVG 图表模板）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
+## 2026-12-17 — 技能雷达 23:20 轮整合
+
+- 02 新增抓取 SSRF/不可信框定（pagehaul，只借安全层，其反检测层不采用）与公众号发布质检法（wechat-publisher，只借方法，凭证/登录腿隔离）。
+- 06 新增本地 SVG 图表模板渲染（svgdiagram，实测渲染通）。
+
 ## 2026-12-17 — 技能雷达 17:20 轮整合
 
 - 02：新增收藏夹增量整理与先探后下（可见页逐批读收藏不提 Cookie、停止条件与覆盖范围写明、同 ID 合并保留多来源、近似重复交用户判、增量合并新非空优先保留批注、CSV 公式注入防护；先 probe/dry-run 再按索引选下、配置校验通过才写失败不覆盖。源 KazumaSherlock/xiaohongshu-collection-organizer 无许可证只借方法、HiraHiraHiraHira/harvest GPL-3.0 三平台 cookie 腿红旗隔离整包不装，仓库代码未运行、自写检查器 5/5）。
@@ -289,7 +303,3 @@
 
 ## 2026-12-13 修订（多账号运营系统法）
 - 05 新增九、多账号运营系统法：学 OmniSocials（32星 MIT）/post2all（2星 MIT）/social-media-agent（MIT）方法，只学不注册不绑卡不授权第三方。母稿+平台适配多平台发（纠只发Dev.to）、target拆分单失败单独重试、账号能力表先查后写、内容日历+状态机、dry-run与审批、收件箱分级回复、按target数据复盘+标签归因、审计日志。
-
-## 2026-12-17 雷达 23:20
-- 02 新增抓取 SSRF/不可信框定（pagehaul，只借安全层）与公众号发布质检法（wechat-publisher，只借方法）。
-- 06 新增本地 SVG 图表模板渲染（svgdiagram，实测渲染通）。
