@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17 — 技能雷达 17:20 轮整合
+
+- 02：新增收藏夹增量整理与先探后下（可见页逐批读收藏不提 Cookie、停止条件与覆盖范围写明、同 ID 合并保留多来源、近似重复交用户判、增量合并新非空优先保留批注、CSV 公式注入防护；先 probe/dry-run 再按索引选下、配置校验通过才写失败不覆盖。源 KazumaSherlock/xiaohongshu-collection-organizer 无许可证只借方法、HiraHiraHiraHira/harvest GPL-3.0 三平台 cookie 腿红旗隔离整包不装，仓库代码未运行、自写检查器 5/5）。
+- 候选/筛除：nexu-io/opentv（Apache-2.0 短剧画布，付费模型依赖、与内容生产重叠记候选）；X 线无过 scout 门槛新帖（auth_token 类技能红旗不采用）；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格新仓；HN 无新合格帖（Dedalus 已处理）；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 27 条人工复核：交易/付费促销/抽奖/资讯噪声剔除，DeepSeek 额度反代帖与 1024proxy CDK 未核实不报可领。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-17 — 技能雷达 05:20 轮整合
 
 - 07：新增免费 PaaS 悬崖阈值与休眠 VM 额度燃烧账（Cloady 官网 free-tier 文档实读：合计阈值超限整仓计费、月限 10GB/4 CPU 时/360GB·h、7 天无流量暂停、一人一份，第三方清单 200GB 口径与官网冲突以官网为准；Dedalus Machines Hobby 一次性 $20 免卡额度燃烧账 1c1g 约 334 小时、休眠不计、定位按需工人；awesome-free-ai-resources 638 条作第二发现源、领取前回官网复核）。
