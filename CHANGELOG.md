@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-19 — 技能雷达 05:20 轮整合
+
+- 02 新增按 host 学通道与串帖四性校验（scraperx 只借方法：回退链按 host 跳过已知失败腿、串帖同会话/同作者 ID/时序/reply_to 四核；stealth/cookie/登录腿红旗隔离整包不装）。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知、free-for-dev 403 降级），新增 20 条 NodeLoc 人工复核：求助/资讯/抽奖/刷 token 自动注册帖全剔除隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（x-scraper-no-api/openscrape 已知）；GitHub 近 7 天多为已处理仓，web scraping/crawler/social fetch 为 0，free vps 无合格，平台常驻多为已知仓；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-18 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（agent-state-diagnostics、monitor-patterns、free-tier-cost、platform-fetch、content-pipeline）对应主技能 08/03/07/02/06 已随雷达轮次同步，本轮补齐未合并项。
