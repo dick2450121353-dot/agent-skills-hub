@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-18 — 技能雷达 23:20 轮整合
+
+- 02 新增 HTTP-first 无状态抓取（openscrape 只借方法：HTTP 先行、untrusted 标记、表单不取填值、inspect 预检、公网隧道不采用）。
+- 06 新增动效转场剖面检查（unparalleled-motion-design 只借方法）与单文件双端排版（markcard-studio Lite 只借方法，Pro 付费不买）。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 28 条人工复核：交易/付费促销/资讯噪声剔除；alwaysdata 被攻击帖为已知服务安全动态、Noxc/Yunamo 域名为已知服务动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-18 — 技能雷达 17:20 轮整合
 
 - 07 新增聚合羊毛站只作发现源纪律（softsky 只借方法：RSS 第三发现源、VIP 码不兑换、接码类目不碰、领取回官网核）。
