@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18 — 技能雷达 11:20 轮整合
+
+- 02 新增统一信封与退出码重试纪律（catbus 只借方法：能力先查、单 JSON 信封、hint 先行、RISK_CONTROL 立停、写操作确认门；登录态/签名腿红旗隔离整包不装）。
+- 03 新增库存端点点路径与跳变通知（free-vps-stock-watch 只借方法，并修正抓取失败误报补货缺陷为三态）。
+- 06 新增一页纸状态札（plain-sheet 只借方法：三状态札、颜色即语义、交付前测量+窄屏+截图）。
+- 免费资源腿：18 源 16 成功 2 失败（LowEndSpirit 429/NodeSeek 403 已知），新增 29 条人工复核：抽奖/交易/付费促销/资讯噪声剔除；zone.cf 免费二级域名线索（GitHub 6 个月或 Google 登录、自定义 NS、非 PSL、.cf 政策不稳，论坛 AFF 帖未领取）；Dify Sandbox 额度变更、MOSS 限时免费至 12-21 为额度动态（API 方向降级只记）。无新的免卡可领 VPS/云/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖；GitHub 近 7 天多为已处理仓，web scraping/crawler 无合格，free vps 多为 0 星空仓；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-18 — 技能雷达 05:20 轮整合
 
 - 08 新增文档标记纪律/收敛任务（project-blueprint 只借方法）与单目录桥/哈希前置写权限模型（Unlimited-Astra 只借方法）。
