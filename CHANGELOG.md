@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（agent-state-diagnostics、monitor-patterns、free-tier-cost、platform-fetch、content-pipeline）对应主技能 08/03/07/02/06 已随雷达轮次同步，本轮补齐未合并项。
+- 08：并入每日榜单 MCP 接入前实测验证（Plumbline：声明≠行为、版本漂移、诱饵凭证自验，隔离实测 lookup pass，付费运行时评审不接）；context-mode、gemini-skills 记候选/备用并写重评触发。
+- 当天雷达整合已入主技能：05:20（08 文档标记/单目录桥、02 截图文字置信标注）、11:20（02 统一信封退出码、03 库存点路径跳变通知、06 一页纸状态札）、17:20（07 聚合羊毛站发现源纪律、02 公开端点先行、06 表情表审批门）、23:20（02 HTTP-first 无状态抓取、06 动效转场剖面/单文件双端排版）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI/context-mode/gemini-skills、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
 ## 2026-12-18 — 技能雷达 23:20 轮整合
 
 - 02 新增 HTTP-first 无状态抓取（openscrape 只借方法：HTTP 先行、untrusted 标记、表单不取填值、inspect 预检、公网隧道不采用）。

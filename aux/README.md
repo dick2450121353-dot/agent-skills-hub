@@ -2,7 +2,7 @@
 
 尚未并入主技能的独立小技能放这里，各自保留原文件（脱敏后）。
 
-当前状态（2026-12-17 每日整理复核）：本地 34 个自定义技能已全部映射进 10 个主技能（首版 26 个 + parallel-scrapling、douyin-fetch、platform-fetch 并入 02，memory-curator、learn_before_building 并入 08，reference_video_replication 并入 06，x_post_fetch 并入 02，learned-2026-12-16 逐条拆入 02/06/07/08；本地技能保留入口指针），本目录暂无辅助技能。暂时用不上的功能不删除，移入对应主技能的候选/备用小节并写明重评触发条件。
+当前状态（2026-12-18 每日整理复核）：本地 34 个自定义技能已全部映射进 10 个主技能（首版 26 个 + parallel-scrapling、douyin-fetch、platform-fetch 并入 02，memory-curator、learn_before_building 并入 08，reference_video_replication 并入 06，x_post_fetch 并入 02，learned-2026-12-16 逐条拆入 02/06/07/08；本地技能保留入口指针），本目录暂无辅助技能。暂时用不上的功能不删除，移入对应主技能的候选/备用小节并写明重评触发条件。
 
 后续新增辅助技能时遵循：
 
