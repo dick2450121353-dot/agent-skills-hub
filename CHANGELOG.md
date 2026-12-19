@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-19 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（platform-fetch、free-tier-cost、content-pipeline、agent-state-diagnostics、geo-doctor、source-four-checks）对应主技能 02/07/06/08/05/01 已随雷达轮次同步，本轮补齐每日榜单未合并项。
+- 06：并入代码动效导演法（cinetic 只借方法：导演先于组件、双引擎同时间轴契约、草稿抽帧；Remotion 许可证另查，视频暂停记候选触发）。
+- 08：并入推送前独立审查与扫描器信任门（OpenQodex 隔离实测 --help 通、完整审查需登录/Key 不接；写的人不审自己、扫描器先 trust、无 Key 标注 scanner-only）；anarlog 本地会议笔记记候选/备用并写重评触发，orca/superpowers/plugins 重叠只记线索。
+- 当天雷达整合已入主技能：05:20（02 按 host 学通道/串帖四性校验）、11:20（02 FxTwitter 向上串帖、07 免费清单核查日期与绑卡四态、06 发布预检与一稿多发真改门）、17:20（06 秘书模式与上传前检查门、05 留存掉点复盘、08 就绪评分分母纪律）、23:20（05 AI 爬虫三分与审计扣分、01 确定性证据分级与引用存在性门）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/cinetic/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI/context-mode/gemini-skills/anarlog、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
 ## 2026-12-19 — 技能雷达 23:20 轮整合
 - 05 新增 AI 爬虫三分（检索/用户抓取/训练，挡训练不丢引用）与审计 ID 分档扣分、双分拆报、Impact÷Effort 快赢排序（Shopify-Theme-Audit-Skill MIT 只借方法，检查器实测）。
 - 01 新增确定性证据分级算术、引用存在性门、偏差清单按设计路由、无全文硬停（Paper-Review-And-Digest MIT 只借方法，检查器实测）。
