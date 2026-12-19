@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20 — 技能雷达 05:20 轮整合
+- 06 新增换角交接包与试片门（muse-swap 无许可证只借方法：segments≤1000字符/>4000停、timeline绝对帧、SHA256SUMS、试片通过复用余段）、架构图 JSON 权威源五格式同名（archlayers MIT：改版保留节点ID、draw.io手改不回流、输出防覆盖）、图文转视频预览门与分轨对齐（Cash-Article-2-Video MIT：15/20秒预览停等批准、分轨全从00:00、参考音频不进混音；付费合成音腿隔离）。自写检查器 3/3 PASS，整包均不装。
+- 免费资源腿：18 源 16 成功 1 失败 1 降级（LowEndSpirit 429 已知、free-for-dev 403 降级），新增 25 条人工复核：交易收号/邀请码套利/虚拟卡讨论/教育邮箱帖/资讯噪声剔除。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（muse-xkit 已知）；GitHub 近7天多为已处理仓，web scraping/crawler/free vps/wechat article/social fetch 为 0，平台常驻无新免登录读取工具；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-19 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（platform-fetch、free-tier-cost、content-pipeline、agent-state-diagnostics、geo-doctor、source-four-checks）对应主技能 02/07/06/08/05/01 已随雷达轮次同步，本轮补齐每日榜单未合并项。
