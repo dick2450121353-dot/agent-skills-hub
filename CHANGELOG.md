@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-19 — 技能雷达 17:20 轮整合
+
+- 06 新增秘书模式与上传前检查门（wechat-article-pipeline-skill 只借方法：口述主线只整理不外扩、检查五项、跳过仅同篇同版、风格改法≥2 篇才升级规则、复制失败写剪贴板前停；AppSecret/已登录浏览器腿红旗隔离）。
+- 05 新增留存掉点复盘与频道内异常值选题（youtube-agent-skill 只借方法：掉点对齐台词回流下一篇、异常值对频道自身中位数、发布须人点头；curl|tar/rm -rf/登录后台腿红旗隔离）。
+- 08 新增就绪评分分母纪律（agentrail 只借方法：emerging 不计分、未观察排除分母、分数标口径不可跨比、影子模式先行；隔离真调用两站 robots 不可达失败关闭）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 21 条人工复核：交易/求助/资讯/促销噪声剔除，1024proxy CDK 帖为已知未核实 promo 不报可领；OpenRouter 新免费模型 INTELLECT-4:free 官网 API 核实价 0（API 方向降级只记）。无新的免卡可领 VPS/云/域名，要卡清单无。free-for-dev 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（scraperx 已知、付费 API、auth_token 红旗类）；GitHub 近 7 天多为已处理仓，web scraping/crawler/social fetch 为 0，free vps 多为 0 星空仓/已知服务引流；HN 近 24h 无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-19 — 技能雷达 11:20 轮整合
 
 - 02 新增 FxTwitter 向上串帖（xpull 只借方法：免登录单帖 JSON 真调用成功、子→父同作者串帖上限 50、付费 Grok 腿隔离、无 SLA 作补位腿）。
