@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-19 — 技能雷达 11:20 轮整合
+
+- 02 新增 FxTwitter 向上串帖（xpull 只借方法：免登录单帖 JSON 真调用成功、子→父同作者串帖上限 50、付费 Grok 腿隔离、无 SLA 作补位腿）。
+- 07 新增免费清单核查日期与绑卡四态（awesome-free-cloud 只借方法：Card? No/No(application)/Check/Varies、试用≠免费档、可达≠未变，checker 真跑 15/16）。
+- 06 新增发布预检与一稿多发真改门（gzh-article-pipeline 只借方法：开工前配置预检、相似度双指标最大值≤0.60 检查器真跑；AppSecret 落盘/复用登录会话/install 三腿红旗隔离，eCPM 自述未核）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 20 条人工复核：交易/求助/资讯噪声剔除，localhost.cc 进 PSL 为已知服务动态，fj.kg/Zerexa 域名论坛帖未核实不报可领，Qwen/Kiro 额度动态只记。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（muse-xkit 已知、x-twitter-scraper 为付费 API 技能）；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格，平台常驻多为已知大仓；HN 近 24h 无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-19 — 技能雷达 05:20 轮整合
 
 - 02 新增按 host 学通道与串帖四性校验（scraperx 只借方法：回退链按 host 跳过已知失败腿、串帖同会话/同作者 ID/时序/reply_to 四核；stealth/cookie/登录腿红旗隔离整包不装）。
