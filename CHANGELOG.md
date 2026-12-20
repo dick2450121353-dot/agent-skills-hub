@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20 — 技能雷达 17:20 轮整合
+- 06 新增原文/总结/翻译三路分离与逐块读回验收（article2media MIT：原文改一字即失败、翻译查块数/数字、发布数据回流；复用浏览器 cookie 腿隔离）；02 新增抖音分享文案解析链与第三方后端隔离（douyin-parser MIT：SSR play_addr/images、CDN Referer 403、链接不发陌生后端）；08 新增抓包 MCP 最小授权与导出前核对（Mitmora MIT：只读+命名会话逐份授权、凭据不落盘、导出核截断）。自写检查器 PASS，整包均不装、仓库代码未运行。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 25 条人工复核：交易收号/付费促销/资讯噪声剔除；Zerexa 域名已知服务动态、免费体验卡帖未核实隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓，web scraping/crawler/free vps/social fetch 为 0；HN Algolia 断开走 Firebase 备份无合格新帖（SSHush 已知）；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-20 — 技能雷达 11:20 轮整合
 - 08 新增 Agent 会话状态四分与回放（patchbay MIT：needs-you 置顶、已停不装忙、每提示词一 run 回放）；01 新增评分≠胜率与演示数据标注（stock-research MIT：示例分示意、合成/真实分标、preview≠生产可用）；06 新增词级时间锁与最难镜头先行（animation-engine Apache-2.0：声音先锁画面跟词、联系表测量；付费合成音腿隔离）。自写检查器 3/3 PASS，整包均不装、仓库代码未运行。
 - 免费资源腿：18 源 16 成功 1 失败 1 降级（LowEndSpirit 429 已知、free-for-dev 403 降级），新增 24 条人工复核：交易/互助助力/资讯噪声剔除；DNSHE 助力升级永久域名为已知服务机制线索（论坛互助帖，非新可领）；Modal Starter $30 仅算力、模型 API 另计费为额度动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
