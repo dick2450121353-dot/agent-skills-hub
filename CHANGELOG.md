@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-20 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、parallel-scrapling、memory-curator、reference_video_replication、platform-fetch、agent-state-diagnostics、content-pipeline、free-tier-cost）中，雷达轮次已同步 01/02/06/07/08 对应小节，本轮补齐未合并三项。
+- 02：并入 RustXNG 本地元搜索（AGPL，隔离实测：冷启 0.104s、空载约 15.7MB、MCP 全通；standard/clean/full 三档与条款边界、作本地不限频搜索腿/429 兜底触发）。
+- 08：并入 knolo 知识包交接法（digest 指纹+回执、完整性≠真实性，本地打包校验实测通）与 hermes 自成长闭环法（有界记忆、冻结快照、后台复盘 nudge、curator 只归档不删、/learn 同题合并）。
+- 06：并入固定布景三图层抠图法（静态背景+中间人物视频+静态前台，抠图非抠视频、无遮罩羽化；人物尺寸先数字证明、锚点三方对比先行、整段一次生成、双层桌沿裁切与品红选择性去色、逐帧验收报数）。
+- 当天雷达整合已入主技能：05:20（06 换角交接包/架构图 JSON/图文转视频预览门）、11:20（08 会话状态四分、01 评分≠胜率、06 词级时间锁）、17:20（06 原文三路分离、02 抖音解析链、08 抓包 MCP 最小授权）、23:20（06 变体画布/公众号发布门、07 宣称与到账双栏账）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/cinetic/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI/context-mode/gemini-skills/anarlog、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识与本地路径（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
 ## 2026-12-20 — 技能雷达 23:20 轮整合
 - 06 新增变体画布评审与定点批注（html-canvas MIT：变体分组并排、采纳/弃用/保留三态、批注带路径+相对坐标、原文件不动）、公众号托管发布门与授权图纪律（wechat-official-account-ops-skill MIT：先只读核查、授权图逐张核许可证、AI 声明不隐藏、管理员扫码门不绕；扫码接管登录态腿隔离）；07 新增宣称与到账双栏账（verified-free-credits 数据 CC BY 4.0：宣称/到账分栏、状态四分过期保留、变更只记实见）。自写检查器 3/3 PASS，整包均不装、仓库代码未运行。
 - 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 39 条人工复核：交易收号/送号共享/资讯噪声剔除隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
