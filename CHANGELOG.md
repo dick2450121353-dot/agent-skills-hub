@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21 — 技能雷达 05:20 轮整合
+- 06 新增数据图 pooled/grouped 双面板与可追溯验收（iris MIT：合并与分组并排防符号反转误读、每例 prompt+源文件+可重复 check、颜色不单独编码）；08 新增设备自动化暖会话与基准口径拆分（box-adb：823× 为缓存对冷启动、实时约 18–83×，暖会话+UI 树节点定位+会话清理；仓库无源码、curl|sh 隔离）。自写检查器 PASS，整包均不装、仓库代码未运行。
+- 筛除：claude-defender 多账号防封/隔离套件（anti-ban 路线隔离不采用）；X 线无结果过 scout 门槛（已知 x-scraper-no-api 登录态、muse-xkit、scraperx）；GitHub 近7天 web scraping/crawler/social fetch/wechat article 为 0，free vps 仅游戏 bot 空壳，平台常驻无新免登录读取工具；HN 近24h 无 points≥20 合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 26 条人工复核：交易收机/付费促销/资讯噪声剔除；LiveTerminal 12 个月 FREE-TRIAL 按试用隔离、UlziX 免费送机已结束、DNSHE 已知服务动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-20 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、parallel-scrapling、memory-curator、reference_video_replication、platform-fetch、agent-state-diagnostics、content-pipeline、free-tier-cost）中，雷达轮次已同步 01/02/06/07/08 对应小节，本轮补齐未合并三项。
