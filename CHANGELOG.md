@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20 — 技能雷达 11:20 轮整合
+- 08 新增 Agent 会话状态四分与回放（patchbay MIT：needs-you 置顶、已停不装忙、每提示词一 run 回放）；01 新增评分≠胜率与演示数据标注（stock-research MIT：示例分示意、合成/真实分标、preview≠生产可用）；06 新增词级时间锁与最难镜头先行（animation-engine Apache-2.0：声音先锁画面跟词、联系表测量；付费合成音腿隔离）。自写检查器 3/3 PASS，整包均不装、仓库代码未运行。
+- 免费资源腿：18 源 16 成功 1 失败 1 降级（LowEndSpirit 429 已知、free-for-dev 403 降级），新增 24 条人工复核：交易/互助助力/资讯噪声剔除；DNSHE 助力升级永久域名为已知服务机制线索（论坛互助帖，非新可领）；Modal Starter $30 仅算力、模型 API 另计费为额度动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+- 候选/筛除：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓，web scraping/crawler/free vps/wechat article/social fetch 为 0，平台常驻无新免登录读取工具；HN 近24h patchbay 已深读、其余新闻线索；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-20 — 技能雷达 05:20 轮整合
 - 06 新增换角交接包与试片门（muse-swap 无许可证只借方法：segments≤1000字符/>4000停、timeline绝对帧、SHA256SUMS、试片通过复用余段）、架构图 JSON 权威源五格式同名（archlayers MIT：改版保留节点ID、draw.io手改不回流、输出防覆盖）、图文转视频预览门与分轨对齐（Cash-Article-2-Video MIT：15/20秒预览停等批准、分轨全从00:00、参考音频不进混音；付费合成音腿隔离）。自写检查器 3/3 PASS，整包均不装。
 - 免费资源腿：18 源 16 成功 1 失败 1 降级（LowEndSpirit 429 已知、free-for-dev 403 降级），新增 25 条人工复核：交易收号/邀请码套利/虚拟卡讨论/教育邮箱帖/资讯噪声剔除。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
