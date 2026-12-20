@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20 — 技能雷达 23:20 轮整合
+- 06 新增变体画布评审与定点批注（html-canvas MIT：变体分组并排、采纳/弃用/保留三态、批注带路径+相对坐标、原文件不动）、公众号托管发布门与授权图纪律（wechat-official-account-ops-skill MIT：先只读核查、授权图逐张核许可证、AI 声明不隐藏、管理员扫码门不绕；扫码接管登录态腿隔离）；07 新增宣称与到账双栏账（verified-free-credits 数据 CC BY 4.0：宣称/到账分栏、状态四分过期保留、变更只记实见）。自写检查器 3/3 PASS，整包均不装、仓库代码未运行。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 39 条人工复核：交易收号/送号共享/资讯噪声剔除隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无结果过 scout 门槛（厂商反检测代理技能隔离）；GitHub 近7天多为已处理仓，web scraping/crawler/free vps/social fetch 为 0，平台常驻公众号托管 skill 已深读、节点部署类隔离；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
 ## 2026-12-20 — 技能雷达 17:20 轮整合
 - 06 新增原文/总结/翻译三路分离与逐块读回验收（article2media MIT：原文改一字即失败、翻译查块数/数字、发布数据回流；复用浏览器 cookie 腿隔离）；02 新增抖音分享文案解析链与第三方后端隔离（douyin-parser MIT：SSR play_addr/images、CDN Referer 403、链接不发陌生后端）；08 新增抓包 MCP 最小授权与导出前核对（Mitmora MIT：只读+命名会话逐份授权、凭据不落盘、导出核截断）。自写检查器 PASS，整包均不装、仓库代码未运行。
 - 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 25 条人工复核：交易收号/付费促销/资讯噪声剔除；Zerexa 域名已知服务动态、免费体验卡帖未核实隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
