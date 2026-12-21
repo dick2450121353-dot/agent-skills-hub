@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-21 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 35 个（新增 muse-video-replica，其余与昨日持平），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（method-validity-check、source-four-checks、agent-state-diagnostics、platform-fetch、parallel-scrapling、geo-doctor、project-radar）中，雷达轮次已同步 01/02/05/06/08 对应小节，本轮补齐未合并三项。
+- 04：方法有效性检验并入对照探针（逐个消融 bootstrap 判可删、先查零运行成员、judge 须真人校准；改配置先 Propose–Probe–Compose 对照再组合）；项目雷达并入 AI 一手来源清单（smol.ai/The Batch/HF Papers/alphaXiv/arXiv/LMArena/Artificial Analysis 及交叉用法，社交帖只作线索）。
+- 06：并入 muse-video-replica（Muse 视频 1:1 复刻提示词包：适用/不适用边界、与 rea-video 分工、先量数再写词、坐标网格与真瑕疵、景别分流模板、时间轴真实秒数与负面清单全写、用前复核 720p/24fps 与 10 秒硬顶等边界）。
+- 当天雷达整合已入主技能：05:20（06 数据图双面板、08 设备暖会话）、11:20（02 收藏/评论优先整理、08 远程控制 MCP 安全模型）、17:20（01 技能仓模板农场识别、08 会话接力票据）、23:20（02 公众号熔断与整站原始/渲染对照、05 AI 爬虫模式二分与可逆 robots）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/cinetic/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI/context-mode/gemini-skills/anarlog、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识与本地路径（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
 ## 2026-12-21 — 技能雷达 23:20 轮整合
 - 02 新增公众号抓取熔断与缓存卫生（wechat-article-fetcher MIT：域名白名单+SSRF、缓存键剥追踪参数、拦截/空正文不入缓存、限流熔断只走缓存、第三方代理兜底默认关）、整站爬取原始/渲染对照（CrawlCraft MIT OR Apache-2.0：双份差分列「无渲染爬虫看不见」清单、守 robots、问题优先级）；05 新增 AI 爬虫模式二分与可逆 robots 改法（no-claude-crawlers MIT：token 三分逐项列、strict vs training-only、保留 Sitemap 可卸载 dry-run；curl|sh 隔离）。自写检查器 3/3 PASS，整包均不装、仓库代码未运行。
 - 筛除/线索：*-kit 模板农场批星数涨至整齐 337、fork 全 0（农场判据再实证）；X 线无结果过 scout 门槛，auth_token 登录态抓取类隔离；free vps 仅游戏 bot 与节点教程空壳；HN Algolia 断开、Firebase top40 无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
