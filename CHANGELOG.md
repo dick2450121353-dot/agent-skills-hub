@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21 — 技能雷达 17:20 轮整合
+- 01 新增技能仓模板农场识别（当日批量 *-kit 仓实测：新建数小时星数整齐 33–34、fork 全 0、README 模板话术只换主题词，判据命中≥3 星数不作证据不深读）；08 新增会话接力票据与内部备注隔离（AIChat MIT 138星fork26：60 秒一次性接力票据原子消费保留归因、internal_note 永不下发访客端、接管/交回状态机；配对码换永久令牌+热更新面未采用）。自写检查器 PASS，整包均不装、仓库代码未运行。
+- 筛除/线索：*-kit 农场批筛除、Yubikey-Agent 硬件小众记线索、PH AgentWeb/SEO MCP 无可领；X 线无结果过 scout 门槛；GitHub 近7天 crawler/social fetch/wechat article 为 0，free vps 仅游戏 bot 空壳，平台常驻无新免登录读取工具；HN agent 两帖新闻线索；V2EX/Dev.to 无合格新帖，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 43 条人工复核：交易收号/成品号/抽奖/资讯噪声剔除，Altare 已知已领、代理流量促销与 AFF 额度帖未核实隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-21 — 技能雷达 11:20 轮整合
 - 02 新增收藏/评论优先整理法（xiaohongshu-collection-organizer 无许可证只借方法：作者答疑/失败案例优先不只按赞、coverage 记可见/未展开/日期、疑似重复交用户不自动删、文字稿分型、增量快照旧批注不自动同步；红旗干净不提取 Cookie）；08 新增远程控制 MCP 安全模型（gemini-pc-mcp MIT：loopback 默认、15 分钟短命令牌+配对 PIN 限次、Host 白名单、管理面拒代理头、一键暂停/撤销/审计，明说不防 prompt injection）。自写检查器 PASS，整包均不装、仓库代码未运行。
 - 筛除/线索：pixel-barista 像素游戏合集小众记线索、obliterate-model 拒绝方向消融隔离不采用；X 线无结果过 scout 门槛（已知 x-scraper-no-api/scraperx/openscrape，登录态抓取类隔离）；GitHub 近7天 web scraping/crawler/social fetch/wechat article 为 0，free vps 仅游戏 bot 空壳；HN 近24h agent 两帖为新闻线索；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
