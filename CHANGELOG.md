@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21 — 技能雷达 11:20 轮整合
+- 02 新增收藏/评论优先整理法（xiaohongshu-collection-organizer 无许可证只借方法：作者答疑/失败案例优先不只按赞、coverage 记可见/未展开/日期、疑似重复交用户不自动删、文字稿分型、增量快照旧批注不自动同步；红旗干净不提取 Cookie）；08 新增远程控制 MCP 安全模型（gemini-pc-mcp MIT：loopback 默认、15 分钟短命令牌+配对 PIN 限次、Host 白名单、管理面拒代理头、一键暂停/撤销/审计，明说不防 prompt injection）。自写检查器 PASS，整包均不装、仓库代码未运行。
+- 筛除/线索：pixel-barista 像素游戏合集小众记线索、obliterate-model 拒绝方向消融隔离不采用；X 线无结果过 scout 门槛（已知 x-scraper-no-api/scraperx/openscrape，登录态抓取类隔离）；GitHub 近7天 web scraping/crawler/social fetch/wechat article 为 0，free vps 仅游戏 bot 空壳；HN 近24h agent 两帖为新闻线索；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 16 条人工复核：抽奖/成品号/红包/资讯噪声剔除隔离，已知服务免费节点帖与日区 Gemini 帖未核实不报可领。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-21 — 技能雷达 05:20 轮整合
 - 06 新增数据图 pooled/grouped 双面板与可追溯验收（iris MIT：合并与分组并排防符号反转误读、每例 prompt+源文件+可重复 check、颜色不单独编码）；08 新增设备自动化暖会话与基准口径拆分（box-adb：823× 为缓存对冷启动、实时约 18–83×，暖会话+UI 树节点定位+会话清理；仓库无源码、curl|sh 隔离）。自写检查器 PASS，整包均不装、仓库代码未运行。
 - 筛除：claude-defender 多账号防封/隔离套件（anti-ban 路线隔离不采用）；X 线无结果过 scout 门槛（已知 x-scraper-no-api 登录态、muse-xkit、scraperx）；GitHub 近7天 web scraping/crawler/social fetch/wechat article 为 0，free vps 仅游戏 bot 空壳，平台常驻无新免登录读取工具；HN 近24h 无 points≥20 合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
