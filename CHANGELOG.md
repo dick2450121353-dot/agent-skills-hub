@@ -439,3 +439,6 @@
 
 ## 2026-12-22 雷达修订（11:20轮）
 - 06 新增滚动走入式站点（walk-in-skill MIT 只借方法）；08 新增云端编译技能、边缘离线复跑（spark-ace-harness Apache-2.0 只借方法）；02 新增本地 IM 运行时网关分面鉴权（weixin-runtime MIT 只借方法，提钥腿隔离）。三仓整包未装、代码未运行，自写检查器 PASS。
+
+## 2026-12-22 雷达修订（17:20轮）
+- 01 新增宣称数量与文件树对账（zeeekh35k/skills 空壳实测）；02 新增批量整理 dry-run 与逆序回滚（xhs-boards MIT 只借方法，Cookie 腿隔离）；06 新增转换审计与保真校验（wechat-article-to-docx MIT 只借方法）。三仓整包未装、代码未运行，自写检查器 PASS。
