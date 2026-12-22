@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 — 技能雷达 05:20 轮整合
+- 01 新增技能内隐藏推广溯源（chen9965/skillblock MIT 250星fork52：顺引用链追模板/scripts、文件行号影响面、署名/功能参数/强制推广三分、只审不改清理须授权备份）；02 新增评论线索打分与身份硬门（CassieInfinity/lead-radar CC BY-NC 3星：需求粗筛先排同行、五维100分、身份分<15不进高档、证据链+保鲜期+池子台账；第三方接口腿未接入）。自写检查器 8/8 PASS，整包均不装、仓库代码未运行。
+- 筛除：casoukmilert/ponytail 宣称 drop-in skill 但树里无 SKILL.md、LICENSE 残缺、落地页引流，按空壳处置；X 线无结果过 scout 门槛；HN 为已知新闻、V2EX 推广/问答、Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 34 条人工复核：交易出卡/成品号/共享 Key/资讯噪声剔除，EU.org 免费二级域名为已知长期服务（个人/非营利条件申请）只记动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-21 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
 
 - 盘点：本地自定义技能 35 个（新增 muse-video-replica，其余与昨日持平），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（method-validity-check、source-four-checks、agent-state-diagnostics、platform-fetch、parallel-scrapling、geo-doctor、project-radar）中，雷达轮次已同步 01/02/05/06/08 对应小节，本轮补齐未合并三项。
