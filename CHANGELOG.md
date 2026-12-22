@@ -442,3 +442,8 @@
 
 ## 2026-12-22 雷达修订（17:20轮）
 - 01 新增宣称数量与文件树对账（zeeekh35k/skills 空壳实测）；02 新增批量整理 dry-run 与逆序回滚（xhs-boards MIT 只借方法，Cookie 腿隔离）；06 新增转换审计与保真校验（wechat-article-to-docx MIT 只借方法）。三仓整包未装、代码未运行，自写检查器 PASS。
+
+## 2026-12-22 雷达修订（23:20轮）
+- 02 新增小红书搜索样本口径与 manifest 交接（iRed-Search Apache-2.0 只借方法，扫码登录腿隔离）；06 新增多平台发稿物理仅草稿门（AgentPress GPL-3.0 只借方法）、开头 A/B 换序 PK 与 24h 校准分账（Shine-audience-lab MIT 只借方法）。三仓整包未装、代码未运行，自写检查器 3/3 PASS。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓，free vps 仅教程/空壳、节点部署类隔离，平台常驻无新免登录读取工具；HN 为已知新闻，V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood/LowEndSpirit/NodeSeek 已知、free-for-dev 403），新增 24 条人工复核：付费促销/抽奖域名/资讯噪声剔除，FreeDNS 域名加入 PSL 为已知服务动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
