@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 — 技能雷达 11:20 轮整合
+- 02 新增抽取即提案与证据分层（multi-agent-collective-intelligence MIT 106星fork19：线索/候选/已核实/待审分层、结论回指原文无溯源不入库、只入库取得正文者、覆盖诚实报；登录态与付费接口腿未接入）、付费抓取任务文件契约（gzh-benchmark 无许可证 3星：每类任务明示调用次数先报价、断点续跑不重复扣费、合并幂等、无数据空壳先行；RED FLAG 技能内含作者邀请注册链，该腿未接入）；06 新增沉浸式滚动段签名动作（immersive-section-skill 自定义许可 265星fork17：乱 brief 具体要求清单逐项验收、一个签名动作服从材质可逆、衔接不用交叉淡化）。自写检查器 9/9 PASS，整包均不装、仓库代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天 agent skills/claude skill 多为已处理仓，web scraping/crawler/free vps/social fetch 无合格新工具（节点教程/游戏 bot 空壳隔离），平台常驻无新免登录读取工具；HN Algolia 断开、Firebase top40 为已知新闻，V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 17 成功 1 失败（DeepFlood 403 已知），新增 43 条人工复核：交易收号/抽奖/付费促销/资讯噪声剔除，Simular/DNSHE 为已知服务动态、1024Proxy 试用隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-23 — 技能雷达 05:20 轮整合
 - 01 新增技能内隐藏推广溯源（chen9965/skillblock MIT 250星fork52：顺引用链追模板/scripts、文件行号影响面、署名/功能参数/强制推广三分、只审不改清理须授权备份）；02 新增评论线索打分与身份硬门（CassieInfinity/lead-radar CC BY-NC 3星：需求粗筛先排同行、五维100分、身份分<15不进高档、证据链+保鲜期+池子台账；第三方接口腿未接入）。自写检查器 8/8 PASS，整包均不装、仓库代码未运行。
 - 筛除：casoukmilert/ponytail 宣称 drop-in skill 但树里无 SKILL.md、LICENSE 残缺、落地页引流，按空壳处置；X 线无结果过 scout 门槛；HN 为已知新闻、V2EX 推广/问答、Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
