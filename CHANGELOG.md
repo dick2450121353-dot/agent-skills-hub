@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 — 技能雷达 23:20 轮整合
+- 02 新增意图先行多平台检索计划（billy480/multi-platform-search MIT 0星fork0：先拆决策/约束/子问题再提 top-k 关键词、计划文件先行、共识/分歧/冲突噪声分开汇总、撞风控熔断；登录态与 Cookie 腿未接入）；08 新增批量工具调用与常驻提示预算（PyModel/agy-fast-rs MIT 130星fork5：多路搜索/编辑/大纲/切片合并一次调用、先骨架后切片、常驻规则 token 记账设上限、交错采样 p50 核基准；RED FLAG curl|bash 一键安装腿隔离）、录制回放流程参数化与范围门（suwubee/browserbot MIT 2星fork3：录一遍抽参数、密码永不录制、运行范围随流程保存、高权限引擎仅用户可开；系统级真实输入腿隔离）。自写检查器 PASS，整包均不装、仓库代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天 agent skills/claude skill 多为已处理仓，claude-jailbreak 越狱类、商业抓取克隆仓、节点教程/游戏 bot 空壳隔离，平台常驻无新免登录读取工具；HN 近24h 为 METR 评估等新闻与验证码绕过类（反检测隔离不采用），V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 44 条人工复核：交易收号/付费促销/资讯噪声剔除，DNSHE 为已知服务动态、X Premium 14 天与代理 CDK 为促销试用隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-23 — 技能雷达 17:20 轮整合
 - 01 新增接手他人表格的审计法（andrewglynch/excel-model-decoder MIT 10星fork1：先画流向、结果追溯回输入、写死常数/离群公式/外部链接同名表副本/运行时引用只标记、修法逐条采纳原文件不动）；02 新增资讯抓取三进度分离与按站调度（PLA-yi/mochi-local 23星fork0 源码未公开：标题线索≠正文补读≠选题推荐、正文四档、失败来源单独退避、同站串行、搜索与推荐分开、撤销不退外部费用）。自写检查器 7/7 PASS，整包均不装、仓库代码未运行。
 - 筛除/线索：X 线无结果过 scout 门槛（已知登录态抓取类隔离）；GitHub 近7天 agent skills/claude skill 多为已处理仓，web scraping/crawler/social fetch/free vps 无合格新工具（节点教程/游戏 bot 空壳隔离），平台常驻无新免登录读取工具；HN 近24h 为模型/agent 新闻与验证码绕过类（反检测隔离不采用），V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
