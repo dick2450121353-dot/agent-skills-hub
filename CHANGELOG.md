@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25 — 技能雷达 05:20 轮整合
+- 06 新增社交卡双视觉系统与主体避让（op7418/guizang-social-card-skill AGPL-3.0 8655星fork640：杂志风叙事/瑞士风结构共用工作流、画板尺寸钉死、图源出处账 SOURCES.md、quiet-zone 主体避让、动态卡首帧先成立）与公众号排版全内联与双关卡校验（isjiamu/gzh-design-skill AGPL-3.0 4683星fork516：样式全内联避过滤写法、章节编号与关键词标记、全角标点代码块除外、组件 lint+产物 validate 双关卡）；01 新增开仓前自动运行面审计（abdelrahmanwesamgad/agentaudit MIT+Commons Clause 245星fork0：folderOpen 任务/hooks/MCP/权限只读扫、伪装字体脚本、退出码分 HIGH 与未完成）。自写检查器 6/6 PASS，整包均不装、仓库代码未运行，AGPL/Commons Clause 只借方法。
+- 筛除/线索：X 线无结果过 scout 门槛（auth_token/付费 API 类隔离）；GitHub 近7天头部多为已处理仓（walk-in-skill/paywall-expert 已整合），商业克隆空壳、free vps 节点教程/SEO 空壳隔离，平台常驻无新免登录读取工具。HN Algolia 断连走 Firebase top20 为已知新闻，V2EX 推广/问答（AWS 免费帖未核实隔离），Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 28 条人工复核：交易出收/付费促销/资讯噪声剔除，DNSHE 为已知服务动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-24 — 每日技能整理（23:44，保留 10 主技能，同类合并，备用不删）
 - 盘点：本地 10 主技能 + muse-self-guide 轻档，无新增技能目录；当天雷达四轮（05:20/11:20/17:20/23:20）方法已分别入 01/02/04/05/06 并各自推送，本轮补齐本地凌晨改动未合并三项。
 - 07 并入多源聚合流水线五段（wzdnzd/aggregator 只学方法：通道插件化/任务层去重/活性验证外包内核/转换用现成轮子/存储四方法定式，抓取分发他人节点腿隔离）与兼容性补强（新出口先验分类、旧出口保留至用户网络通过、成功只认用户侧实测、变差先回滚）。
