@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — 技能雷达 23:20 轮整合
+- 04 新增付费墙/定价实验裁决法（ABurakk/paywall-expert MIT 600星fork39：裁决四选一、人均净收入判据非转化率、数字只许三源、小样本 HOLD、Known/Missing 分单防编功能）；02 新增小红书个人库只读分面与赞藏差集（0oSigma/xhs-vault MIT 8星fork0：聊天只 GET 不消红点、只赞未藏差集、.part 原子落盘；Cookie 提取与签名直写腿隔离）；05 新增 AI 爬虫 UA 验真与日志真假分账（aiorank/ai-crawlers MIT 1星fork0：UA 可伪造看厂商 IP 段、四信号同查、robots 改动 CI 回归门）。自写检查器 6/6 PASS，整包均不装、仓库代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛（auth_token 类隔离）；GitHub 近7天头部多为已处理仓，商业克隆空壳、free vps 节点教程/SEO 空壳、越狱类隔离，平台常驻无新免登录读取工具。HN Algolia 断连走 Firebase top40 为已知新闻，V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 15 成功 2 失败 1 降级（DeepFlood 403/LowEndSpirit 429/free-for-dev 403），新增 27 条人工复核：交易收号/成品号/付费促销/资讯噪声剔除；Replit 圣诞企业邮箱送 2 个月 Pro 为有条件型（须企业邮箱新注册）未领，DMIT 测试机/FreeDNS 转让为已知服务动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+
 ## 2026-12-24 — 技能雷达 17:20 轮整合
 - 05 新增 Agent 就绪体检只报观察与引用配对账（erkamyaman/is-agent-ready MIT 64星fork9：缺项可能是有意取舍不打总分、品牌/无品牌题分账、提及与引用分开、失败行不算0、配对只比同题成功行、任务盲测答案钥匙外置；付费采集腿未接入）；01 新增预注册改主意条件与对照模型功效（CaoGongce02/insight-research-skills Apache-2.0 94星fork7：实验前写改主意条件、对照用未学基线、抽查小样本掩盖效应须报规模组数、装技能 dry-run 防覆盖）；06 新增公众号全流程数字核原文与终审逐条处置（qiuxf72-stack/wechat-article-pipeline-skill MIT 0星fork0：数字文号核一手原文、第二模型终审采纳/驳回留痕、配图按用途分工、同步草稿不假设原创声明、定时读回）。自写检查器 10/10 PASS，整包均不装、仓库代码未运行。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓，商业克隆空壳、free vps 节点教程/空壳、越狱类隔离，平台常驻无新免登录读取工具。HN 近24h 为沙箱/评估等新闻，V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
