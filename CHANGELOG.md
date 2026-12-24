@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — 技能雷达 17:20 轮整合
+- 05 新增 Agent 就绪体检只报观察与引用配对账（erkamyaman/is-agent-ready MIT 64星fork9：缺项可能是有意取舍不打总分、品牌/无品牌题分账、提及与引用分开、失败行不算0、配对只比同题成功行、任务盲测答案钥匙外置；付费采集腿未接入）；01 新增预注册改主意条件与对照模型功效（CaoGongce02/insight-research-skills Apache-2.0 94星fork7：实验前写改主意条件、对照用未学基线、抽查小样本掩盖效应须报规模组数、装技能 dry-run 防覆盖）；06 新增公众号全流程数字核原文与终审逐条处置（qiuxf72-stack/wechat-article-pipeline-skill MIT 0星fork0：数字文号核一手原文、第二模型终审采纳/驳回留痕、配图按用途分工、同步草稿不假设原创声明、定时读回）。自写检查器 10/10 PASS，整包均不装、仓库代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓，商业克隆空壳、free vps 节点教程/空壳、越狱类隔离，平台常驻无新免登录读取工具。HN 近24h 为沙箱/评估等新闻，V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 16 成功 2 失败（LowEndSpirit 429/NodeSeek 403），新增 23 条人工复核：共享订阅/试用/付费促销/资讯噪声剔除，FreeDNS 为已知服务动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-24 — 技能雷达 11:20 轮整合
 - 02 新增公众号三命令分面与 exit code 契约（highestop/wxmp MIT 0星fork0：read/resolve 免登录两面、list 扫码面隔离、warnings 缺项回报、不可用诚实标注停）；02 新增视频结论出处账本与临时文件销毁回查（mm-lm180/douyin-lens MIT 0星fork0：证据带时间戳逐字引文、本地三档校验、临时媒体删后回查、第三方解析与外发面隔离）；06 新增产品发布短片钉 logo 格式与 brand.json 单源（atharvamhaske/viral-hook-launch MIT 99星fork5：品牌单源、文案只用站点原话字段限长、中帧拼图逐帧验收；视频暂停只存方法）。自写检查器 PASS，整包均不装、仓库代码未运行。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓，商业克隆空壳、free vps 节点教程、反检测/指纹、平台登录凭证类隔离。HN Algolia 断连走 Firebase top40 为已知新闻与 lead-only，V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
