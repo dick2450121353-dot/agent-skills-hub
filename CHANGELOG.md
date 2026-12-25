@@ -1,3 +1,8 @@
+## 2026-12-25 — 技能雷达 17:20 轮整合
+- 02 新增跨平台调研覆盖诚实标注与已知链接分账（yichen-research-skill MIT 只借方法，付费补查腿未接入）、开放平台 API 文档检索分面（SpecFusion MIT 只借方法，后端不自部署）、公众号检索四任务分面与过滤作用域（wechat-article-search-skill MIT 只借方法，扫码登录腿隔离）。三仓整包未装、代码未运行，自写检查器 3/3 PASS。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓与 fork0 高星克隆壳，free vps 为 0，平台常驻无新免登录读取工具；HN Algolia 断连 Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 22 条人工复核：交易/付费促销/抽奖/试用/资讯噪声剔除。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 # Changelog
 
 ## 2026-12-25 — 技能雷达 11:20 轮整合
