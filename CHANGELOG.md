@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25 — 技能雷达 11:20 轮整合
+- 08 新增大版本迁移四阶段与 fixture 验证门（AJambla/agent-migrations MIT 5星fork8：Detect 只读全列→官方 codemod 先行→只读命中模式参考→verify exit 0 硬门，退出码分档、fixture 进 CI 才称 Verified）；08 新增指令文件 lint 路径/命令对磁盘验真（oskerine/agentlint MIT 2星fork1：引用路径与 script/target 真有定义、重复/冲突/token 预算、否定感知与误报护栏、抑制须写规则 ID）；02 新增 RustCrawl 单遍抓取与 SPA 诚实降级（RustXNG/RustCrawl AGPL-3.0 12星fork0：静态单遍出 Markdown、spa_hint 明说需渲染、fetch/batch/crawl/discover/watch 分面、兼容层不走后门；性能宣称作者基准未复核）。自写检查器 11/11 PASS，整包均不装、仓库代码未运行，AGPL 只借方法。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与商业克隆/SEO 空壳（fork0 高星克隆隔离），free vps 节点教程/空壳隔离，平台常驻无新免登录读取工具。HN Algolia 通、近24h 为已知新闻，V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/LowEndSpirit 429/NodeSeek 403、free-for-dev 403），新增 25 条人工复核：付费促销/抽奖/成品号/资讯噪声剔除。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+
 ## 2026-12-25 — 技能雷达 05:20 轮整合
 - 06 新增社交卡双视觉系统与主体避让（op7418/guizang-social-card-skill AGPL-3.0 8655星fork640：杂志风叙事/瑞士风结构共用工作流、画板尺寸钉死、图源出处账 SOURCES.md、quiet-zone 主体避让、动态卡首帧先成立）与公众号排版全内联与双关卡校验（isjiamu/gzh-design-skill AGPL-3.0 4683星fork516：样式全内联避过滤写法、章节编号与关键词标记、全角标点代码块除外、组件 lint+产物 validate 双关卡）；01 新增开仓前自动运行面审计（abdelrahmanwesamgad/agentaudit MIT+Commons Clause 245星fork0：folderOpen 任务/hooks/MCP/权限只读扫、伪装字体脚本、退出码分 HIGH 与未完成）。自写检查器 6/6 PASS，整包均不装、仓库代码未运行，AGPL/Commons Clause 只借方法。
 - 筛除/线索：X 线无结果过 scout 门槛（auth_token/付费 API 类隔离）；GitHub 近7天头部多为已处理仓（walk-in-skill/paywall-expert 已整合），商业克隆空壳、free vps 节点教程/SEO 空壳隔离，平台常驻无新免登录读取工具。HN Algolia 断连走 Firebase top20 为已知新闻，V2EX 推广/问答（AWS 免费帖未核实隔离），Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
