@@ -1,3 +1,8 @@
+## 2026-12-25 — 技能雷达 23:20 轮整合
+- 08 新增 SRE 只读诊断三护栏与自动触发分档（rajrules21/sre-agent-skills MIT 18星fork7：零编造明标未披露、令牌先打码警告轮换、只读诊断与修复分开、窄页面自动/高风险手动触发）；08 新增技能/MCP 触发冲突与置信分档门（xiaoyuCR7/mcp-skill-gate MIT 6星fork2：静默失效先查触发面、描述重叠冲突检测、基线快照只拦新增、规则置信分档 fail-on）；08 新增结果先行与验证证据流（liviaellen/super-claude-skill 24星fork5 无许可证只借方法：六步分工、派活点名验证与时限、优化先测基线）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓，web scraping 为 fork0 克隆壳、free vps 仅教程/SEO 空壳，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或登录态腿）。HN Algolia 断连 Firebase 备份为已知新闻，V2EX 推广/问答，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 15 成功 3 失败（laozuo 410/LowEndSpirit 429/NodeSeek 403），新增 37 条人工复核：交易/抽奖/付费促销/资讯噪声剔除。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-25 — 技能雷达 17:20 轮整合
 - 02 新增跨平台调研覆盖诚实标注与已知链接分账（yichen-research-skill MIT 只借方法，付费补查腿未接入）、开放平台 API 文档检索分面（SpecFusion MIT 只借方法，后端不自部署）、公众号检索四任务分面与过滤作用域（wechat-article-search-skill MIT 只借方法，扫码登录腿隔离）。三仓整包未装、代码未运行，自写检查器 3/3 PASS。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓与 fork0 高星克隆壳，free vps 为 0，平台常驻无新免登录读取工具；HN Algolia 断连 Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
