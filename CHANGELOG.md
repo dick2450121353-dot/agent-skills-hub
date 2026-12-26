@@ -1,3 +1,8 @@
+## 2026-12-26 — 技能雷达 23:20 轮整合
+- 06 新增高清像素风真 3D 建模后像素渲染与多角度自检（aimrdy/dotta-experiments MIT 341星fork15：结构在模型层修、风格在渲染层、成品范例作起点）；06 新增带货短视频卖点绑可见动作与草稿先算账（AllenZhan0707/douyin-ai-commerce-skill MIT 46星fork10：三级卖点绑动作、分级露品、口播字速折算、dry-run 算账后低价草稿抽帧，付费 API 未接入）；05 新增页面头部分级权重公开与 AI 爬虫分型（GreyGhost27-art/headgrade PolyForm 非商用 2星fork5：权重公开警告半分、AI 搜索/训练爬虫分型、离线 JSONL 批量零网络，只借方法）。三仓整包未装、代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天十组头部多为已处理仓与 fork0 高星克隆壳，web scraping/crawler 无合格新工具，free vps 教程/SEO 空壳隔离，平台常驻无新免登录读取工具。HN Algolia 通但无 points≥20 合格帖（恶意技能帖为安全提醒类），V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。新增技能平台源 skillmd.com/agent-skills.cc 本轮已扫首页可达、无具体新技能深读。
+- 免费资源腿：18 源 15 成功 3 失败（laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 22 条人工复核：交易/拼车/模型/资讯噪声剔除，DNSHE 为已知服务。清单线索复核：Antideploy 官方定价为首个部署免费、之后付费，非永久免费不领；LXI.be 官方确认永久免费共享主机（5GB/PHP/MariaDB/5 子域名、免卡）待注册领取；腾讯 EdgeOne 免费套餐活动至 2026-12-31、需主账号领取。无新的免卡可领 VPS/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增，模型类不报不领。
+
 ## 2026-12-26 — 技能雷达 17:20 轮整合
 - 02 新增选择器先行与离线解析分面（ferdiunal/vein Apache-2.0 37星fork1：CSS 选择器收窄、require 不匹配不打印、dump 五面、fetch/parse 分开零网络复核）；05 新增滚动叙事页选一成品结构换主体（Motionsites-AI/cinematic-scroll MIT 144星fork14：滚动即播放键、保结构时序换品牌主体素材、交付列自创项）；07 新增干净落地出口三档与真 fail-closed（yaping-pro/free-landing-ip MIT 1星：入口不动挂回环锚点、敏感组 REJECT 不回落、DNS 远程堵 QUIC、只读 doctor 先行，公共代理池路线不采用）。三仓整包未装、代码未运行，检查器 6/6 PASS。adaptyteam/paywall-expert 与 12-24 已整合的 paywall 方法同源，不重复写入。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 高星克隆壳，web scraping/crawler 无合格新工具，free vps 教程/SEO 空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或运营/登录态/发布腿）。HN Algolia 通，近24h 多为模型新闻（按定版不报），验证码绕过类隔离；V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
