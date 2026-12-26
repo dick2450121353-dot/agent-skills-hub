@@ -1,3 +1,8 @@
+## 2026-12-26 — 技能雷达 17:20 轮整合
+- 02 新增选择器先行与离线解析分面（ferdiunal/vein Apache-2.0 37星fork1：CSS 选择器收窄、require 不匹配不打印、dump 五面、fetch/parse 分开零网络复核）；05 新增滚动叙事页选一成品结构换主体（Motionsites-AI/cinematic-scroll MIT 144星fork14：滚动即播放键、保结构时序换品牌主体素材、交付列自创项）；07 新增干净落地出口三档与真 fail-closed（yaping-pro/free-landing-ip MIT 1星：入口不动挂回环锚点、敏感组 REJECT 不回落、DNS 远程堵 QUIC、只读 doctor 先行，公共代理池路线不采用）。三仓整包未装、代码未运行，检查器 6/6 PASS。adaptyteam/paywall-expert 与 12-24 已整合的 paywall 方法同源，不重复写入。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 高星克隆壳，web scraping/crawler 无合格新工具，free vps 教程/SEO 空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或运营/登录态/发布腿）。HN Algolia 通，近24h 多为模型新闻（按定版不报），验证码绕过类隔离；V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 16 成功 2 失败（laozuo 410/LowEndSpirit 429 已知，free-for-dev 403 降级），新增 25 条人工复核：交易收号/付费促销/模型噪声剔除，Botkeep 圣诞托管为已知已领。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
+
 ## 2026-12-26 — 技能雷达 05:20 轮整合
 - 05 新增 UI 去 AI 味减法清单（gwevans/skills deslop-ui 377星fork14 无许可证只借方法：文本只留行动必需、边框徽章颜色减法、邻近与一主元素、整行可点不嵌套弹窗、大改版三方向待选）；06 新增交互剖面图 JSON 单源与固定运行时（boraiks/illustrate MIT 91星fork10：只画实物不画概念、agent 只写 JSON 规格运行时组装、模板按真实结构选、参考渐进披露）；02 新增视频文本五层注入隔离（poususer/orca-video-reader MIT 11星fork0：确定性清洗、nonce 不可信信封、评论弹幕默认隔离、无工具只读提纯、链接命令人工复核门，扫码登录腿隔离）。三仓整包未装、代码未运行，自写检查器 PASS。
 - 筛除/线索：X 线无结果过 scout 门槛（auth_token 登录态类隔离，厂商博客自荐搜索 API 未核实不接入）；GitHub 近7天多为已处理仓与 fork0 克隆壳，web scraping/crawler 无合格，free vps 教程/SEO 空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或运营/登录态腿）。HN Algolia 通但近24h 无 points≥20 合格帖，V2EX 参考线推广/分享为主，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
