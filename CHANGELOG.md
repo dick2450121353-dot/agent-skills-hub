@@ -583,3 +583,8 @@
 - 01 新增证据三乘三矩阵与阳性对照零结果（genealogy-agent-skills Apache-2.0 只借方法）；09 新增多平台发布自动化分档与草稿确认门（ai-minigame-publisher MIT 只借方法，一行管道安装红旗点名不执行）；08 新增 Agent 同权限面与工作区级授权（qotion MIT 早期版只借方法）。三仓整包未装、代码未运行。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 克隆壳，web scraping/crawler 无合格（指纹匹配类隔离），free vps 教程/空壳与 GitHub Actions 滥用类隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓为运营/发布/登录态腿）；HN Algolia 断连、Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无合格，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 29 条人工复核：交易/抽奖/付费/模型噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-27 雷达修订（23:20轮）
+- 02 新增内容归档能力矩阵与一条一夹（yichen-content-archive 个人非商用许可 只借方法，付费API不接入）；05 新增视觉迭代固定机位与消融算账（gamedev MIT 只借方法）；06 新增人像一致性提示词兜底与配置覆盖（bo-anh-dien-anh-ai MIT 只借方法，调试端口自动化路线不采用）。三仓整包未装、代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 克隆壳，web scraping/crawler 无合格（反检测类隔离），free vps 教程/空壳隔离，平台常驻无新免登录读取工具；HN Algolia 断连、Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无合格，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403、free-for-dev 403），新增 24 条人工复核：付费/抽奖/资讯/模型噪声剔除；Devsky 官网确认每账号一台免费 small VM（4核8G/30GB，称免绑卡、无公网IP据帖子），安装含管道脚本红旗不执行，注册需设密码安全卡待领，未领取。要卡清单无。OpenRouter 无新增。
