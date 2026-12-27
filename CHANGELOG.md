@@ -573,3 +573,8 @@
 - 02 新增先搜后问与线索/已检分账（ariq MIT 只借方法）；05 新增系列设计 KEEP/KILL 与模具碰撞门（UnMold MIT 只借方法）；08 新增 MCP 上下文开销审计（mcpxray MIT 只借方法）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 克隆壳，web scraping/crawler 无合格，free vps 教程/空壳隔离，平台常驻无新免登录读取工具；HN Algolia 断连、Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无合格，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 16 成功 2 失败（laozuo 410/LowEndSpirit 429 已知），新增 24 条人工复核：交易/收号/模型/付费促销噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-27 雷达修订（11:20轮）
+- 02 新增轻量无头浏览器候选评估门（blood-browser MIT 只借方法，curl|sh 红旗点名不装）；08 新增 MCP 包发布前兼容检查分档（mcp-compat MIT 只借方法）；06 新增手机实拍感 UGC 六规则与十块提示（ai-ugc-realism MIT 只借方法，含 AI 披露线）。三仓整包未装、代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 克隆壳，free vps 教程/空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓为运营/发布/登录态腿）；HN Algolia 断连、Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无合格，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 32 条人工复核：交易收号/抽奖/模型噪声剔除；已知服务 Solare 新加坡免费机补货动态（账号在弟弟侧、签到路径此前搁置，未新领）。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
