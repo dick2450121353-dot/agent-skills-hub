@@ -588,3 +588,9 @@
 - 02 新增内容归档能力矩阵与一条一夹（yichen-content-archive 个人非商用许可 只借方法，付费API不接入）；05 新增视觉迭代固定机位与消融算账（gamedev MIT 只借方法）；06 新增人像一致性提示词兜底与配置覆盖（bo-anh-dien-anh-ai MIT 只借方法，调试端口自动化路线不采用）。三仓整包未装、代码未运行。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 克隆壳，web scraping/crawler 无合格（反检测类隔离），free vps 教程/空壳隔离，平台常驻无新免登录读取工具；HN Algolia 断连、Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无合格，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403、free-for-dev 403），新增 24 条人工复核：付费/抽奖/资讯/模型噪声剔除；Devsky 官网确认每账号一台免费 small VM（4核8G/30GB，称免绑卡、无公网IP据帖子），安装含管道脚本红旗不执行，注册需设密码安全卡待领，未领取。要卡清单无。OpenRouter 无新增。
+
+## 2026-12-27 每日技能整理（23:44）
+- 盘点：当天雷达四轮（05:20/11:20/17:20/23:20）12 条方法已分别入 01/02/05/06/08/09，本地 custom-skills 与本库逐条核对对齐，无重复新建、无功能删除。
+- 补齐未合并项：05 并入草稿占位与编辑学习（本地 posting-techniques 12-27 新增，只借方法）；08 新增账号领取与派活预检入口指针（本地 account_claim_preflight 为正本，摘要+保留理由+重评触发，不抄全文防漂移），aux 索引同步登记。
+- 本地修复：account_claim_preflight 补 name/description frontmatter，技能体检由 FAIL（2 errors）恢复 0 errors（警告为既有膨胀/文档示例，不在本轮改）。
+- 候选/备用保留不删：既有各主技能候选小节不变；muse-self-guide 仍记 08 候选（可选包默认不装、逐个问用户）；account_claim_preflight 暂保留独立，重评触发见 08。
