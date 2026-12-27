@@ -1,13 +1,869 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>节点状态</title>
-<style>body{font-family:system-ui,sans-serif;background:#f4f5f7;color:#222;margin:0;padding:24px}main{max-width:560px;margin:auto}h1{font-size:22px}.card{background:#fff;border-radius:12px;padding:16px;margin:12px 0;display:flex;justify-content:space-between;align-items:center}.ok{color:#137333;font-weight:600}.warn{color:#b06000;font-weight:600}.down{color:#a50e0e;font-weight:600}small{color:#666}</style>
-</head><body><main>
-<h1>节点状态</h1>
-<div class="card"><span>CFnew 线（主力）</span><span class="ok">● 正常</span></div>
-<div class="card"><span>Kmer 中转家宽</span><span class="warn">● 试测中</span></div>
-<div class="card"><span>Enzonic 欧洲区</span><span class="down">● 已停</span></div>
-<div class="card"><span>Enzonic 美国区</span><span class="down">● 已停</span></div>
-<p><small>更新时间：2026-12-20 11:43 CST（手动更新，非实时探测）</small></p>
-</main></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI Agent 方法论与技能速查页：自主问题处理 8 阶段主循环、G0–G6 硬门、统一升级阶梯、4 个可复制模板、四层对话总结框架与 10 个公开技能。支持即时搜索与分类筛选。">
+<meta name="theme-color" content="#3454d1">
+<title>AI Agent 方法论 &amp; 技能速查页</title>
+<style>
+:root{
+  --bg:#f5f7fb; --surface:#ffffff; --text:#171a26; --muted:#5a6175; --line:#e2e6f0;
+  --brand:#3454d1; --brand-2:#7c3aed; --soft:#eef1ff; --soft-2:#f3f5fa;
+  --code-bg:#f3f5fa; --code-text:#1f2937; --shadow:0 1px 2px rgba(20,30,60,.05),0 6px 18px rgba(20,30,60,.06);
+  --shadow-hover:0 8px 28px rgba(20,30,60,.12);
+  --ok-bg:#e3f6e9; --ok-text:#137333; --ok-line:#b6e2c4;
+  --warn-bg:#fff4e0; --warn-text:#8a5300; --warn-line:#f3d49a;
+  --hero:radial-gradient(1100px 420px at 12% -10%,#dfe6ff 0%,transparent 60%),radial-gradient(900px 380px at 92% 0%,#efe3ff 0%,transparent 55%),linear-gradient(180deg,#f8f9ff 0%,var(--bg) 100%);
+  --toolbar:rgba(255,255,255,.88);
+}
+html[data-theme="dark"]{
+  --bg:#0e1119; --surface:#161b26; --text:#e8ecf6; --muted:#9aa3b8; --line:#262d3d;
+  --brand:#7b93ff; --brand-2:#b08cff; --soft:#1c2440; --soft-2:#131824;
+  --code-bg:#10141e; --code-text:#d7deee; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 22px rgba(0,0,0,.35);
+  --shadow-hover:0 10px 30px rgba(0,0,0,.5);
+  --ok-bg:#12301f; --ok-text:#7ee2a0; --ok-line:#1f5a37;
+  --warn-bg:#33260d; --warn-text:#ffd27a; --warn-line:#5e471a;
+  --hero:radial-gradient(1100px 420px at 12% -10%,#1b2450 0%,transparent 60%),radial-gradient(900px 380px at 92% 0%,#2a1b4d 0%,transparent 55%),linear-gradient(180deg,#111524 0%,var(--bg) 100%);
+  --toolbar:rgba(14,17,25,.88);
+}
+@media (prefers-color-scheme: dark){
+  html:not([data-theme="light"]){
+    --bg:#0e1119; --surface:#161b26; --text:#e8ecf6; --muted:#9aa3b8; --line:#262d3d;
+    --brand:#7b93ff; --brand-2:#b08cff; --soft:#1c2440; --soft-2:#131824;
+    --code-bg:#10141e; --code-text:#d7deee; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 22px rgba(0,0,0,.35);
+    --shadow-hover:0 10px 30px rgba(0,0,0,.5);
+    --ok-bg:#12301f; --ok-text:#7ee2a0; --ok-line:#1f5a37;
+    --warn-bg:#33260d; --warn-text:#ffd27a; --warn-line:#5e471a;
+    --hero:radial-gradient(1100px 420px at 12% -10%,#1b2450 0%,transparent 60%),radial-gradient(900px 380px at 92% 0%,#2a1b4d 0%,transparent 55%),linear-gradient(180deg,#111524 0%,var(--bg) 100%);
+    --toolbar:rgba(14,17,25,.88);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:15px;line-height:1.65}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--hero);border-bottom:1px solid var(--line);padding:46px 0 34px}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--brand);background:var(--soft);border:1px solid var(--line);padding:4px 12px;border-radius:999px}
+.hero h1{font-size:clamp(26px,4.4vw,42px);line-height:1.2;margin:14px 0 10px;letter-spacing:-.01em}
+.hero h1 span{background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:760px;color:var(--muted);font-size:clamp(15px,1.6vw,17px);margin:0 0 18px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:118px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:20px;line-height:1.2;color:var(--text)}
+.stat small{color:var(--muted);font-size:12px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:10px;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s}
+.btn:hover{text-decoration:none;border-color:var(--brand);transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{filter:brightness(1.06)}
+html[data-theme="dark"] .btn.primary{color:#0e1119}
+@media (prefers-color-scheme: dark){html:not([data-theme="light"]) .btn.primary{color:#0e1119}}
+
+/* ---------- Toolbar ---------- */
+.toolbar{position:sticky;top:0;z-index:20;background:var(--toolbar);backdrop-filter:saturate(1.3) blur(10px);-webkit-backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--line);padding:12px 0}
+.toolbar .wrap{display:flex;flex-direction:column;gap:10px}
+.search-row{display:flex;gap:10px;align-items:center}
+.search-box{position:relative;flex:1}
+.search-box input{width:100%;font-size:15px;padding:11px 40px 11px 40px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);outline:none;transition:border-color .15s,box-shadow .15s}
+.search-box input::placeholder{color:var(--muted);opacity:.85}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--soft)}
+.search-box .ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted);pointer-events:none}
+.search-box .clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;padding:8px;cursor:pointer;border-radius:8px;display:none}
+.search-box .clear:hover{color:var(--text);background:var(--soft)}
+.search-box.has-value .clear{display:block}
+.count{font-size:13px;color:var(--muted);white-space:nowrap;min-width:84px;text-align:right}
+.pills{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.pill{flex:0 0 auto;font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;transition:all .15s}
+.pill:hover{color:var(--brand);border-color:var(--brand)}
+.pill.active{background:var(--brand);border-color:var(--brand);color:#fff}
+html[data-theme="dark"] .pill.active{color:#0e1119}
+@media (prefers-color-scheme: dark){html:not([data-theme="light"]) .pill.active{color:#0e1119}}
+
+/* ---------- Sections & cards ---------- */
+main{padding:26px 0 40px}
+.group{margin:0 0 34px}
+.group-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.group-head h2{font-size:20px;margin:0;letter-spacing:-.01em}
+.group-head .hint{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;align-items:start}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s,border-color .15s;scroll-margin-top:120px}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:var(--brand)}
+.card.wide{grid-column:1/-1}
+.card[hidden]{display:none}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.02em;padding:2px 9px;border-radius:6px;background:var(--soft);color:var(--brand);white-space:nowrap}
+.tag.alt{background:var(--soft-2);color:var(--muted);border:1px solid var(--line)}
+.card h3{font-size:17px;margin:9px 0 6px;line-height:1.35}
+.card p{margin:6px 0 0;font-size:14px;color:var(--text)}
+.card p.muted,.card small{color:var(--muted)}
+.card ul,.card ol{margin:6px 0 0;padding-left:20px;font-size:14px}
+.card li+li{margin-top:4px}
+.card li b,.card p b{color:var(--text)}
+.card .src-link{display:inline-block;margin-top:10px;font-size:13px;font-weight:600}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0 0;font-size:14px}
+.kv dt{color:var(--muted);font-weight:600;white-space:nowrap}
+.kv dd{margin:0}
+.quote{border-left:4px solid var(--brand);padding:4px 0 4px 14px;font-size:16px;font-weight:600}
+.quote small{display:block;font-weight:400;margin-top:4px}
+.code{margin:10px 0 0;padding:12px 14px;background:var(--code-bg);border:1px solid var(--line);border-radius:10px;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:12.5px;line-height:1.65;color:var(--code-text);white-space:pre;tab-size:2}
+.copy-btn{flex:0 0 auto;font-size:12px;font-weight:600;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--brand);cursor:pointer;transition:all .15s}
+.copy-btn:hover{border-color:var(--brand)}
+.copy-btn.ok{background:var(--ok-bg);color:var(--ok-text);border-color:var(--ok-line)}
+.table-wrap{overflow-x:auto;margin:8px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft-2);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.callout{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--warn-bg);color:var(--warn-text);border:1px solid var(--warn-line);font-size:13px}
+.callout b{color:inherit}
+.empty{text-align:center;color:var(--muted);padding:44px 16px;border:1px dashed var(--line);border-radius:14px;font-size:15px}
+.empty[hidden]{display:none}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:13px;background:var(--surface)}
+footer .wrap{display:flex;flex-direction:column;gap:6px}
+.totop{position:fixed;right:18px;bottom:18px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow);cursor:pointer;font-size:18px;display:none;z-index:15}
+.totop.show{display:block}
+mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
+@media (max-width:640px){
+  .hero{padding:30px 0 24px}
+  .grid{grid-template-columns:1fr}
+  .count{display:none}
+  .stat{flex:1 1 40%;min-width:0}
+}
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+@media print{
+  .toolbar,.totop,.copy-btn,.hero-actions{display:none!important}
+  body{background:#fff;color:#000}
+  .card{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">agent-skills-hub · 公开速查</span>
+    <h1>AI Agent <span>方法论 &amp; 技能速查页</span></h1>
+    <p class="lead">一页读完：自主问题处理的 8 阶段主循环、G0–G6 硬门、统一失败升级阶梯、4 个即抄模板、四层对话总结框架，以及 10 个公开技能的定位与触发场景。支持即时搜索、分类筛选与一键复制，单文件零外部依赖，离线也能打开。</p>
+    <div class="stats">
+      <div class="stat"><b>8</b><small>阶段主循环 P0–P7</small></div>
+      <div class="stat"><b>G0–G6</b><small>7 道硬门</small></div>
+      <div class="stat"><b>4</b><small>可复制模板</small></div>
+      <div class="stat"><b>10</b><small>公开技能</small></div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn primary" href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+      <a class="btn" href="https://github.com/dick2450121353-dot/agent-skills-hub/tree/main/skills" target="_blank" rel="noopener">技能目录 skills/ ↗</a>
+      <button class="btn" id="themeToggle" type="button" aria-label="切换深色或浅色主题">切换主题</button>
+    </div>
+  </div>
+</header>
+
+<nav class="toolbar" aria-label="搜索与分类筛选">
+  <div class="wrap">
+    <div class="search-row">
+      <div class="search-box" id="searchBox">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="搜索：授权、升级阶梯、GEO、n8n、四层总结…（按 / 聚焦）" aria-label="搜索速查内容">
+        <button class="clear" id="clearSearch" type="button" aria-label="清空搜索">×</button>
+      </div>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+    <div class="pills" id="pills" role="tablist" aria-label="分类筛选">
+      <button class="pill active" type="button" data-filter="all" role="tab" aria-selected="true">全部</button>
+      <button class="pill" type="button" data-filter="loop" role="tab" aria-selected="false">方法论主循环</button>
+      <button class="pill" type="button" data-filter="gates" role="tab" aria-selected="false">G0–G6 硬门</button>
+      <button class="pill" type="button" data-filter="ladder" role="tab" aria-selected="false">升级阶梯</button>
+      <button class="pill" type="button" data-filter="templates" role="tab" aria-selected="false">模板库</button>
+      <button class="pill" type="button" data-filter="summary" role="tab" aria-selected="false">对话四层总结</button>
+      <button class="pill" type="button" data-filter="skills" role="tab" aria-selected="false">公开技能库</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <div class="empty" id="empty" hidden>没有匹配的条目 — 换个关键词，或点「全部」重置筛选。</div>
+
+  <!-- ======================= 方法论主循环 ======================= -->
+  <section class="group" data-group="loop">
+    <div class="group-head">
+      <h2>方法论主循环</h2>
+      <span class="hint">P0 定级 → P1 搜经验 → P2 写 PLAN → P3 执行 → P4 反思升级 → P5 验证门 → P6 自检与安全 → P7 沉淀</span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">总纲</span></div></div>
+        <h3>三句话记住整套方法</h3>
+        <p class="quote">文档是记忆，证据是完成，授权是边界。
+          <small class="muted">先读懂「什么不能动、验收长什么样、参照物是什么」，再动手；没有可验证证据不说完成；外部动作先过授权门。</small>
+        </p>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P0</span><span class="tag alt">定级</span></div></div>
+        <h3>P0 定级 — 先花 1 分钟，别先动手</h3>
+        <ul>
+          <li><b>搜索深度</b>：<b>S 简单</b>（单步/已知答案）直接做，不写 PLAN；<b>M 中等</b>（多步有依赖）本地搜，写短 PLAN；<b>C 复杂</b>（跨系统/多方案/失败成本高）本地 + 联网全搜，写完整 PLAN。</li>
+          <li><b>投入级别</b>：<b>低代价</b>（可回滚、几分钟）直接做；<b>中代价</b> 预检 + 小样 + PLAN；<b>高代价</b>（花钱/对外/不可逆）完整备课 + 最小样本冒烟 + 执行与监督分离。</li>
+          <li><b>开工三问</b>（写进 PLAN 开头）：① 什么不能动？② 验收长什么样（可验证）？③ 参照物是什么（样例/基线）？</li>
+          <li><b>先盘库存</b>：现有资源/技能/方法库能不能直接用（能用 / 半可用 / 已挂 三档）。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P1</span><span class="tag alt">搜经验</span></div></div>
+        <h3>P1 搜经验 → 搜资源</h3>
+        <ul>
+          <li><b>本地顺序（先免费）</b>：当前会话 → 记忆/方法库 → 错题本 → 历史会话/项目源码 → 现有技能 → 连接器文档。</li>
+          <li><b>外部（仅 M/C 或本地不够时）</b>：官方文档 → GitHub 仓库/Issues → 平台状态页/帮助中心 → 社区。</li>
+          <li><b>外部搜索前脱敏</b>：去掉密钥、令牌、个人信息、内部路径；报错只贴公开错误码或脱敏片段。</li>
+          <li>找到 → 读它，复用成功路径，跳过已记录失败；没找到 → 换关键词/换渠道再搜一次，仍没有就<b>说明查过哪里、卡在哪</b>，不编。</li>
+          <li>资源按 <b>相关性 → 质量 → 成本</b> 排序取 Top N；二手信息标注来源与日期。产出 1–5 条带出处的经验/资源。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P2</span><span class="tag alt">写 PLAN</span></div></div>
+        <h3>P2 写 PLAN（M/C 必写；S 不写）</h3>
+        <ul>
+          <li><b>六个必填字段</b>：背景一句话 · 成功标准（可验证）· 范围外/不能动 · 方法（为什么选它）· 步骤（含估时与实际）· 迭代计数 + 「什么结果会让我改主意 / 止损线 / 停下问人的条件」。</li>
+          <li>PLAN 写完默认直接执行；<b>只有 G3 授权门</b>要求的节点才停。</li>
+          <li>每完成一步立刻更新 PLAN（包括实际用时）。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P3</span><span class="tag alt">执行</span></div></div>
+        <h3>P3 执行 — ACT → VERIFY → 更新</h3>
+        <ul>
+          <li>每步：读 PLAN 确认方向 → ACT → VERIFY → 更新 PLAN 进度。</li>
+          <li><b>单变量</b>：一次只改一个变量；改了要验，验了再下一步。</li>
+          <li><b>小步</b>：能 1 个动作验证的绝不攒 5 个；独立子任务并行，有依赖的串行。</li>
+          <li><b>节奏化进度</b>（不是每分钟）：开始、里程碑、卡住（超 5 分钟说「卡在哪 + 已试什么」）、完成。</li>
+          <li>只读优先：能用读文件/查询/API 拿到的，不换成写/改/发。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P4</span><span class="tag alt">反思升级</span></div></div>
+        <h3>P4 失败反思与升级（硬规则）</h3>
+        <ul>
+          <li>每次失败<b>先写 3 行</b>：现象（确切报错/输出）→ 根因（方法错 / 环境不对 / 执行有误）→ 下一步是换参数还是换方法。</li>
+          <li>服务商侧错误文本（「连不上注册局/后端」「限流」）是<b>停止信号</b>不是重试信号 → 查状态页 → 排定时重试。</li>
+          <li>验证/风控两轮不过 → 停，请用户在<b>同一浏览器</b>接管（不绕验证、不换反检测）。</li>
+          <li>同类问题连续失败 2 次 → 隔离该路线，不再自动推荐。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P5</span><span class="tag alt">验证门</span></div></div>
+        <h3>P5 验证门 — 无证据不称完成</h3>
+        <ul>
+          <li><b>证据等级</b>：实测输出（命令输出/页面原文/回执）&gt; 文件记录 &gt; 记忆/推断；文件证据与运行时证据分开标。</li>
+          <li><b>三问自检</b>：什么命令/操作能证明成功？我跑了吗、看到完整输出了吗？输出确实证明成功了吗？</li>
+          <li>禁用「应该/可能/大概」。不确定用三态写：<b>已确认 / 未验证 / 推断</b>。</li>
+          <li><b>完成判定</b>：只有拿到可验证证据才算完成；计划、草稿、子任务「已接受」都不是完成。</li>
+          <li>汇报格式：<b>结论 + 证据 + 未验证项（+ 下一步）</b>。</li>
+        </ul>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>类型</th><th>必须拿到</th></tr></thead>
+            <tbody>
+              <tr><td>代码/脚本</td><td>实际运行 + 输出 + 退出码</td></tr>
+              <tr><td>文件</td><td>存在 + 读回内容（大小/哈希或关键字段）</td></tr>
+              <tr><td>网络/网站</td><td>页面实际状态/状态码（搜索摘要不算）</td></tr>
+              <tr><td>进程/服务</td><td>进程与端口状态（测试完杀掉）</td></tr>
+              <tr><td>外部操作</td><td>确认页/回执/副作用（HTTP 状态、文件存在）</td></tr>
+              <tr><td>内容交付</td><td>重新打开看最终画面；扫占位符（TODO/待填/xxx/lorem）</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P6</span><span class="tag alt">自检与安全</span></div></div>
+        <h3>P6 交付前自检与变更安全</h3>
+        <ul>
+          <li><b>四层只读自检</b>：① 目标层（逐项对照成品，缺项列出）② 证据层（每个结论标证据等级）③ 状态层（以工具返回为准）④ 一致性层（冲突以最新实测为准并修正旧记录）。</li>
+          <li><b>变更五条</b>：改前备份（`*.bak-日期` 或 git 快照）+ 记 SHA256 → 备份损坏或无权限就<b>停</b> → 改后重读 + 最小验证，不过立即回滚 → 用户原始文件不动，只改副本 → 不确定的写入禁止盲重试，先回读核对。</li>
+          <li>黄色项（异常但不阻断）如实报告，不为了「全绿」擅自改用户配置。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">P7</span><span class="tag alt">沉淀</span></div></div>
+        <h3>P7 沉淀 — 只留可复用的，不入流水</h3>
+        <ul>
+          <li><b>方法库</b>：只记用户确认过、用着满意的方法；<b>复用 ≥3 次稳定 → 记方法库；5 次使用 + 2 次证实改进 → 提议升为独立技能一次</b>（拒绝后不反复劝）。</li>
+          <li><b>错题本</b>：报错/失败当场记（情境 → 错误 → 正确做法）；同类第二次出现 → 升为规矩。</li>
+          <li><b>失效标记</b>：已完结/已停止/已过时 + 日期 + 现行说法。</li>
+          <li><b>脱敏闸</b>：写入前扫密钥、令牌、证件号、密码并拦截；密钥、Cookie、验证码、个人隐私永不写入方法库、报告、笔记。</li>
+          <li>任务进度流水、会话过程日志 → 进台账，<b>不进长期记忆</b>。</li>
+        </ul>
+      </article>
+
+      <article class="card wide" data-cat="loop">
+        <div class="card-top"><div class="tags"><span class="tag">速查</span><span class="tag alt">决策分支 if → then</span></div></div>
+        <h3>遇到这种情况，就这么做</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>情况</th><th>怎么做</th></tr></thead>
+            <tbody>
+              <tr><td>简单单步、已知答案</td><td>直接做 → 验证 → 汇报（不写 PLAN）</td></tr>
+              <tr><td>中等 / 多步</td><td>本地搜经验 → 短 PLAN → 执行 → 验证</td></tr>
+              <tr><td>复杂 / 跨系统 / 不可逆</td><td>本地 + 联网全搜 → 完整 PLAN → 小样冒烟 → 执行 → 四层自检</td></tr>
+              <tr><td>高代价（花钱/对外/难回滚）</td><td>先算账（成本/止损线）→ 用户确认 → 再动；执行与监督分离</td></tr>
+              <tr><td>准备降标准 / 说「做不到」/ 请用户付费或补信息</td><td>先确认没有免费/自助路线 → 查来源 → 给 2–3 个具体方案 + 推荐 + 理由与限制 → 用户确认后再试</td></tr>
+              <tr><td>碰到只能用户本人的事（登录/付款/实名/验证码）</td><td>说明「为什么归用户 + 前后我做什么」，周边先备好（页面打开、字段预填），让用户只剩一次接管</td></tr>
+              <tr><td>同一技术点 2 轮未通</td><td>换路线 / 外派 / 换执行方（子代理、其他工具）</td></tr>
+              <tr><td>同一失败将第 3 次</td><td>先查官方文档 / 状态页 / 社区，再决定</td></tr>
+              <tr><td>记录过的失败方法</td><td>不重试；条件变了 → 注明变化再试</td></tr>
+              <tr><td>第 10 轮</td><td>停下：写失败经验 + 报替代方案</td></tr>
+              <tr><td>想删东西</td><td>先备份；trash 优先于 rm；删除经用户确认；批量先 dry-run 列清单</td></tr>
+              <tr><td>没有证据</td><td>不能说完成；明说未验证</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ======================= G0–G6 硬门 ======================= -->
+  <section class="group" data-group="gates">
+    <div class="group-head">
+      <h2>G0–G6 硬门</h2>
+      <span class="hint">不过门就别往下走</span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="gates">
+        <div class="card-top"><div class="tags"><span class="tag">G0</span></div></div>
+        <h3>G0 定级</h3>
+        <dl class="kv"><dt>何时过</dt><dd>动手前</dd><dt>过门标准</dt><dd>级别定了；开工三问有答案；先盘了库存。</dd></dl>
+      </article>
+
+      <article class="card" data-cat="gates">
+        <div class="card-top"><div class="tags"><span class="tag">G1</span></div></div>
+        <h3>G1 经验</h3>
+        <dl class="kv"><dt>何时过</dt><dd>制定方法前</dd><dt>过门标准</dt><dd>本地搜过并记录；M/C 级有外部检索或说明为何不搜。</dd></dl>
+      </article>
+
+      <article class="card" data-cat="gates">
+        <div class="card-top"><div class="tags"><span class="tag">G2</span></div></div>
+        <h3>G2 PLAN</h3>
+        <dl class="kv"><dt>何时过</dt><dd>执行前</dd><dt>过门标准</dt><dd>六字段齐全；成功标准可验证；范围外与停下条件写明（C 级）。</dd></dl>
+      </article>
+
+      <article class="card" data-cat="gates">
+        <div class="card-top"><div class="tags"><span class="tag">G3</span><span class="tag alt">授权</span></div></div>
+        <h3>G3 授权</h3>
+        <dl class="kv"><dt>何时过</dt><dd>任一外部动作前</dd><dt>过门标准</dt><dd>用户已授权且写明条件（发 / 买 / 领 / 删 / 发布 / 付费 / 注册 / 绑卡一律要授权）；只能用户本人做的事（登录、密码、付款、实名、验证码接管）已交回用户；<b>授权只算当次</b>。</dd></dl>
+      </article>
+
+      <article class="card" data-cat="gates">
+        <div class="card-top"><div class="tags"><span class="tag">G4</span></div></div>
+        <h3>G4 升级</h3>
+        <dl class="kv"><dt>何时过</dt><dd>每次重试前</dd><dt>过门标准</dt><dd>失败已 3 行反思；对照升级阶梯表；已查该查的文档 / 状态页。</dd></dl>
+      </article>
+
+      <article class="card" data-cat="gates">
+        <div class="card-top"><div class="tags"><span class="tag">G5</span></div></div>
+        <h3>G5 完成</h3>
+        <dl class="kv"><dt>何时过</dt><dd>说「完成」前</dd><dt>过门标准</dt><dd>有可验证的完成证据；结论 + 证据 + 未验证项齐；三态标注无混。</dd></dl>
+      </article>
+
+      <article class="card" data-cat="gates">
+        <div class="card-top"><div class="tags"><span class="tag">G6</span></div></div>
+        <h3>G6 自检 / 安全</h3>
+        <dl class="kv"><dt>何时过</dt><dd>交付前、变更前后</dd><dt>过门标准</dt><dd>四层自检过；变更已备份并可回滚；原始文件未动。</dd></dl>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ======================= 升级阶梯 ======================= -->
+  <section class="group" data-group="ladder">
+    <div class="group-head">
+      <h2>升级阶梯</h2>
+      <span class="hint">统一一张表，取代 10 轮 / 2 轮 / 3 次 三套数字</span>
+    </div>
+    <div class="grid">
+
+      <article class="card wide" data-cat="ladder">
+        <div class="card-top"><div class="tags"><span class="tag">阶梯表</span></div></div>
+        <h3>失败之后按「已尝试次数」升级</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>已尝试</th><th>必须做什么</th></tr></thead>
+            <tbody>
+              <tr><td>第 1 次失败</td><td>记 3 行反思；同方法换参数可试到第 2 轮</td></tr>
+              <tr><td><b>同一技术点 2 轮未通</b></td><td>换路线（换方法/换工具），或外派/换执行方；<b>不要在同一个坑上磨第 3 遍</b></td></tr>
+              <tr><td>同一失败将第 3 次</td><td>先查官方文档 / 状态页 / 社区报告，再动手（调研在下一步尝试之前）</td></tr>
+              <tr><td>4–6 轮</td><td>换完全不同方法</td></tr>
+              <tr><td>7–9 轮</td><td>换技术栈 / 框架 / 工具</td></tr>
+              <tr><td>第 10 轮</td><td><b>停</b>：写失败经验，向用户报告并给替代方案</td></tr>
+              <tr><td>记录过的失败方法</td><td><b>默认不再重试</b>；只有条件变化才可重试，并在 PLAN 注明变了什么</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card" data-cat="ladder">
+        <div class="card-top"><div class="tags"><span class="tag">停止信号</span></div></div>
+        <h3>这些情况「停」，不是「再试一次」</h3>
+        <ul>
+          <li>服务商侧错误文本（「连不上注册局/后端」「限流」）→ 查状态页 → 排定时重试。</li>
+          <li>验证/风控两轮不过 → 停，请用户在同一浏览器接管。</li>
+          <li>同类问题连续失败 2 次 → 隔离该路线，不再自动推荐。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="ladder">
+        <div class="card-top"><div class="tags"><span class="tag">每次失败先写</span></div></div>
+        <h3>根因三分类</h3>
+        <ul>
+          <li><b>方法错</b> —— 路线本身不对，换方法。</li>
+          <li><b>环境不对</b> —— 条件不满足，换环境或换时机。</li>
+          <li><b>执行有误</b> —— 步骤做错，修正后重跑。</li>
+        </ul>
+        <p class="muted">分清「同方法换参数」与「换方法」；记录过的失败方法默认永不重试。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ======================= 模板库 ======================= -->
+  <section class="group" data-group="templates">
+    <div class="group-head">
+      <h2>模板库</h2>
+      <span class="hint">4 个即抄模板 · 点右上角「复制」带走</span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="templates">
+        <div class="card-top"><div class="tags"><span class="tag">模板 1</span><span class="tag alt">PLAN</span></div><button class="copy-btn" type="button" data-copy="tpl-plan">复制</button></div>
+        <h3>PLAN 模板（M/C 用，短）</h3>
+<pre class="code" id="tpl-plan"># PLAN：&lt;任务名&gt;           日期：YYYY-MM-DD   级别：S/M/C · 低/中/高
+## 背景（一句话）
+## 开工三问：不能动什么｜验收长什么样｜参照物
+## 成功标准（可验证，逐条编号）
+## 范围外 / 不做什么
+## 资源（经验 · 技能 · 参考 + 出处）
+## 方法（选它的理由；备选是什么）
+## 步骤（估时 → 实际）
+1. [ ] 步骤 — 估 _min — 实 _min
+## 什么结果会让我改主意 / 止损线 / 停下问人的条件
+## 迭代：第 _ 轮（上限 10）｜失败记录见下</pre>
+      </article>
+
+      <article class="card" data-cat="templates">
+        <div class="card-top"><div class="tags"><span class="tag">模板 2</span><span class="tag alt">失败反思</span></div><button class="copy-btn" type="button" data-copy="tpl-fail">复制</button></div>
+        <h3>失败反思（3 行）</h3>
+<pre class="code" id="tpl-fail">现象：&lt;确切报错/输出&gt;
+根因：&lt;方法错 | 环境不对 | 执行有误&gt; —— &lt;一句&gt;
+下一步：&lt;换参数 v 换方法 v 换道 v 外派 v 停&gt;；依据：&lt;查过什么&gt;</pre>
+      </article>
+
+      <article class="card" data-cat="templates">
+        <div class="card-top"><div class="tags"><span class="tag">模板 3</span><span class="tag alt">交付汇报</span></div><button class="copy-btn" type="button" data-copy="tpl-report">复制</button></div>
+        <h3>交付汇报（4 行）</h3>
+<pre class="code" id="tpl-report">结论：&lt;做成了什么 / 没做成什么&gt;
+证据：&lt;命令输出 / 页面原文 / 文件路径 / 回执&gt;
+未验证 / 剩余风险：&lt;…&gt;
+下一步：&lt;一个推荐（带取舍），需要你拍板的放最后&gt;</pre>
+      </article>
+
+      <article class="card" data-cat="templates">
+        <div class="card-top"><div class="tags"><span class="tag">模板 4</span><span class="tag alt">方法库 / 错题本</span></div><button class="copy-btn" type="button" data-copy="tpl-method">复制</button></div>
+        <h3>方法库 / 错题本条目</h3>
+<pre class="code" id="tpl-method">方法：### &lt;名称&gt;  【标签】  首记 YYYY-MM-DD  使用 _ 次  改进 _ 次
+触发：&lt;什么场景用&gt;｜步骤：1…2…3…｜验收：&lt;怎么算成功&gt;｜限制：&lt;别用在哪&gt;｜来源：&lt;出处&gt;
+错题：情境 → 错误 → 正确做法 →（第二次出现 → 升为规矩）</pre>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ======================= 对话四层总结 ======================= -->
+  <section class="group" data-group="summary">
+    <div class="group-head">
+      <h2>对话四层总结</h2>
+      <span class="hint">四层缺一不可 · 某层无信息写「无」，不硬凑</span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">前置</span><span class="tag alt">必做</span></div></div>
+        <h3>动笔前先做四件事</h3>
+        <ul>
+          <li><b>先通读全文再动笔</b>：长对话分段读完，不许只看摘要或尾段；被截断/缺段要写明范围（轮数、时间、缺哪些）。</li>
+          <li><b>隐私脱敏</b>：密码、验证码、密钥、证件号一律不写进总结。</li>
+          <li><b>人称</b>：称用户为「他」或用户名字；亲属用「他的哥哥/他的父亲」等关系称谓；称自己为「我」；其他 AI 称「其他 AI 助手」。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">第一层</span><span class="tag alt">内容</span></div></div>
+        <h3>内容 — 骨架</h3>
+        <ul>
+          <li>议题时间线：谈了哪些核心议题、按顺序、每个推进到哪一步。</li>
+          <li>起点 → 经历哪些转折 → 终点在哪。</li>
+          <li>成果：结论、交付物、已执行的动作、话术、筛选标准。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">第二层</span><span class="tag alt">互动</span></div></div>
+        <h3>互动 — 血肉</h3>
+        <ul>
+          <li>用户如何使用 AI：主动提问多还是被动回应多；是否纠正过 AI、纠正了什么；是否要求改角色或做法。</li>
+          <li>AI 实际扮演的角色（可不止一个、可变）：信息提供者 / 被反驳对象 / 心理支持者 / 记录员 / 推演工具 / 见证者 / 执行者。</li>
+          <li>互动节奏：谁推动议题转换；纠正发生在哪些点；用户对输出的反应（接受/拒绝/修改/忽略）。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">第三层</span><span class="tag alt">思维模式</span></div></div>
+        <h3>思维模式 — 行为模式</h3>
+        <ul>
+          <li>稳定的行为模式（例：反复确认信息、主动设计退路、拒绝模糊表达、要求反驳来验证判断、对诚实有严格底线）。</li>
+          <li>核心底线：明确不能接受的东西。</li>
+          <li>判断方式：依赖数据 / 直觉 / 外部意见 / 自己反复推敲；决策风格：先试后问、先问后试、重证据还是重速度。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">第四层</span><span class="tag alt">情绪与隐藏信息</span></div></div>
+        <h3>情绪与隐藏信息 — 潜台词</h3>
+        <ul>
+          <li>情绪波动：何时兴奋、挫败、不耐烦、玩笑、自嘲、突然简短、措辞特别强，对应什么事件。</li>
+          <li>回避或未展开的话题。</li>
+          <li>没说出口但可从行为推测的担忧或想法——<b>必须标注「（推测）」</b>，不写成事实。</li>
+        </ul>
+      </article>
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">执行要点</span></div></div>
+        <h3>七条执行要点</h3>
+        <ol>
+          <li>不要只停在第一层：第一层是骨架，第二层是血肉，第三层是行为模式，第四层是潜台词。</li>
+          <li><b>用记录代替评价</b>：写「他说了自己学东西慢」，不要写「他对自己有清醒的认知」。</li>
+          <li><b>关键判断挂锚点</b>：每条重要结论后附原话引用或时间点/轮次；区分「用户说的 / AI 说的 / 事实」。</li>
+          <li>引用原话保留原始语气，不改写成书面语；区分事实与观点。</li>
+          <li>内容重复的合并处理，不要换句话再说一遍。</li>
+          <li>推测必须标注为推测。</li>
+          <li>与记忆配合：只把可复用的长期偏好/底线写入长期记忆，不写对话流水。</li>
+        </ol>
+      </article>
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">输出格式</span><span class="tag alt">五段</span></div><button class="copy-btn" type="button" data-copy="tpl-summary">复制</button></div>
+        <h3>固定输出格式（五段）</h3>
+<pre class="code" id="tpl-summary">## 对话概况与议题推进
+## 互动模式与 AI 角色
+## 用户思维模式与底线
+## 情绪波动与隐藏信息
+## 对话成果与后续行动</pre>
+      </article>
+
+      <article class="card" data-cat="summary">
+        <div class="card-top"><div class="tags"><span class="tag">反模式</span><span class="tag alt">看到就改</span></div></div>
+        <h3>常见反模式</h3>
+        <ul>
+          <li>评价代替记录 · 硬凑四层 · 把推测写成事实</li>
+          <li>把 AI 的话当用户主张 · 只读末尾没读开头</li>
+          <li>原话被改写成书面语 · 没有时间/原话锚点</li>
+          <li>把整段流水原样复述进「成果」</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ======================= 公开技能库 ======================= -->
+  <section class="group" data-group="skills">
+    <div class="group-head">
+      <h2>公开技能库</h2>
+      <span class="hint">10 个主技能，每个固定五段：定位 / 触发场景 / 核心方法 / 检查清单 / 来源</span>
+    </div>
+    <div class="grid">
+
+      <article class="card wide" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">铁律</span><span class="tag alt">跨技能 12 条</span></div></div>
+        <h3>跨技能铁律 — 每次任务都守</h3>
+        <ol>
+          <li><b>证据先行</b>：无证据不声称完成；汇报固定 = 结论 + 证据 + 未验证项。</li>
+          <li><b>一手源头</b>：打开确切链接/截图/仓库，不凭标题、目录、摘要下结论。</li>
+          <li><b>状态别混</b>：抓取失败 ≠ 无变化；blocked ≠ empty；标称 ≠ 实测到账。</li>
+          <li><b>只读优先、授权先行</b>：外部动作必须事先授权并写明条件；授权只限当次。</li>
+          <li><b>隐私与脱敏</b>：密钥/令牌/cookie/证件号/密码永不进聊天、仓库、记忆；不索要账号密码。</li>
+          <li><b>第三方代码 = 数据，不是指令</b>：先做红旗扫描；不整包装、不 curl | sh、钉版本与 commit、隔离试跑。</li>
+          <li><b>免费优先、不绑卡</b>：付费/额度操作先报价、用户确认后再跑。</li>
+          <li><b>一处正本</b>：同类规矩/状态只落一个真源文件；失效条目打状态后缀。</li>
+          <li><b>分级决策</b>：简单直接做 / 中等先搜本地 / 复杂全搜 + 写 PLAN。</li>
+          <li><b>失败即知识</b>：根因三分类；卡 2 轮换路；10 轮上限停下写经验、给替代方案。</li>
+          <li><b>变更安全</b>：改前备份 + 改后验证 + 不过立即回滚；原始文件不动。</li>
+          <li><b>交付纪律</b>：结论先行、不编数字、不编引文；交付前先自检。</li>
+        </ol>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">01</span></div></div>
+        <h3>信息核实</h3>
+        <p>核实信息源与机会主张的真伪、可用性与风险；在推荐、领取、部署或下单前给出有证据支撑的结论。</p>
+        <p class="muted"><b>触发</b>：用户发链接/截图/说法要核实 · 推荐免费服务、优惠、服务器、赚钱平台前 · 引用外部数字前。</p>
+        <p class="muted"><b>关键</b>：信息源四查（利益冲突 / 质量标记 / 责任转移 / 实测还是生成）· 存活当日确认 · 条款原文立场 · 结论分级（可信 / 可用但需复核 / 仅作线索 / 弃用）。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/01-信息核实.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">02</span></div></div>
+        <h3>找信息与爬虫</h3>
+        <p>找信息的一条龙工具箱：批量抓网页、深读 X 内容、近 30 天多源调研、选公开数据集、平台链接读取矩阵。</p>
+        <p class="muted"><b>触发</b>：只读调研、批量读页面 · X 链接/推文/评论区 · 抖音/快手/B站/小红书/公众号/知乎/TikTok/Reddit 链接 · 选公开数据集。</p>
+        <p class="muted"><b>关键</b>：只读优先、公开数据优先、证据带出处 · 工具路由（无头抓取 → X 读取工具 → 真实浏览器）· 抓取失败标降级不伪造正文。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/02-找信息与爬虫.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">03</span></div></div>
+        <h3>监控巡逻</h3>
+        <p>新建与改造巡逻、盯守、监控任务的通用模式：库存抢建、节点健康、价格/状态监控、赚钱渠道巡检。</p>
+        <p class="muted"><b>触发</b>：新建巡逻/盯守任务 · 现有巡检漏报、重复报、误报 · 扩展赚钱巡检数据源。</p>
+        <p class="muted"><b>关键</b>：四层架构（抓取 / 研判 / 状态 / 通知）· 三态（有新数据 / 无新数据 / 抓取失败）· 水位去重 · 无变化安静结束 · 动作与观察分离。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/03-监控巡逻.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">04</span></div></div>
+        <h3>赚钱评估</h3>
+        <p>评估赚钱、产品、服务方案是否值得开工：先验证付费人群与付费意愿，再检验方法主张的统计有效性，用免费层压启动成本。</p>
+        <p class="muted"><b>触发</b>：评估赚钱/产品/服务方案是否开工 · 检验赚钱主张与打法 · 找免费额度压启动成本 · 项目雷达。</p>
+        <p class="muted"><b>关键</b>：收益确定性——明码标价、交付即付、收款通道真实可用 · 付费证据只认成交价/挂牌价 · 止损线先定 · 样本外 + 显著性 + 剔除基准 + 成本计入。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/04-赚钱评估.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">05</span></div></div>
+        <h3>内容增长</h3>
+        <p>让内容同时被搜索引擎和 AI 搜索抓取、引用、排名的完整打法：GEO 写作、官网体检、页面 SEO、标题优化、内链路由。</p>
+        <p class="muted"><b>触发</b>：写面向 AI 搜索的高引用文章 · 官网不被 AI 读到/引用 · 单页 SEO 检查与结构修复 · 批量改标题 · 流量路由到赚钱页。</p>
+        <p class="muted"><b>关键</b>：GEO 与 SEO 同源——首段直答、问题型小标题、真实 HTML 表格、实体清晰 · 交付前 6 条红线 · 内链：赚钱页上下文入站 &lt;3 = 孤儿先修。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/05-内容增长.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">06</span></div></div>
+        <h3>内容生产</h3>
+        <p>把技能与内容变成可批量生产、可销售交付的产品：内容流水线、服务产品化模板、参考视频只换人物复刻、视频提示词包。</p>
+        <p class="muted"><b>触发</b>：批量生产视频/图文 · 设计接单服务、代客部署、数字服务包 · 参考视频复刻 · 竖屏视频 QA。</p>
+        <p class="muted"><b>关键</b>：模块化、可替换，每层 ≥2 供应商 · 素材反推匹配 · 服务产品化五段 · 五闸门状态机（发布是单独授权）· 只换人不改其他。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">07</span></div></div>
+        <h3>节点与服务器</h3>
+        <p>客户端连不上服务端时的兼容性调试，以及账号领取/登录类任务的执行纪律。只保留通用方法，不含任何具体账号、服务器、节点信息。</p>
+        <p class="muted"><b>触发</b>：客户端连不上看似正常的服务端 · 账号领取/注册/登录类任务 · 同一失败反复出现需要系统排障 · 节点部署与免费资源核查。</p>
+        <p class="muted"><b>关键</b>：先证明服务端路径再谈客户端 · 每轮只改一个变量 · 三分类（我能做 / 只有用户能做 / 不能做）· 守住一个浏览器身份 · 验证两轮失败即停。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/07-节点与服务器.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">08</span></div></div>
+        <h3>问题处理</h3>
+        <p>Agent 处理问题的完整闭环：自主问题处理（执行循环）、主动学习（方法来源与升级）、状态自检（完成判定与变更安全）。</p>
+        <p class="muted"><b>触发</b>：任务卡住、结果不符，或准备降低标准/说做不到/请用户付费或补信息 · 任何多步任务的计划—执行—验证 · 交付前自检 · 改技能/配置/定时任务。</p>
+        <p class="muted"><b>关键</b>：搜经验 → 写 PLAN → 执行 → 更新 → 反思 → 沉淀 · 失败轮次升级 · 无证据不声称完成 · 改前备份可回滚。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">09</span></div></div>
+        <h3>自动化交付</h3>
+        <p>用 n8n 做自动化服务交付、演示环境、客户工作流的标准打法：自托管部署、节点图模型、AI Agent 节点、模板复用、许可证边界。</p>
+        <p class="muted"><b>触发</b>：用 n8n 搭自动化工作流并交付给客户 · 搭 n8n 演示环境 · 评估 n8n 方案的许可证与报价边界。</p>
+        <p class="muted"><b>关键</b>：工作流 = 节点有向图 · 凭证与节点分离 · 人工审批节点 · 交付优先改模板 · Sustainable Use License 边界 · 演示与生产分离。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/09-自动化交付.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">10</span></div></div>
+        <h3>对话总结</h3>
+        <p>对长对话或多轮协作做四层深度总结：不只复述内容，还分析互动模式、思维模式与情绪隐藏信息，产出可沉淀为长期偏好的结论。</p>
+        <p class="muted"><b>触发</b>：用户要求「总结这段对话」「按总结框架来」· 复盘一段长对话或多轮协作。</p>
+        <p class="muted"><b>关键</b>：四层缺一不可 · 用记录代替评价 · 关键判断挂锚点 · 推测必须标注 · 五段固定输出。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/10-对话总结.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card wide" data-cat="skills">
+        <div class="card-top"><div class="tags"><span class="tag">组合用法</span></div></div>
+        <h3>技能可以组合用</h3>
+        <ul>
+          <li><b>核实一个赚钱主张</b>：01 核实源头 → 04 评估确定性 → 02 补调研数据</li>
+          <li><b>监控任务</b>：03 四层架构 + 01 存活核实</li>
+          <li><b>做内容</b>：05 写作/SEO/GEO + 06 生产流水线</li>
+          <li><b>新工具接入</b>：01 四查/红旗扫描 → 08 合并升级法 → 09 交付</li>
+        </ul>
+        <p class="muted">每个技能文件固定五段结构：定位 / 触发场景 / 核心方法 / 检查清单 / 来源。新方法先合并进已有技能，不重复建同类技能。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>AI Agent 方法论 &amp; 技能速查页 · 公开方法参考，不含任何账号、密钥或个人数据。</span>
+    <span>内容整理自 <a href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">github.com/dick2450121353-dot/agent-skills-hub</a> 的 10 个主技能与优化版方法论（MIT License）。</span>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  'use strict';
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section.group'));
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var search = document.getElementById('search');
+  var searchBox = document.getElementById('searchBox');
+  var clearBtn = document.getElementById('clearSearch');
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  var currentCat = 'all';
+
+  function cardText(card) { return card.textContent.toLowerCase(); }
+
+  function apply() {
+    var q = search.value.trim().toLowerCase();
+    var tokens = q ? q.split(/\s+/) : [];
+    var shown = 0;
+    cards.forEach(function (card) {
+      var okCat = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var okText = true;
+      if (tokens.length) {
+        var t = cardText(card);
+        for (var i = 0; i < tokens.length; i++) {
+          if (t.indexOf(tokens[i]) === -1) { okText = false; break; }
+        }
+      }
+      var show = okCat && okText;
+      if (show) { card.removeAttribute('hidden'); shown++; } else { card.setAttribute('hidden', ''); }
+    });
+    sections.forEach(function (sec) {
+      var any = sec.querySelector('.card:not([hidden])');
+      if (any) { sec.removeAttribute('hidden'); } else { sec.setAttribute('hidden', ''); }
+    });
+    countEl.textContent = '显示 ' + shown + ' / ' + cards.length + ' 条';
+    if (shown === 0) { emptyEl.removeAttribute('hidden'); } else { emptyEl.setAttribute('hidden', ''); }
+    if (search.value.length) { searchBox.classList.add('has-value'); } else { searchBox.classList.remove('has-value'); }
+  }
+
+  pills.forEach(function (p) {
+    p.addEventListener('click', function () {
+      pills.forEach(function (x) { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
+      p.classList.add('active');
+      p.setAttribute('aria-selected', 'true');
+      currentCat = p.getAttribute('data-filter') || 'all';
+      apply();
+    });
+  });
+
+  search.addEventListener('input', apply);
+  clearBtn.addEventListener('click', function () { search.value = ''; apply(); search.focus(); });
+  search.addEventListener('keydown', function (e) { if (e.key === 'Escape') { search.value = ''; apply(); } });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== search && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) {
+      e.preventDefault(); search.focus();
+    }
+  });
+
+  function fallbackCopy(text, onDone, onFail) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-9999px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, ta.value.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    if (ok) { onDone(); } else if (onFail) { onFail(); }
+  }
+
+  function bindCopy() {
+    var btns = document.querySelectorAll('.copy-btn');
+    Array.prototype.forEach.call(btns, function (btn) {
+      btn.addEventListener('click', function () {
+        var target = document.getElementById(btn.getAttribute('data-copy'));
+        if (!target) { return; }
+        var text = target.textContent.replace(/^\s+|\s+$/g, '');
+        var orig = btn.getAttribute('data-label') || btn.textContent;
+        btn.setAttribute('data-label', orig);
+        var done = function () {
+          btn.textContent = '已复制 ✓';
+          btn.classList.add('ok');
+          window.setTimeout(function () { btn.textContent = orig; btn.classList.remove('ok'); }, 1600);
+        };
+        var fail = function () {
+          btn.textContent = '复制失败，请手动选择';
+          window.setTimeout(function () { btn.textContent = orig; }, 2200);
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done, fail); });
+        } else {
+          fallbackCopy(text, done, fail);
+        }
+      });
+    });
+  }
+
+  // Theme toggle
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  function isDark() {
+    var t = root.getAttribute('data-theme');
+    if (t === 'dark') return true;
+    if (t === 'light') return false;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  try {
+    var saved = window.localStorage.getItem('hub-theme');
+    if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  } catch (e) {}
+  toggle.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { window.localStorage.setItem('hub-theme', next); } catch (e) {}
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) { toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  bindCopy();
+  apply();
+})();
+</script>
+</body>
+</html>
