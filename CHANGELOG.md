@@ -594,3 +594,8 @@
 - 补齐未合并项：05 并入草稿占位与编辑学习（本地 posting-techniques 12-27 新增，只借方法）；08 新增账号领取与派活预检入口指针（本地 account_claim_preflight 为正本，摘要+保留理由+重评触发，不抄全文防漂移），aux 索引同步登记。
 - 本地修复：account_claim_preflight 补 name/description frontmatter，技能体检由 FAIL（2 errors）恢复 0 errors（警告为既有膨胀/文档示例，不在本轮改）。
 - 候选/备用保留不删：既有各主技能候选小节不变；muse-self-guide 仍记 08 候选（可选包默认不装、逐个问用户）；account_claim_preflight 暂保留独立，重评触发见 08。
+
+## 2026-12-28 雷达修订（05:20轮）
+- 08 新增开放式改进先选透镜再谈证据（improve 无许可证只借方法）；06 新增口播剪辑单 plan 文件与渲染前核词（kinetic-reel-editor MIT 只借方法，抠图模型 GPL 单独核）、代码短片确定性时钟与看帧改最假处（motion-studio MIT 只借方法）。三仓整包未装、代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 克隆壳，web scraping/crawler 无合格（反检测类隔离），free vps 教程/空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓为运营/发布/登录态腿）；HN Algolia 断连、Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无合格，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 23 条人工复核：付费促销/拼车/求购/模型/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
