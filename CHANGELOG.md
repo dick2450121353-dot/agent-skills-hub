@@ -615,3 +615,9 @@
 - 08 新增能力与安全分开打分、离线先验再碰真桌面（inclusionAI/Agent-Venus Apache-2.0 100星fork9：能力/安全分账、合成图离线验坐标、远程代码开关先审；模型未下载、作者数字未复核）；08 新增代码翻译同输入差分与注错自检（cmdr-chara/blood-anything 46星fork2 无许可证只借方法：同输入双跑、临时副本注错、译不了留 TODO 指源、覆盖率入报告）。自写检查器 5/5 PASS，三仓整包未装、代码未运行；许可证限制再分发的候选仓已筛除不整合。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 高星克隆壳，web scraping/crawler 无合格，free vps 无合格，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或运营/发布/登录态腿）。HN Algolia 断连、Firebase 备份为已知新闻，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403/free-for-dev 403 已知），新增 20 条人工复核：付费促销/求购/抽奖/模型/资讯噪声剔除，Yunamo 免费域名为已知服务（终身需 5 推荐、非直接可领）。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
+
+## 2026-12-28 雷达修订（23:20轮）
+- 08 新增批量结果按 ID 对账、成功状态不算完成（Dev.to 实测帖：空列表后写覆盖、状态 success；四档检查分工、missing 只重跑一次）；08 新增 AI 审计记录可重建测试（Dev.to 400+ 评论复盘：存值不存指针、清洗后输入、needs_review 独立 outcome、藏结论重建验收）。自写检查器 9/9 PASS，只借方法未装任何包。
+- 03 新增监控时钟归代码、模型不自报看了几次（Dev.to 实测帖：22/30 盲区漏报、自报次数虚高；代码排程计数、最长盲区验收、阈值不事后调）。
+- 筛除/线索：X 线无结果过 scout 门槛（Agent-Reach 为今日已处理）；GitHub 搜索输出本轮未通过安全检查，未深读其中命名仓库、未整合；HN Algolia 断连，V2EX 推广/分享，Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/free-for-dev 403 已知），新增 29 条人工复核：交易出收/抽奖/付费/模型/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
