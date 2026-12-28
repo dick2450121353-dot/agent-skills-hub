@@ -627,3 +627,8 @@
 - 补齐未合并项：02 并入热门链接解析统一入口 parse_any 路由链、抖音 amemv 定版链、解析接口注册表实测状态（通/不通/待测分账）、解析找法与真链测试规矩、Pickle 找免卡资源打法（源排序/淘汰表/三层实测/Keyless 挖法）；本地 information-fetching references/scripts 为正本，本库留摘要指针不抄脚本全文，不带账号进度与 token。
 - 候选/备用保留不删：ALLParse 自部署（卡 impit，重评=上游修或换环境）、short_videos PHP 聚合（重评=部署免费 PHP 托管时）、account_claim_preflight 独立保留（重评见 08）、muse-self-guide 可选包默认不装；既有各主技能候选小节不变。
 - 技能体检 audit_workspace.py PASS（0 errors，20 warnings 为既有膨胀/文档示例）；parse_any.py 与 douyin_parse.py py_compile 通过。
+
+## 2026-12-29 雷达修订（05:20轮）
+- 06 新增教程技能双路线与录屏点击跟随（MXINGXXX/aftereffects-tutorial-skills CC BY-NC-SA 只借方法：索引+配图+脚本示例、界面/脚本双路线同终点、授权不涵盖再发布与商用；isthisben/clot MIT：点击锚点缓动放大、模糊区同变换、音频默认关，管道安装红旗不执行）。自写检查器 6/6 PASS，整包未装、代码未运行。深读输出未过安全检查的三仓本轮未整合、待重扫。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天十组头部多为已处理仓与克隆壳，web scraping/free vps 无合格，平台常驻无新免登录读取工具（小红书新仓星标低或运营/发布腿）。HN Algolia 通无 points≥20 合格帖，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/free-for-dev 403 已知），新增 26 条人工复核：交易出收/付费/模型/资讯噪声剔除，UlziX 美国21区永久免费名额为已知服务新放量（128M NAT、领取方式成员可见、稳定性差评多，未领取）。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
