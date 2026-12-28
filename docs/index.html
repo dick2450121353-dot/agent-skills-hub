@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="AI Agent 方法论与技能速查页：自主问题处理 8 阶段主循环、G0–G6 硬门、统一升级阶梯、4 个可复制模板、四层对话总结框架与 10 个公开技能。支持即时搜索与分类筛选。">
+<meta name="description" content="AI Agent 方法论与技能速查页：自主问题处理 8 阶段主循环、G0–G6 硬门、统一升级阶梯、4 个可复制模板、四层对话总结框架、10 个公开技能与 3 个 GitHub 飙升榜仓库借法（47 张卡片）。支持即时搜索与分类筛选。">
 <meta name="theme-color" content="#3454d1">
 <title>AI Agent 方法论 &amp; 技能速查页</title>
 <style>
@@ -151,12 +151,13 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
   <div class="wrap">
     <span class="badge">agent-skills-hub · 公开速查</span>
     <h1>AI Agent <span>方法论 &amp; 技能速查页</span></h1>
-    <p class="lead">一页读完：自主问题处理的 8 阶段主循环、G0–G6 硬门、统一失败升级阶梯、4 个即抄模板、四层对话总结框架，以及 10 个公开技能的定位与触发场景。支持即时搜索、分类筛选与一键复制，单文件零外部依赖，离线也能打开。</p>
+    <p class="lead">一页读完：自主问题处理的 8 阶段主循环、G0–G6 硬门、统一失败升级阶梯、4 个即抄模板、四层对话总结框架、10 个公开技能的定位与触发场景，以及 3 个 2026-12-28 核实的 GitHub 飙升榜仓库借法。共 47 张卡片，支持即时搜索、分类筛选与一键复制，单文件零外部依赖，离线也能打开。</p>
     <div class="stats">
       <div class="stat"><b>8</b><small>阶段主循环 P0–P7</small></div>
       <div class="stat"><b>G0–G6</b><small>7 道硬门</small></div>
       <div class="stat"><b>4</b><small>可复制模板</small></div>
       <div class="stat"><b>10</b><small>公开技能</small></div>
+      <div class="stat"><b>47</b><small>条目卡片（含 3 张飙升榜）</small></div>
     </div>
     <div class="hero-actions">
       <a class="btn primary" href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
@@ -184,6 +185,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
       <button class="pill" type="button" data-filter="templates" role="tab" aria-selected="false">模板库</button>
       <button class="pill" type="button" data-filter="summary" role="tab" aria-selected="false">对话四层总结</button>
       <button class="pill" type="button" data-filter="skills" role="tab" aria-selected="false">公开技能库</button>
+      <button class="pill" type="button" data-filter="trending" role="tab" aria-selected="false">飙升榜精选</button>
     </div>
   </div>
 </nav>
@@ -722,12 +724,50 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
     </div>
   </section>
 
+  <!-- ======================= 飙升榜精选 ======================= -->
+  <section class="group" data-group="trending">
+    <div class="group-head">
+      <h2>飙升榜精选</h2>
+      <span class="hint">2026-12-28 经 gh api 核实的 3 个 GitHub Trending 仓库 · 只借方法，不整包安装</span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="trending">
+        <div class="card-top"><div class="tags"><span class="tag">飙升榜</span><span class="tag alt">新闻雷达</span></div></div>
+        <h3>Horizon — AI 新闻雷达与中英双语日报</h3>
+        <p>自建 AI 新闻雷达：多源抓取后去重、打分，每天生成英文与中文双语简报。</p>
+        <p class="muted"><b>可借</b>：多源去重 · 打分排序 · 双语日报版式（抓取 → 评分 → 简报三段流水线）。</p>
+        <p class="muted"><b>数据</b>：★21,396 · Python · MIT · 2026-12-28 更新。</p>
+        <a class="src-link" href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon ↗</a>
+      </article>
+
+      <article class="card" data-cat="trending">
+        <div class="card-top"><div class="tags"><span class="tag">飙升榜</span><span class="tag alt">API 逆向</span></div></div>
+        <h3>reverse-api-engineer — 把网站逆向成带类型的 API 客户端</h3>
+        <p>把任意网站逆向成带类型的 API 客户端；适配 Claude Code、Codex、Cursor 与 OpenCode。</p>
+        <p class="muted"><b>可借</b>：网站没有公开 API 时，用结构化客户端查额度、续期、库存，替代整轮浏览器操作。</p>
+        <p class="muted"><b>数据</b>：★14,053 · Python · MIT · 2026-12-28 更新。</p>
+        <a class="src-link" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer ↗</a>
+      </article>
+
+      <article class="card" data-cat="trending">
+        <div class="card-top"><div class="tags"><span class="tag">飙升榜</span><span class="tag alt">技能目录</span></div></div>
+        <h3>agentic-awesome-skills — 4,009+ 个可复用 Agent 技能目录</h3>
+        <p>4,009+ 个可复用的 AI Agent 技能，适配 Claude Code、Codex、Cursor 与 Gemini CLI；AAS Core 提供本地目录发现、Agent 自主选型与方案预览（plan preview），带 CLI、MCP 与插件。</p>
+        <p class="muted"><b>可借</b>：目录发现 + Agent 自主选型 + 方案预览的选型流程；只挑高价值模式，不盲目整包安装。</p>
+        <p class="muted"><b>数据</b>：★55,497 · Python · MIT · 2026-12-27 更新。</p>
+        <a class="src-link" href="https://github.com/sickn33/agentic-awesome-skills" target="_blank" rel="noopener">sickn33/agentic-awesome-skills ↗</a>
+      </article>
+
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap">
     <span>AI Agent 方法论 &amp; 技能速查页 · 公开方法参考，不含任何账号、密钥或个人数据。</span>
-    <span>内容整理自 <a href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">github.com/dick2450121353-dot/agent-skills-hub</a> 的 10 个主技能与优化版方法论（MIT License）。</span>
+    <span>内容整理自 <a href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">github.com/dick2450121353-dot/agent-skills-hub</a> 的 10 个主技能与优化版方法论（MIT License）；飙升榜卡片数据来自对应开源仓库（MIT License），只摘方法、不复制代码。</span>
   </div>
 </footer>
 
