@@ -621,3 +621,9 @@
 - 03 新增监控时钟归代码、模型不自报看了几次（Dev.to 实测帖：22/30 盲区漏报、自报次数虚高；代码排程计数、最长盲区验收、阈值不事后调）。
 - 筛除/线索：X 线无结果过 scout 门槛（Agent-Reach 为今日已处理）；GitHub 搜索输出本轮未通过安全检查，未深读其中命名仓库、未整合；HN Algolia 断连，V2EX 推广/分享，Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/free-for-dev 403 已知），新增 29 条人工复核：交易出收/抽奖/付费/模型/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
+
+## 2026-12-28 每日技能整理（23:44）
+- 盘点：当天雷达/榜单方法已分别入 01/02/03/06/08 并各自推送（05:20、10:45、11:20、17:20、23:20）；本地 custom-skills 当天改动 22 个文件，逐条核对后发现 02 本地新增解析体系未并入本库，本轮补齐，其余 01/03/06/08 与本地同刻对齐、无重复新建、无功能删除。
+- 补齐未合并项：02 并入热门链接解析统一入口 parse_any 路由链、抖音 amemv 定版链、解析接口注册表实测状态（通/不通/待测分账）、解析找法与真链测试规矩、Pickle 找免卡资源打法（源排序/淘汰表/三层实测/Keyless 挖法）；本地 information-fetching references/scripts 为正本，本库留摘要指针不抄脚本全文，不带账号进度与 token。
+- 候选/备用保留不删：ALLParse 自部署（卡 impit，重评=上游修或换环境）、short_videos PHP 聚合（重评=部署免费 PHP 托管时）、account_claim_preflight 独立保留（重评见 08）、muse-self-guide 可选包默认不装；既有各主技能候选小节不变。
+- 技能体检 audit_workspace.py PASS（0 errors，20 warnings 为既有膨胀/文档示例）；parse_any.py 与 douyin_parse.py py_compile 通过。
