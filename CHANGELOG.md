@@ -599,3 +599,13 @@
 - 08 新增开放式改进先选透镜再谈证据（improve 无许可证只借方法）；06 新增口播剪辑单 plan 文件与渲染前核词（kinetic-reel-editor MIT 只借方法，抠图模型 GPL 单独核）、代码短片确定性时钟与看帧改最假处（motion-studio MIT 只借方法）。三仓整包未装、代码未运行。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 克隆壳，web scraping/crawler 无合格（反检测类隔离），free vps 教程/空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓为运营/发布/登录态腿）；HN Algolia 断连、Firebase 备份为已知新闻，V2EX/Dev.to/Product Hunt 无合格，Reddit 公开 JSON 403，skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 23 条人工复核：付费促销/拼车/求购/模型/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-28 每日榜单（10:45）
+- 02 新增多平台读取通道分档与 doctor 体检（Agent-Reach MIT 只借方法，Cookie 复制/CloakBrowser 反检测腿隔离）；06 新增 2D 游戏美术先批母图再批量动作（agent-sprite-forge MIT 只借方法，生成物许可与计费分开）。两仓整包未装、代码未运行。
+- 筛除/线索：Trending 其余 Horizon/linkedin-skills/demolab/MinerU 已处理、reverse-api-engineer 逆向筛除、cinetic 已处理；HN 无合格技能/服务器帖（恶意技能警示已知）；PH T3 Code/Vercel Drives/Railway Express 只记线索（编排重叠/云服务待核），无新免卡可领资源。
+
+## 2026-12-28 雷达修订（11:20轮）
+- 01 新增指标异动双轨基线与无残差分解（burgermato/metric-guard-agent MIT 61星fork0：口径卡、μ±2s 与 Median±3σ_MAD 双轨防基线污染掩蔽、distinct/ratio 真期间核算、LMDI-I 无残差、pending_human_review 不代签；自写检查器 5/5 PASS，整包未装代码未运行）。
+- 06 新增像素资产文本规格与一图判读（corasan/platelet MIT 49星fork3：距离公式形状、颜色步阶查色板、姿势 t 函数、一图判读面、内存先估；管道安装红旗不执行）；06 新增单图转 3D 人物几何门先于多视角修补（justianbuilds/OpenPersonGS MIT 222星fork26：几何门、固定相机自转、开弧接缝、逐点归因；作者数字自报未复核）。三仓整包未装、代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天十组头部多为已处理仓与 fork0 高星克隆壳，web scraping/crawler 无合格（反检测类隔离），free vps 教程/SEO 空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或运营/发布/登录态腿）；yodeput/mused 非官方 Cookie 会话+封号风险+管道安装筛除不装。HN Algolia 通但无 points≥20 合格帖，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 31 条人工复核：交易出收/成品号/抽奖/模型额度/资讯噪声剔除，Yunamo 免费域名为已知服务讨论帖。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增，模型类不报不领。
