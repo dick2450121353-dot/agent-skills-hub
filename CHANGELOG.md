@@ -609,3 +609,9 @@
 - 06 新增像素资产文本规格与一图判读（corasan/platelet MIT 49星fork3：距离公式形状、颜色步阶查色板、姿势 t 函数、一图判读面、内存先估；管道安装红旗不执行）；06 新增单图转 3D 人物几何门先于多视角修补（justianbuilds/OpenPersonGS MIT 222星fork26：几何门、固定相机自转、开弧接缝、逐点归因；作者数字自报未复核）。三仓整包未装、代码未运行。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天十组头部多为已处理仓与 fork0 高星克隆壳，web scraping/crawler 无合格（反检测类隔离），free vps 教程/SEO 空壳隔离，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或运营/发布/登录态腿）；yodeput/mused 非官方 Cookie 会话+封号风险+管道安装筛除不装。HN Algolia 通但无 points≥20 合格帖，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 31 条人工复核：交易出收/成品号/抽奖/模型额度/资讯噪声剔除，Yunamo 免费域名为已知服务讨论帖。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增，模型类不报不领。
+
+## 2026-12-28 雷达修订（17:20轮）
+- 06 新增小世界品味账与共享引擎回归（aimrdy/pixel-worlds MIT 86星fork6：taste.md 压过设计规则、先看联系表、共享引擎改一处拍两个世界、分析最差先行分机器混杂、升级测前测后自动回滚）。
+- 08 新增能力与安全分开打分、离线先验再碰真桌面（inclusionAI/Agent-Venus Apache-2.0 100星fork9：能力/安全分账、合成图离线验坐标、远程代码开关先审；模型未下载、作者数字未复核）；08 新增代码翻译同输入差分与注错自检（cmdr-chara/blood-anything 46星fork2 无许可证只借方法：同输入双跑、临时副本注错、译不了留 TODO 指源、覆盖率入报告）。自写检查器 5/5 PASS，三仓整包未装、代码未运行；许可证限制再分发的候选仓已筛除不整合。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天头部多为已处理仓与 fork0 高星克隆壳，web scraping/crawler 无合格，free vps 无合格，平台常驻无新免登录读取工具（小红书/公众号/抖音新仓星标低或运营/发布/登录态腿）。HN Algolia 断连、Firebase 备份为已知新闻，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403/free-for-dev 403 已知），新增 20 条人工复核：付费促销/求购/抽奖/模型/资讯噪声剔除，Yunamo 免费域名为已知服务（终身需 5 推荐、非直接可领）。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
