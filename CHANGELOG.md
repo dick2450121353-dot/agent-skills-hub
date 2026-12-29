@@ -1,3 +1,8 @@
+## 2026-12-29 — 技能线 19:30 轮整合
+- 06 新增本地海量图库选片：语义粗排与编号联系表单图挑选（udayj/visiongrep MIT 19星fork0：本地粗排+1..N编号联系表单图挑选不逐张入上下文、单条复合描述与分数仅作排序、stdout/stderr 与 0/1/2 三态退出码；RED FLAG README 含 `curl|sh` 管道安装不执行、整包未装未运行、仅借方法）。
+- 筛除/线索：GitHub Trending 日榜/周榜自 19:20 轮（3e26939）后无新合格条目（impeccable/sandbox-runtime/NOCA 已于上轮入库，其余已收录或属引擎/红队/交易/深度伪造/FSL+管道安装）；Product Hunt feed 其余条目中 context-dot-dev/blood-browser 已于 12-27 入 02、Polylane/Loglane 已收、vdsd82/stint（3星0fork，加载三重预算+超限返回已取内容）与 Roque-si/roque（1星0fork）星标过低且核心方法与 02/08/09 重叠仅记线索、其余为付费/商业/桌面应用动态不凑数。
+- 免费资源腿：本轮为技能线，未跑。
+
 ## 2026-12-29 — 技能线 19:20 轮整合（含恢复 12:20/13:20 被并发覆盖片段）
 - 并发恢复：补回被 `0d16bb9`（17:20 雷达轮）误覆盖的今日 12:20 与 13:20 两轮内容——`05` 恢复 `bitjaru/styleseed`、`06` 恢复 `koubou-video-edit` / `claymation` / `transitions.dev` / `ghost-editor`、`CHANGELOG.md` 末尾补回 12:20 与 13:20 记录，同时完整保留 17:20 轮 `05`/`06`/`08` 新增与 12:20 已在 `02` 的 `magic-scraper`。
 - 05 新增前端界面去 AI 味四面定调、精修/重做边界与确定性体检（pbakaus/impeccable Apache-2.0 132454星fork8125：Persuade/Operate/Read/Experience 四面按用途定调、精修与重做不折中、critique/audit 5 维分账、63 条确定性规则+`--report-unused-ignores` 防过期豁免吞错、离线/禁遥测与钩子/Live 脚本风险边界）；08 新增轻量 OS 级双隔离与配置失灵即停（anthropics/sandbox-runtime Apache-2.0 8693星fork778：文件+网络双隔离、读 deny-then-allow 与写 allow-only 不对称优先级、拨号前 IP 黑名单防 DNS 重绑定、损坏配置报错退出不静默回退、`=== true` 严格审批与 `--control-fd` 热更新边界）；09 新增隔离靶机凭证不出沙盒与直连冒烟验收（NVIDIA/NOCA Apache-2.0 14202星fork1279：靶机/沙盒/凭证三分离、Lite 直连 `state_id` 30s 过期与 `body.success`/`return_code` 双核、会话显式 `--status`、轨迹截图防密钥入参）。三仓整包未装、代码未运行。

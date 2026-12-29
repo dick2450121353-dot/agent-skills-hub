@@ -1,5 +1,0 @@
-## 2026-12-29 — 技能线 19:30 轮整合
-- 06 新增本地海量图库选片：语义粗排与编号联系表单图挑选（udayj/visiongrep MIT 19星fork0：本地粗排+1..N编号联系表单图挑选不逐张入上下文、单条复合描述与分数仅作排序、stdout/stderr 与 0/1/2 三态退出码；RED FLAG README 含 `curl|sh` 管道安装不执行、整包未装未运行、仅借方法）。
-- 筛除/线索：GitHub Trending 日榜/周榜自 19:20 轮（3e26939）后无新合格条目（impeccable/sandbox-runtime/NOCA 已于上轮入库，其余已收录或属引擎/红队/交易/深度伪造/FSL+管道安装）；Product Hunt feed 其余条目中 context-dot-dev/blood-browser 已于 12-27 入 02、Polylane/Loglane 已收、vdsd82/stint（3星0fork，加载三重预算+超限返回已取内容）与 Roque-si/roque（1星0fork）星标过低且核心方法与 02/08/09 重叠仅记线索、其余为付费/商业/桌面应用动态不凑数。
-- 免费资源腿：本轮为技能线，未跑。
-
