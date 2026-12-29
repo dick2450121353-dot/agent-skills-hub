@@ -1,0 +1,55 @@
+name: Apply Line2 Snippets
+on:
+  push:
+    branches: [main]
+    paths: ['_tmp/*']
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify pre-hashes, apply snippets, verify post-hashes
+        run: |
+          python3 - << 'EOF'
+          import hashlib, pathlib
+
+          pre = {
+              "CHANGELOG.md": "c051cc79a8ab14a25e91c04d9a333ab498a8a6a1675b1d3ef2afb6c7d5bc6198",
+              "skills/01-信息核实.md": "502a83d4ebf7ef70d7250b87881abb609678268ba419a35a3347ed9c72a3f3bc",
+              "skills/02-找信息与爬虫.md": "6c3dcb53a462000161be55103fc95332f5297b1265ebb48ffdcf5fde50baf67a",
+              "skills/08-问题处理.md": "95481c598b4b2b9360c53d3988878c325cb177f19b6454ffd5b2a6fd6a457bdd",
+          }
+          for path, exp in pre.items():
+              got = hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest()
+              assert got == exp, f"Pre-hash mismatch for {path}: {got} != {exp}"
+
+          cl_head = pathlib.Path("_tmp/cl_head.txt").read_bytes().strip(b"\n") + b"\n\n"
+          pathlib.Path("CHANGELOG.md").write_bytes(cl_head + pathlib.Path("CHANGELOG.md").read_bytes())
+
+          for target, snip in [
+              ("skills/01-信息核实.md", "_tmp/s01_tail.txt"),
+              ("skills/02-找信息与爬虫.md", "_tmp/s02_tail.txt"),
+              ("skills/08-问题处理.md", "_tmp/s08_tail.txt"),
+          ]:
+              orig = pathlib.Path(target).read_bytes().rstrip(b"\n")
+              tail = b"\n\n" + pathlib.Path(snip).read_bytes().strip(b"\n") + b"\n"
+              pathlib.Path(target).write_bytes(orig + tail)
+
+          post = {
+              "CHANGELOG.md": "2f2bf93cedc2350f49fac72d6545f051cccd94b4d2a4bc8e7c0bed293580ca14",
+              "skills/01-信息核实.md": "5d0b840a97b3bc14211e061bc6e39405987d78efcf61f00823517a9c7e87f7bd",
+              "skills/02-找信息与爬虫.md": "8f3753dc28dc9a0addb1a9652c997cf92870ccfe745e269d53624914bb1f3d65",
+              "skills/08-问题处理.md": "e587115857e5067c061f1a2073bafcbc4a15f698ec80d514bd0af4d9ed3ef4c4",
+          }
+          for path, exp in post.items():
+              got = hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest()
+              assert got == exp, f"Post-hash mismatch for {path}: {got} != {exp}"
+          EOF
+          rm -rf _tmp
+          git config user.name "dick2450121353-dot"
+          git config user.email "dick2450121353@gmail.com"
+          git add -A
+          git commit -m "skills(line2): 2026-12-29 21:20 技能线3条(security-audit-skill/langextract/ai-memory)"
+          git push origin main
