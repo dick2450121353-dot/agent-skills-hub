@@ -1,0 +1,231 @@
+- 候选/筛除：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓，web scraping/crawler/free vps/social fetch 为 0；HN Algolia 断开走 Firebase 备份无合格新帖（SSHush 已知）；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-20 — 技能雷达 11:20 轮整合
+- 08 新增 Agent 会话状态四分与回放（patchbay MIT：needs-you 置顶、已停不装忙、每提示词一 run 回放）；01 新增评分≠胜率与演示数据标注（stock-research MIT：示例分示意、合成/真实分标、preview≠生产可用）；06 新增词级时间锁与最难镜头先行（animation-engine Apache-2.0：声音先锁画面跟词、联系表测量；付费合成音腿隔离）。自写检查器 3/3 PASS，整包均不装、仓库代码未运行。
+- 免费资源腿：18 源 16 成功 1 失败 1 降级（LowEndSpirit 429 已知、free-for-dev 403 降级），新增 24 条人工复核：交易/互助助力/资讯噪声剔除；DNSHE 助力升级永久域名为已知服务机制线索（论坛互助帖，非新可领）；Modal Starter $30 仅算力、模型 API 另计费为额度动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+- 候选/筛除：X 线无结果过 scout 门槛；GitHub 近7天多为已处理仓，web scraping/crawler/free vps/wechat article/social fetch 为 0，平台常驻无新免登录读取工具；HN 近24h patchbay 已深读、其余新闻线索；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-20 — 技能雷达 05:20 轮整合
+- 06 新增换角交接包与试片门（muse-swap 无许可证只借方法：segments≤1000字符/>4000停、timeline绝对帧、SHA256SUMS、试片通过复用余段）、架构图 JSON 权威源五格式同名（archlayers MIT：改版保留节点ID、draw.io手改不回流、输出防覆盖）、图文转视频预览门与分轨对齐（Cash-Article-2-Video MIT：15/20秒预览停等批准、分轨全从00:00、参考音频不进混音；付费合成音腿隔离）。自写检查器 3/3 PASS，整包均不装。
+- 免费资源腿：18 源 16 成功 1 失败 1 降级（LowEndSpirit 429 已知、free-for-dev 403 降级），新增 25 条人工复核：交易收号/邀请码套利/虚拟卡讨论/教育邮箱帖/资讯噪声剔除。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（muse-xkit 已知）；GitHub 近7天多为已处理仓，web scraping/crawler/free vps/wechat article/social fetch 为 0，平台常驻无新免登录读取工具；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-19 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（platform-fetch、free-tier-cost、content-pipeline、agent-state-diagnostics、geo-doctor、source-four-checks）对应主技能 02/07/06/08/05/01 已随雷达轮次同步，本轮补齐每日榜单未合并项。
+- 06：并入代码动效导演法（cinetic 只借方法：导演先于组件、双引擎同时间轴契约、草稿抽帧；Remotion 许可证另查，视频暂停记候选触发）。
+- 08：并入推送前独立审查与扫描器信任门（OpenQodex 隔离实测 --help 通、完整审查需登录/Key 不接；写的人不审自己、扫描器先 trust、无 Key 标注 scanner-only）；anarlog 本地会议笔记记候选/备用并写重评触发，orca/superpowers/plugins 重叠只记线索。
+- 当天雷达整合已入主技能：05:20（02 按 host 学通道/串帖四性校验）、11:20（02 FxTwitter 向上串帖、07 免费清单核查日期与绑卡四态、06 发布预检与一稿多发真改门）、17:20（06 秘书模式与上传前检查门、05 留存掉点复盘、08 就绪评分分母纪律）、23:20（05 AI 爬虫三分与审计扣分、01 确定性证据分级与引用存在性门）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/cinetic/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI/context-mode/gemini-skills/anarlog、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
+## 2026-12-19 — 技能雷达 23:20 轮整合
+- 05 新增 AI 爬虫三分（检索/用户抓取/训练，挡训练不丢引用）与审计 ID 分档扣分、双分拆报、Impact÷Effort 快赢排序（Shopify-Theme-Audit-Skill MIT 只借方法，检查器实测）。
+- 01 新增确定性证据分级算术、引用存在性门、偏差清单按设计路由、无全文硬停（Paper-Review-And-Digest MIT 只借方法，检查器实测）。
+
+## 2026-12-19 — 技能雷达 17:20 轮整合
+
+- 06 新增秘书模式与上传前检查门（wechat-article-pipeline-skill 只借方法：口述主线只整理不外扩、检查五项、跳过仅同篇同版、风格改法≥2 篇才升级规则、复制失败写剪贴板前停；AppSecret/已登录浏览器腿红旗隔离）。
+- 05 新增留存掉点复盘与频道内异常值选题（youtube-agent-skill 只借方法：掉点对齐台词回流下一篇、异常值对频道自身中位数、发布须人点头；curl|tar/rm -rf/登录后台腿红旗隔离）。
+- 08 新增就绪评分分母纪律（agentrail 只借方法：emerging 不计分、未观察排除分母、分数标口径不可跨比、影子模式先行；隔离真调用两站 robots 不可达失败关闭）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 21 条人工复核：交易/求助/资讯/促销噪声剔除，1024proxy CDK 帖为已知未核实 promo 不报可领；OpenRouter 新免费模型 INTELLECT-4:free 官网 API 核实价 0（API 方向降级只记）。无新的免卡可领 VPS/云/域名，要卡清单无。free-for-dev 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（scraperx 已知、付费 API、auth_token 红旗类）；GitHub 近 7 天多为已处理仓，web scraping/crawler/social fetch 为 0，free vps 多为 0 星空仓/已知服务引流；HN 近 24h 无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-19 — 技能雷达 11:20 轮整合
+
+- 02 新增 FxTwitter 向上串帖（xpull 只借方法：免登录单帖 JSON 真调用成功、子→父同作者串帖上限 50、付费 Grok 腿隔离、无 SLA 作补位腿）。
+- 07 新增免费清单核查日期与绑卡四态（awesome-free-cloud 只借方法：Card? No/No(application)/Check/Varies、试用≠免费档、可达≠未变，checker 真跑 15/16）。
+- 06 新增发布预检与一稿多发真改门（gzh-article-pipeline 只借方法：开工前配置预检、相似度双指标最大值≤0.60 检查器真跑；AppSecret 落盘/复用登录会话/install 三腿红旗隔离，eCPM 自述未核）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 20 条人工复核：交易/求助/资讯噪声剔除，localhost.cc 进 PSL 为已知服务动态，fj.kg/Zerexa 域名论坛帖未核实不报可领，Qwen/Kiro 额度动态只记。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（muse-xkit 已知、x-twitter-scraper 为付费 API 技能）；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格，平台常驻多为已知大仓；HN 近 24h 无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-19 — 技能雷达 05:20 轮整合
+
+- 02 新增按 host 学通道与串帖四性校验（scraperx 只借方法：回退链按 host 跳过已知失败腿、串帖同会话/同作者 ID/时序/reply_to 四核；stealth/cookie/登录腿红旗隔离整包不装）。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知、free-for-dev 403 降级），新增 20 条 NodeLoc 人工复核：求助/资讯/抽奖/刷 token 自动注册帖全剔除隔离。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（x-scraper-no-api/openscrape 已知）；GitHub 近 7 天多为已处理仓，web scraping/crawler/social fetch 为 0，free vps 无合格，平台常驻多为已知仓；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-18 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（agent-state-diagnostics、monitor-patterns、free-tier-cost、platform-fetch、content-pipeline）对应主技能 08/03/07/02/06 已随雷达轮次同步，本轮补齐未合并项。
+- 08：并入每日榜单 MCP 接入前实测验证（Plumbline：声明≠行为、版本漂移、诱饵凭证自验，隔离实测 lookup pass，付费运行时评审不接）；context-mode、gemini-skills 记候选/备用并写重评触发。
+- 当天雷达整合已入主技能：05:20（08 文档标记/单目录桥、02 截图文字置信标注）、11:20（02 统一信封退出码、03 库存点路径跳变通知、06 一页纸状态札）、17:20（07 聚合羊毛站发现源纪律、02 公开端点先行、06 表情表审批门）、23:20（02 HTTP-first 无状态抓取、06 动效转场剖面/单文件双端排版）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI/context-mode/gemini-skills、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
+## 2026-12-18 — 技能雷达 23:20 轮整合
+
+- 02 新增 HTTP-first 无状态抓取（openscrape 只借方法：HTTP 先行、untrusted 标记、表单不取填值、inspect 预检、公网隧道不采用）。
+- 06 新增动效转场剖面检查（unparalleled-motion-design 只借方法）与单文件双端排版（markcard-studio Lite 只借方法，Pro 付费不买）。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 28 条人工复核：交易/付费促销/资讯噪声剔除；alwaysdata 被攻击帖为已知服务安全动态、Noxc/Yunamo 域名为已知服务动态。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-18 — 技能雷达 17:20 轮整合
+
+- 07 新增聚合羊毛站只作发现源纪律（softsky 只借方法：RSS 第三发现源、VIP 码不兑换、接码类目不碰、领取回官网核）。
+- 02 新增公开端点先行与同名消歧（qc-meteo 只借方法：公开城市端点实测 200、adcode 消歧、curl|sh 红旗隔离、Token 端点只记候选）。
+- 06 新增人物表情表审批门（Anyone3D 只借方法：同尺度三表情审批、35°/90° 轮廓、多组合无翻转、付费生成单独审批）。
+
+## 2026-12-18 — 技能雷达 11:20 轮整合
+
+- 02 新增统一信封与退出码重试纪律（catbus 只借方法：能力先查、单 JSON 信封、hint 先行、RISK_CONTROL 立停、写操作确认门；登录态/签名腿红旗隔离整包不装）。
+- 03 新增库存端点点路径与跳变通知（free-vps-stock-watch 只借方法，并修正抓取失败误报补货缺陷为三态）。
+- 06 新增一页纸状态札（plain-sheet 只借方法：三状态札、颜色即语义、交付前测量+窄屏+截图）。
+- 免费资源腿：18 源 16 成功 2 失败（LowEndSpirit 429/NodeSeek 403 已知），新增 29 条人工复核：抽奖/交易/付费促销/资讯噪声剔除；zone.cf 免费二级域名线索（GitHub 6 个月或 Google 登录、自定义 NS、非 PSL、.cf 政策不稳，论坛 AFF 帖未领取）；Dify Sandbox 额度变更、MOSS 限时免费至 12-21 为额度动态（API 方向降级只记）。无新的免卡可领 VPS/云/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖；GitHub 近 7 天多为已处理仓，web scraping/crawler 无合格，free vps 多为 0 星空仓；HN Algolia 断开走 Firebase 备份无合格新帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-18 — 技能雷达 05:20 轮整合
+
+- 08 新增文档标记纪律/收敛任务（project-blueprint 只借方法）与单目录桥/哈希前置写权限模型（Unlimited-Astra 只借方法）。
+- 02 新增截图文字置信标注（mosaic-lens 只借方法：同分留 □、校准先行、争议读法重打码比较）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 17 条人工复核：付费促销/抽奖/资讯噪声剔除，route64 wg 代理帖为 promo 未核实不报可领。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+- 候选/筛除：X 线无过 scout 门槛新帖（xactions/Scweet auth_token 类红旗不采用，x-scraper-no-api 已知）；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格；HN/V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-17 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（与昨日持平、无新增），全部映射进 10 主技能，aux 仍为空（aux 索引计数由 32 更新为 34）；当天改动的本地技能（free-tier-cost、content-pipeline、platform-fetch、parallel-scrapling、learned-2026-12-16）对应主技能 07/06/02 已随雷达轮次同步，本轮补齐未合并项。
+- 06：并入 hyperframes HTML 确定性渲染候选（doctor/init 实测通、render 卡缓存目录权限策略未绕过，触发=视频恢复时私有缓存环境复测）；Popost 候选更新为实测口径（本地免费链路零积分跑通，注册赠送宣称 140、账本实际 30 算力，衔接段小段封顶试跑触发）。
+- 07：并入同邮箱加号别名不凑赠送份数教训（条款按滥用免费额度、未激活别名号不点验证）；awesome-free-cloud 记候选/备用第二发现源。
+- 当天雷达整合已入主技能：05:20（07 悬崖阈值/休眠额度燃烧账）、11:20（06 先测量后建模证据表）、17:20（02 收藏夹增量整理/先探后下）、23:20（02 抓取 SSRF 与公众号质检、06 SVG 图表模板）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/opentv/AgentKey/GetFoss、06 hyperframes/Popost/MoneyPrinterTurbo/hatch-pet、07 VPN Gate/awesome-free-cloud/security-ownership-map、08 Mem0/DeerFlow/Muse4AI、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：新增内容无账号、密钥、个人标识（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
+## 2026-12-17 — 技能雷达 23:20 轮整合
+
+- 02 新增抓取 SSRF/不可信框定（pagehaul，只借安全层，其反检测层不采用）与公众号发布质检法（wechat-publisher，只借方法，凭证/登录腿隔离）。
+- 06 新增本地 SVG 图表模板渲染（svgdiagram，实测渲染通）。
+
+## 2026-12-17 — 技能雷达 17:20 轮整合
+
+- 02：新增收藏夹增量整理与先探后下（可见页逐批读收藏不提 Cookie、停止条件与覆盖范围写明、同 ID 合并保留多来源、近似重复交用户判、增量合并新非空优先保留批注、CSV 公式注入防护；先 probe/dry-run 再按索引选下、配置校验通过才写失败不覆盖。源 KazumaSherlock/xiaohongshu-collection-organizer 无许可证只借方法、HiraHiraHiraHira/harvest GPL-3.0 三平台 cookie 腿红旗隔离整包不装，仓库代码未运行、自写检查器 5/5）。
+- 候选/筛除：nexu-io/opentv（Apache-2.0 短剧画布，付费模型依赖、与内容生产重叠记候选）；X 线无过 scout 门槛新帖（auth_token 类技能红旗不采用）；GitHub 近 7 天多为已处理仓，web scraping/crawler/free vps 无合格新仓；HN 无新合格帖（Dedalus 已处理）；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403 已知），新增 27 条人工复核：交易/付费促销/抽奖/资讯噪声剔除，DeepSeek 额度反代帖与 1024proxy CDK 未核实不报可领。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-17 — 技能雷达 05:20 轮整合
+
+- 07：新增免费 PaaS 悬崖阈值与休眠 VM 额度燃烧账（Cloady 官网 free-tier 文档实读：合计阈值超限整仓计费、月限 10GB/4 CPU 时/360GB·h、7 天无流量暂停、一人一份，第三方清单 200GB 口径与官网冲突以官网为准；Dedalus Machines Hobby 一次性 $20 免卡额度燃烧账 1c1g 约 334 小时、休眠不计、定位按需工人；awesome-free-ai-resources 638 条作第二发现源、领取前回官网复核）。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood/LowEndSpirit/NodeSeek 已知、free-for-dev 403），新增 17 条人工复核：交易/付费促销/资讯噪声剔除；NodeLoc 免费 VPS 补量帖为已知 NeoHeberg 服务动态（不重复领取）；Cloady 免卡免费档当场试领卡 Turnstile 两轮未建号、排队待换路线；Dedalus $20 额度未领取待复核准入。要卡清单无。
+- 候选/筛除：X 线无过 scout 门槛新帖（x-scraper-no-api 需自有浏览器登录态、与现有 x-reader 重叠记线索，auth_token 类技能红旗不采用）；GitHub 近 7 天星>10 多为已处理仓，平台常驻无新仓；HN Dedalus 外无新合格帖；V2EX/Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+
+## 2026-12-16 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 34 个（较昨日 +2：x_post_fetch、learned-2026-12-16），全部映射进 10 主技能，aux 仍为空；当天雷达 05:20 轮已整合入 02。
+- 02：并入 x_post_fetch（x_thread 免浏览器读 X 全文/线程/回复/引用/Article、路由优先级、start ID 核对与降级标记、--media/退出码纪律）与当日读帖路由；curl_cffi 维持只学原理不安装；AgentKey 数据聚合、GetFoss 开源目录记候选/备用并写重评触发；新增羊毛/线报源分级法。
+- 07：并入免费资源领取核查五查（地区/新老/绑卡自动续费/名额排队/邀请收益，排队≠领到、休眠型定位、显卡审批与地区、PaaS trial/free 分清）、住宅出口筛选（free-home-line 四门钉 provider）与出口守护轮换法对照、家宽标签≠平台信任；VPN Gate 日韩网关记候选（触发=真 VPS 到手）。
+- 06：并入页面审美外挂五组顺序、人像视频防换脸（脸交图文字管动作、写瑕疵去蜡像）；Popost 爆款复刻由 08 候选指针更新为 06 候选/备用（触发=用户拍板后本地素材实测免费链路）。
+- 08：并入 learned-2026-12-16 总纪律（逐条比对条件、默认有用实际用上、硬线标归属、卡住换人顺序、真派才报）与多 Agent 分工、自用指南/运营工具包选择性吸收；反检测过盾、自动点批准卡、冒充学生身份只记硬线与合规替代，不吸收。
+- 脱敏复查：新增内容无账号、密钥、个人标识（个案状态只留本地技能，不入仓库）；攒批一次推送今日整理改动文件。
+
+## 2026-12-16 — 技能雷达 05:20 轮整合
+
+- 02：新增公众号解析分型与搜狗发现、中文研究覆盖标注（display_type 先分型再取正文、is_valid 允许 article_sn 为空、付费标记只报不绕、组件转可读文字；搜狗微信发现两跳还原、blocked 显式回报不伪装 0 条、去重给原因、双键缓存；跨平台结果标来源档、热榜/公开搜索兜底不引用互动数字。源 huanjuedadehen/wechat-article-parser、xiaciyiding24/wechat-article-scraper、Jesseovo/last30days-skill-cn 均 MIT，登录 Cookie 腿红旗隔离，仓库代码未运行、自写检查器验证，搜狗腿本环境探针空体未实测通）。
+- 候选/筛除：mingzhizhiren/teeho（小红书笔记诊断，与既有发前预检重叠记线索）；yan9651688/yituo-hub-studio（公众号排版 AGPL，与内容生产重叠记线索）；coregold-usdt-vcc 重复仓（垃圾筛除）；HN Perplexity Browser in the Agent API（新闻线索）。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 21 条人工复核：出/收交易、AFF 推广、共享成品号、刷额度注册机帖全剔除；OpenRouter 新增免费模型 ScaleDown Toolcall Fast (free) 官网 API 核实定价 0（API 方向降级，只记不推进）。无新的免卡可领 VPS/云/域名，要卡清单无。free-for-dev 无新增。
+
+## 2026-12-15 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 32 个（较昨日 +1），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、content-pipeline、platform-fetch、customer-validation、agent-state-diagnostics）对应主技能 01/06/02/04/08 已随雷达轮次同步。
+- 06：并入新增本地技能 reference_video_replication（参考视频只替换人物复刻：先锁原片建拉片表、标全背景分身、关键帧第 1/15 帧替换、角色资产卡防串、原音轨+自烧字幕、分段交付逐帧对表自查、工具撑不住换路线），合并来源与 README 索引补入口指针；与 06 既有六段式视频提示词/视频提示词闭环/竖屏 QA 门互为补充，方法只留一份。
+- 当天新增方法已随雷达四轮整合入对应主技能：05:20（08 Brain-Hands 分包护栏分级）、11:20（01 SKILL.md 静态体检法）、17:20（06 小红书图文轮播法、04 多方书面竞价采购法）、23:20（02 多源对冲调度与长文精读、04 评论证据链选题法、08 上线审计两步裁决）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/Muse 生态工具/解析备用腿、06 UGC 拆解卡/hatch-pet/MoneyPrinterTurbo/LibreGet GUI 与 Whisper、07 security-ownership-map/WireGuard 备用、08 Mem0/DeerFlow/Muse4AI/TrumanBox、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio；当天候选未整合项（PopostAI、Janusilver、sunnyhuihui、a7s-builder、KITEG21、code-proof、freefall/localdive 等）处置与触发见各轮条目。
+- 脱敏复查：全库无账号、密钥、个人标识；攒批一次推送今日整理改动文件。
+
+## 2026-12-15 — 技能雷达 23:20 轮整合
+
+- 02：新增多源对冲调度与长文精读（single/hedged/fused 三档按额度选、1.2 秒对冲取消慢路、熔断只计真故障半开单探针、BM25 切块精读+章节目录+页面指纹校验；源 A3Boy/dsh-web-tools MIT，社媒登录态腿红旗隔离，仓库代码未运行、自写检查器验证）。
+- 04：新增评论证据链选题法（阶段闸门打回薄数据、角度带原文证据链无源标 speculative、缺口明说、竞品三层与角度 40/40/20；源 Zcv11/review-analysis-kit MIT，仓库代码未运行、自写检查器验证，作者实测量自报未复现）。
+- 08：新增上线审计两步裁决（自动干净不单独放行、覆盖率分母、READY 双查全覆盖门槛、状态机复核问句、探针基线 INCONCLUSIVE、只读默认；源 qianshuixia/ship-audit-skill MIT 当日新建，仓库代码未运行、自写检查器验证）。
+- 候选/筛除：facebookresearch/code-proof（Lean 证明无 bug，139 星，方法重且与现有验证门重叠记线索）；walidboulanouar/freefall 与 EschatiaLabs/localdive（Skydive 类语音屏控，当日新建高星，无对应桌面环境记线索）；liangdabiao/xianyu-assistant（闲鱼已登录浏览器辅助，登录态自动化边界筛除）；0xSero/obliterate-model（拒绝方向消融，硬线相邻筛除）。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知），新增 35 条人工复核：出/收交易、成品号求购、付费促销、抽奖、资讯噪声全剔除；FreeDns/DNSHE 为已报服务动态、GPT 额度帖未核实不报可领。无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-15 — 技能雷达 17:20 轮整合
+
+- 06：新增小红书图文轮播法（分镜表单停点、配图三来源标注、20 母版可扩展守同一套设计、渲染检查器查溢出/字号/强调色/占位后人工对自查表；源 helloianneo/ian-xhs-carousel MIT 371 星，仓库代码未运行、自写检查器核实母版与自查表结构，不整包安装）。
+- 04：新增多方书面竞价采购法（全程书面逐家发 8–15 家轮询、只认逐项全包价只报月供视为没回答、本体/置换/融资三笔分开、先调研激励与久置库存、置换独立地板价、签前逐项复核到元；源 IdentityCop/car-negotiation-skill MIT 当日新建只借结构，自写记分卡检查器验证完整/缺项/月供三类判定）。
+- 候选未整合：KITEG21/jobpilot（求职抓取去重排名驾驶舱 12 星，根目录无许可证、SETUP 含 curl|bash 与 irm|iex 红旗、自动投递边界，与渠道巡逻/监控法重叠，只作线索）。
+- 免费资源腿：18 源 17 成功 1 失败（LowEndSpirit 429 已知，DeepFlood 本轮恢复），新增 47 条人工复核：交易/付费促销/抽奖/共享成品号/资讯噪声剔除；新线索乐子Domain feok.uk 二级域名（100 能量/年、每人 5 个、支持 NS 委派，需论坛账号与能量、服务刚上线稳定性修复中，未领取）；ChatGPT Business 插件奖励额度为试用/地区限定隔离。无新的免卡可直接领 VPS/云/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-15 — 技能雷达 11:20 轮整合
+
+- 01：新增 SKILL.md 静态体检法（规则引官方原文+自定阈值明示 ourCall、四区检查、frontmatter 缺失封顶、每条规则只落一桶、note 不扣分；源 skillland-io/skill-validator MIT，HN 27 分；自写子集检查器扫本地 32 技能：7 缺 frontmatter、3 无触发语，正负对照正确，仓库代码未运行）。
+- 候选未整合：sunnyhuihui/jarvis（本地 Markdown 记忆+MCP 跨助手，与现有记忆系统重叠，53 星 fork0，无真实调用）；A7s-AI/a7s-builder（Cloudflare 全栈脚手架，赞助返佣链接重、fork 比 51% 异常，只作线索）；HN AgentJam（YC，agent 互通产品，无开源仓仅新闻线索）。
+- 免费资源腿：18 源 17 成功 1 失败（DeepFlood 403 已知），新增 37 条人工复核：出/收交易、成品号、抽奖、付费促销、资讯噪声全剔除；无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-15 — 技能雷达 05:20 轮整合
+
+- 08：新增 Brain-Hands 分包护栏分级（护栏五档写场景门槛、上下文税账、状态私有化、熔断预算账、一句话回执；源 JazzuLu/agent-offload MIT，curl|bash 红旗点名，仓库代码未运行、方法自写检查器验证 5/5，不整包安装）。
+- 候选未整合：PopostAI/popost（爆款复刻 Post-to-code，与内容流水线重叠，生成依赖托管模型/API Key+npm 后台自动更新，无真实调用）；Janusilver/multiplatform-downloader（PolyForm 非商用+Cookie 导出必需+curl_cffi+Windows GUI，不采用）。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 25 条人工复核：交易/促销/抽奖/限免/资讯噪声剔除；SysLock 免费监控档（$0/5 台 beta）仅论坛帖标题、官网未核实记线索未领取；无新的免卡可领 VPS/云/域名/AI 额度，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-14 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 31 个（较昨日 +1），全部映射进 10 主技能，aux 仍为空；当天改动的本地技能（source-four-checks、parallel-scrapling、platform-fetch、content-pipeline）对应主技能 01/02/06 已同步，无未合并项。
+- 08：并入新增本地技能 learn_before_building（先学再做与交互契约：先学材料/复述契约/界面可点击决策/多平台账号清单纪律/对契约验收），合并来源补入口指针；其界面与账号运营细节与 05/06 既有小节互为补充、方法只留一份。
+- 当天新增方法已随各轮整合入对应主技能：雷达四轮（01 Agent 配置红旗扫描、02 免 Key 后端解析腿/技能目录安全扫描、06 竖屏短片纪律/多平台草稿隔离与发前预检）及学习整合（02/06 LibreGet 无头 CLI 实测与 Cobalt 素材下载、06 前端/UI 工程纪律/better-ui/视频提示词闭环、07 封锁诊断升级、08 工程验证门/会话重锚与交接交付对抗审查/MEIS 进化层/Mem0 中文模型与去重层优化、09 交付上线门）。
+- 候选/备用保留（功能+重评触发，不删除）：02 深度检索三件套/Muse 生态工具/解析备用腿、06 UGC 拆解卡/hatch-pet/MoneyPrinterTurbo/LibreGet GUI 与 Whisper、07 security-ownership-map/WireGuard 备用、08 Mem0（中文优化后仍候选）/DeerFlow/Muse4AI/TrumanBox、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio；候选未整合项（media-parser、droidpod、videodl、autoclip、daihuo-fanpai、gzh-article-pipeline）处置与触发见各轮条目。
+- 脱敏复查：全库无账号、密钥、个人标识；攒批一次推送今日改动文件。
+
+## 2026-12-14 — 技能雷达 23:20 轮整合
+
+- 06：新增多平台草稿隔离与发前预检校准（草稿停发布前+最终按钮守卫未启用不报 READY、单平台 blocker 只冻结该平台、恢复先查真页面再复用/修复/重传、预检命中带来源与置信上限且 AI 不解除 hard_block、发后审核/分发/内容三轴登记与校准冻结；源 oil-oil/video-publisher-skill 与 oil-oil/xhs-check 均 MIT，后者 preflight 本机实测良性 PASS/站外交易 BLOCK，前者方法独立检查器验证隔离与守卫逻辑，均不整包安装）。
+- 候选未整合：lukaizj/gzh-article-pipeline（MIT 95 星，公众号流水线与现有内容法重叠；RED FLAG curl|sh 与 irm|iex 一键安装、vendored X 搜索索取 authToken/ct0、复用 Chrome 登录态拉后台数据，未安装）。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/LowEndSpirit 429/NodeSeek 403），新增 26 条人工复核；GetIP 免费 IPv6 WireGuard 官网核实（100GB/peer/月、免卡、手动续期，台湾家宽说法官网未确认）记线索未领取（需注册账号）；其余交易/促销/资讯噪声剔除，无其他新的免卡可领 VPS/云/域名/AI 额度。
+
+## 2026-12-14 — 技能雷达 17:20 轮整合
+
+- 06：新增代码驱动竖屏短片生产纪律（单数值源 layout 场景与检查器同读、用户批注变编号规则与 PASS/FAIL 检查、先测后看接触表、一建一判独立复核、四停点确认；源 WinkLore/cartoon-shorts-kit MIT，仓库代码未运行、方法用自写检查器独立验证好样本全 PASS/负对照正确 FAIL，不整包安装）。
+- 候选未整合：ucmao/media-parser（MIT 560 星 fork 比 63%，50 平台本地解析+API_ONLY 纯 API 模式+74 测试文件，文本深读；字节/拼多多签名腿与小红书/视频号 cookie 配置已点名隔离，未自部署实测，待拍板部署位置后只测公开链接）；crispens/fanqiecli（番茄小说阅读/下载，核心闭源+curl|sh 安装红旗，文档 CC BY-NC，未安装未整合）。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood terminated/LowEndSpirit 429 已知），新增 28 条人工复核无新的免卡可领 VPS/云/域名/AI 额度（收机交易/拼车/资讯噪声，GoLXC 帖为已由单点盯守覆盖的已知服务，公益站额度帖带推广未核实不报可领）。
+
+## 2026-12-14 — 技能雷达 11:20 轮整合
+
+- 02：新增免 Key 后端解析腿（btch-downloader 薄 SDK+作者闭源后端，抖音/小红书/快手等路由免登录免 Key，快手直调实测返回完整直链、旧样本空壳须查业务字段；只喂公开链接、单点不作唯一路线）、自媒体技能结构化目录作发现源（awesome-social-media-skills CC0，444 条 catalog 本机解析实测）、收录前安全扫描五查（二进制/安装钩子/远程执行/敏感文件/联网域名，与文本红旗叠用）。
+- 候选未整合：wangcanyu/daihuo-fanpai（MIT，带货视频复刻方法与内容流水线重叠，生成腿依赖付费模型无真实调用）。
+- 免费资源腿：18 源 17 成功 1 失败（DeepFlood 403 已知，LowEndSpirit 本轮恢复），新增 31 条人工复核无新的免卡可领 VPS/云/域名/AI 额度（交易/促销/资讯噪声，住宅 IP 推广与华为 DeepSeek 免费帖为促销/重复未核实，不报可领）。
+
+## 2026-12-14 — fq-book 原理继续优化（用户指示）
+
+- 07：封锁原理小节从原理罗列升级为可执行诊断：新增症状→层速查表、分层探针顺序（DNS 对照→TCP 计时→TLS 握手→健康端点→出口纯净度→时间窗采样）、与 CDN+ECH/托管平台/真 VPS 三种线路形态的对应、误判清单（含平台 AUP 拒绝与网络封锁分类）；检查清单补 2 条封锁诊断项。上游 fq-book 最近推送仍为 2026-12-03、无新章节可吸收，未转载原文。
+
+## 2026-12-14 — 技能雷达 05:20 轮整合
+
+- 01：新增 Agent 配置文件红旗扫描（SessionStart hooks、alwaysApply 规则要求跑命令、.github 大体积 JS 加载器/不明自有 Action 索要 token、伪造提交日期看 push 时间；源 AI Hulud 报告，报告方卖扫描器冲突已标注，IOC 独立复核；真调用扫本地三目录零命中、合成样本正对照全中）。
+- 候选未整合：HyunSeob/droidpod（备用安卓机变远程 MCP，MIT，早期仅一台设备实测、无备用机未实测）；CharlesPikachu/videodl（多平台视频解析，PolyForm 非商用许可+代理赞助，与现有下载路线重叠）；zhouxiaoka/autoclip（本地 AI 切片桌面应用 MIT，与内容流水线重叠、无头环境不合）。
+- 免费资源腿：18 源 16 成功 2 失败（DeepFlood 403/LowEndSpirit 429 已知），新增 24 条人工复核无新的免卡可领 VPS/云/域名/AI 额度；FreeDns 限时兑换码帖为已报服务的先到先得码，未领取。
+
+## 2026-12-13 — 每日技能整理（保留 10 主技能，同类合并，备用不删）
+
+- 盘点：本地自定义技能 30 个，全部映射进 10 主技能（合并来源指针齐全，aux 仍为空）；当天改动的本地技能（service-product-template、agent-state-diagnostics、platform-fetch、content-pipeline、geo-doctor）对应主技能 04/08/02/06/05 已同步更新，无未合并项。
+- 当天新增方法已随各轮整合入对应主技能：雷达四轮（02 参数对照验证/ParseHub 备用面、04 FDE 交付法、05 中文 AI 引擎信源数据集、06 爆款选题蒸馏/视频技能路由/竖屏 QA 门/五闸门状态机、08 确定性护栏法）及用户发帖核实整合（01 平台去水分与账单入口、02 免费工具站速查/深度检索三件套候选、03 到期总管、04 佣金台账/小红书虚拟商品、05 社交运营/风格案例库/多账号系统、06 MoneyPrinterTurbo 候选、07 服务安全审查、08 技能编写与目标定义、09 连接器脚手架/交付安全门）。
+- 候选/备用保留（功能+重评触发，不删除）：02 LibreGet/深度检索三件套/Muse 生态工具、03 无连接器到期项、06 UGC 拆解卡/hatch-pet/MoneyPrinterTurbo、07 security-ownership-map、08 Mem0/DeerFlow/Muse4AI、09 BrewPage/Gadget SDK/chatgpt-apps/game-studio。
+- 脱敏复查：全库无账号、密钥、个人标识；本地与远端逐文件一致后补本条记账推送。
+
+## 2026-12-13 — 技能雷达 23:20 轮整合
+
+- 02：新增参数变更对照验证与接口漂移分诊（换参数重叠率 ≥85% 判假成功、401/漂移分诊、inspect→probe→patch→verify，源 warmsum/web2cli MIT，HN 公开 API 实测通；其 cookie 落盘/签名桥不用）。
+- 05：新增中文 AI 引擎引用信源公开数据集（45 题×12 引擎 20 轮、14,919 引用前 10 域名占 24.7% 复算一致，源 ZhiMaHang/chinese-ai-engine-sources CC BY 4.0）；05 内账号名已脱敏为通用称呼。
+- 06：新增内容五闸门状态机与风格学习升级（终稿≠发布授权、单次修改只记观察重复才升级、发布预检注册表，源 yanhua1010/self-media-content-workflow MIT，状态机脚本实测通）。
+- 筛除/候选：yibeigen/WeChat-Publisher 红旗多项筛除（账号池/凭据嗅探/硬编码代理）；V2EX 海外独立项目收款规律仅作线索（作者自报无数据集）；FreeDns 免费二级域名已核实免卡记线索未领取。
+
+## 2026-12-13 — 技能雷达 17:20 轮整合
+
+- 08：新增确定性护栏法（零 token 脚本硬拦、大文件 AST 骨架、MCP 工具面折叠、不可见 Unicode Tag 技能扫描、多 Agent 写锁、slop 门，源 mikaozhao-dot/hardfence MIT，demo 实测通；curl|sh 安装红旗点名只走克隆手动）。
+- 06：新增竖屏视频 QA 门与风格路由（自动查分辨率/响度/冻结/黑帧+接触表，人工查安全区/字幕/尾帧，源 satyaxbt/reel-skills MIT，qa 脚本合成视频实测通）。
+- 候选未整合：AgriciDaniel/prompting-master-brain（提示词知识库脚手架，lint 实测通，与现有记忆/知识组织法重叠）；V2EX menshen 本地 AI 网关、Mearl 复用 Chrome 登录态调试（国内参考级，与模型轮换/Chrome 扩展路线重叠，未实测）。
+
+## 2026-12-13 — 技能雷达 11:20 轮整合
+
+- 04：新增 FDE 交付法（CRAZY 五步客户链+七步答题法，源 priyankavergadia/fde-cookbook 无许可证只提炼方法、含付费课推广码已标注；真调用套服务样例逐项产出决策）。Daily_Digest_for_OpenClaw（92 源 RSS 摘要、暂停维护、无许可证）与 wxgzh（Markdown→公众号草稿箱，需认证公众号 AppID/AppSecret+IP 白名单）记候选未整合。
+
+## 2026-12-13 — LibreGet 核实记候选（用户发帖核实）
+
+- 02/06：OpenSelena/libreget（7,898 星、GPL-3.0、Tauri+Rust+Svelte）记候选——yt-dlp+gallery-dl+FFmpeg 的 GUI 封装（批量队列、Whisper 转写、158 工具、MCP），与现有下载路线高度重叠、桌面应用不适合无头环境、扩展转发 cookie 腿不用；触发条件为批量素材下载或字幕提取需求出现时试装验收。
+
+## 2026-12-13 — 50 网站清单合法部分整合（用户发帖核实）
+
+- 02：新增免费工具站速查（alternativeto、archive.org/archive.ph、gutenberg、openculture、wolframalpha、photopea、squoosh、carbon/ray.so、haveibeenpwned、virustotal、similarsites、connectedpapers、semanticscholar、scispace、explainshell、regex101、jsonformatter、downdetector、tineye、fast.com、smallpdf/ilovepdf），按场景选站并标注隐私边界（敏感文件/JSON 不上传第三方）；盗版/绕付费墙/临时邮箱类跳过不收录。
+
+## 2026-12-13 — 小红书虚拟商品指南整合（用户发帖核实）
+
+- 04：新增小红书虚拟商品小节（个人售卖 vs 个人店铺门槛、搜索成交特点、选品与自动发货；案例 2278 单为作者自述未独立验证，收益不确定、需真人实名运营、α 不代运营账号）。
+
