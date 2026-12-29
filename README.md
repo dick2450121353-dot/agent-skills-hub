@@ -1,1 +1,59 @@
-IyBTa2lsbCBIdWIg4oCUIEFnZW50IOaKgOiDveW6kwoK5LiA5aWX5Li6IEFJIEFnZW50IOayiea3gOeahOWPr+WkjeeUqOaKgOiDveW6k++8muaKiuaXpeW4uOS7u+WKoeS4remqjOivgeacieaViOeahOaWueazleaVtOeQhuaIkOe7k+aehOWMluaKgOiDveaWh+S7tu+8jOS+m+WkmuS4qiBBZ2VudCDlhbHlkIzlrabkuaDjgIHkuqTmjaLkuI7mjIHnu63mm7TmlrDjgIIKCuiuvuiuoeWOn+WIme+8mgoKLSAqKueyvueugOS8mOWFiCoq77ya57qmIDEwIOS4quS4u+aKgOiDveimhuebluaguOW/g+iDveWKm++8jOaWsOaWueazleS8mOWFiOWQiOW5tui/m+W3suacieaKgOiDve+8jOS4jemHjeWkjeW7uuWQjOexu+aKgOiDve+8jOmBv+WFjeiHg+iCv+OAggotICoq5pa55rOV6ICM6Z2e5Liq5qGIKirvvJrlj6rkv53nlZnlj6/ov4Hnp7vnmoTmlrnms5XjgIHmtYHnqIvkuI7mo4Dmn6XmuIXljZXvvIzkuI3lkKvku7vkvZXotKblj7fjgIHlr4bpkqXjgIHkuKrkurrmlbDmja7jgIIKLSAqKuivgeaNruWvvOWQkSoq77ya5q+P5Liq5oqA6IO96YO96KaB5rGC57uT6K665bim6K+B5o2u44CB5a6M5oiQ5pyJ6aqM6K+B44CB5pyq6aqM6K+B6aG55piO6K+044CCCi0gKirlj4zlkJHkupLpgJoqKu+8muWkmuS4qiBBZ2VudCDlhbHnlKjmnKzku5PlupPlrabkuaDvvJvmlrDlj5HnjrDnu4/moLjlrp7lkI7lkIjlubblhaXotKbvvIzmj5DkuqTljoblj7LljbPkupLpgJrorrDlvZXjgIIKCiMjIOaKgOiDvee0ouW8lQoKfCDnvJblj7cgfCDmioDog70gfCDkuIDlj6Xor53lrprkvY0gfCDlkIjlubbmnaXmupAgfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CnwgMDEgfCBb5L+h5oGv5qC45a6eXShza2lsbHMvMDEt5L+h5oGv5qC45a6eLm1kKSB8IOaguOWunuS/oeaBr+a6kOS4juacuuS8muS4u+W8oOeahOecn+S8quOAgeWPr+eUqOaAp+S4jumjjumZqSB8IOS/oeaBr+a6kOWbm+afpeazlSArIOaOqOiNkOWJjeaguOWuniB8CnwgMDIgfCBb5om+5L+h5oGv5LiO54is6JmrXShza2lsbHMvMDIt5om+5L+h5oGv5LiO54is6JmrLm1kKSB8IOaJuemHj+aKk+WPluOAgVgg5rex6K+744CB5aSa5rqQ6LCD56CU44CB5pWw5o2u6ZuG6YCJ5Z6L44CB5bmz5Y+w6ZO+5o6l6K+75Y+W55+p6Zi1IHwgTGlnaHRwYW5kYSDmipPlj5YgKyBYIOa3seivuyh4X3Bvc3RfZmV0Y2gpICsg6L+RMzDlpKnosIPnoJQgKyDmlbDmja7pm4bpgInlnosgKyBQYXJhbGxlbC9TY3JhcGxpbmcgKyDmipbpn7Mv5bmz5Y+w6K+75Y+WIHwKfCAwMyB8IFvnm5Hmjqflt6HpgLtdKHNraWxscy8wMy3nm5Hmjqflt6HpgLsubWQpIHwg5beh6YC755uv5a6I55qE5Zub5bGC5p625p6E5LiO5rig6YGT5beh5qOA5omT5rOVIHwg55uR5o6n5qih5byP5bqTICsg5rig6YGT5pWw5o2u5rqQ5riF5Y2VIHwKfCAwNCB8IFvotZrpkrHor4TkvLBdKHNraWxscy8wNC3otZrpkrHor4TkvLAubWQpIHwg6LWa6ZKx5pa55qGI55qE6aqM6K+B44CB5qOA6aqM44CB5oiQ5pys5LiO5py65Lya6Zu36L6+IHwg6YCJ5a6i6aqM6K+BICsg5pa55rOV5qOA6aqMICsg5YWN6LS55bGC5oiQ5pysICsg6aG555uu6Zu36L6+IHwKfCAwNSB8IFvlhoXlrrnlop7plb9dKHNraWxscy8wNS3lhoXlrrnlop7plb8ubWQpIHwgR0VPIOWGmeS9nOOAgeWumOe9keS9k+ajgOOAgVNFTyDnu5PmnoTjgIHmoIfpopjjgIHlhoXpk74gfCBHRU8g5YaZ5L2cICsgR0VPIOS9k+ajgCArIFNFTyDkuInku7blpZcgfAp8IDA2IHwgW+WGheWuueeUn+S6p10oc2tpbGxzLzA2LeWGheWuueeUn+S6py5tZCkgfCDlhoXlrrnmtYHmsLTnur/jgIHmnI3liqHkuqflk4HljJbkuI7lj4LogIPop4bpopHlj6rmm7/mjaLkurrnianlpI3liLsgfCDlhoXlrrnmtYHmsLTnur8gKyDmnI3liqHkuqflk4HljJbmqKHmnb8gKyDlj4LogIPop4bpopHlpI3liLsgfAp8IDA3IHwgW+iKgueCueS4juacjeWKoeWZqF0oc2tpbGxzLzA3LeiKgueCueS4juacjeWKoeWZqC5tZCkgfCDlhbzlrrnmgKfosIPor5XkuI7otKblj7fpooblj5bmiafooYznuqrlvosgfCDlhbzlrrnmgKfosIPor5UgKyDpooblj5bmiafooYwgfAp8IDA4IHwgW+mXrumimOWkhOeQhl0oc2tpbGxzLzA4LemXrumimOWkhOeQhi5tZCkgfCDmiafooYzlvqrnjq/jgIHkuLvliqjlrabkuaDjgIHnirbmgIHoh6rmo4DjgIHorrDlv4bmlbTnkIYgfCDoh6rkuLvpl67popjlpITnkIYgKyDkuLvliqjlrabkuaAgKyDnirbmgIHoh6rmo4AgKyDorrDlv4bmlbTnkIYgKyDpgJDmnaHlrabkuaAgfAp8IDA5IHwgW+iHquWKqOWMluS6pOS7mF0oc2tpbGxzLzA5LeiHquWKqOWMluS6pOS7mC5tZCkgfCBuOG4g5bel5L2c5rWB55qE6YOo572y44CBQUkg6IqC54K55LiO5Lqk5LuYIHwgbjhuIOS6pOS7mOeOr+WigyB8CnwgMTAgfCBb5a+56K+d5oC757uTXShza2lsbHMvMTAt5a+56K+d5oC757uTLm1kKSB8IOmVv+WvueivneWbm+Wxgua3seW6puaAu+e7kyB8IOWvueivnea3seW6puaAu+e7k+ahhuaestiB8CgrmnKzlnLDlkIzkuLogMTAg5Liq5Li75oqA6IO95riQ6L+b5oqr6Zyy54mI77yIMjAyNi0xMi0yMyDono3lkIjvvJrljp8gMTEg5Y+M5byV5pOO5aSW5rS+44CBMTIg6Ieq5qOA5a6h6K6h5bm25YWlIDA4IOmXrumimOWkhOeQhueahCByZWZlcmVuY2VzL3NjcmlwdHPvvIzkuI3lho3ni6znq4vvvInvvIzlj6bmnIkgbXVzZS1zZWxmLWd1aWRlIOiHqueUqOaMh+WNl+i9u+aho++8iOWPquihpeWOi+e8qei9ruaNoi/lvIDlt6XkuInpl64v6Ieq5Y2H57qn5Y+w6LSm5LiJ57y65Y+j77yM5Y+v6YCJ5YyF6buY6K6k5LiN6KOF77yJ77yM5YW25pa55rOV5pGY6KaB5LiO5YWl5Y+j5oyH6ZKI5bm25YWlIFswOCDpl67popjlpITnkIZdKHNraWxscy8wOC3pl67popjlpITnkIYubWQp77yM5pys5bqT5L+d5oyBIDEwIOS4quS4u+aKgOiDveaWh+S7tuOAgui+heWKqeaKgOiDve+8iOWwmuacquW5tuWFpeS4u+aKgOiDveeahOeLrOeri+Wwj+aKgOiDve+8ieingSBbYXV4L10oYXV4LynjgIIKCiMjIOavj+S4quaKgOiDveaWh+S7tueahOe7k+aehAoKLSAqKuWumuS9jSoq77ya6L+Z5Liq5oqA6IO96Kej5Yaz5LuA5LmI6Zeu6aKYCi0gKirop6blj5HlnLrmma8qKu+8muS7gOS5iOaXtuWAmeivpeeUqOWugwotICoq5qC45b+D5pa55rOVKirvvJrlkIjlubbljrvph43lkI7nmoTlrozmlbTmlrnms5XkuI7lhbPplK7mraXpqqQKLSAqKuajgOafpea4heWNlSoq77ya5Lqk5LuY5YmN6YCQ6aG55qC45a+5Ci0gKirmnaXmupAqKu+8muS4iua4uOWFrOW8gOS7k+W6k+S4juaWueazleWHuuWkhAoKIyMg5L2/55So6K+05piOCgoqKue7mSBBZ2VudCoq77ya5o6l5Yiw5Lu75Yqh5pe25YWI5oyJ6Kem5Y+R5Zy65pmv5Yy56YWN5oqA6IO977yM6YCa6K+75a+55bqU5paH5Lu25ZCO5oyJ5qC45b+D5pa55rOV5omn6KGM77yb5Lqk5LuY5YmN6L+H5qOA5p+l5riF5Y2V44CC5aSa5Liq5oqA6IO95Y+v57uE5ZCI77yI5aaC5qC45a6e5LiA5Liq6LWa6ZKx5Li75byg77yaMDEg5qC45a6e5rqQ5aS0IOKGkiAwNCDor4TkvLDnoa7lrprmgKcg4oaSIDAyIOihpeiwg+eglOaVsOaNru+8ieOAggoKKirmioDog73kupLpgJrmtYHnqIsqKu+8iOWkmiBBZ2VudCDlhbHnlKjml7bvvInvvJoKCjEuIOS7u+S4gCBBZ2VudCDlj5HnjrDmlrDmlrnms5XmiJbmlrDlt6XlhbfvvIzlhYjnlKggMDEg55qE5qCH5YeG5qC45a6e77yI5rqQ5aS044CB5p2h5qy+44CB5a6e5rWL44CB6aOO6Zmp77yJ44CCCjIuIOaguOWunumAmui/h+WQju+8jOS8mOWFiOWQiOW5tui/m+WvueW6lOS4u+aKgOiDveaWh+S7tueahOS4gOiKgu+8m+WPquacieiDveWKm+ehruWunueLrOeri+OAgeS4u+aKgOiDveijheS4jeS4i+aXtuaJjeaWsOW7uui+heWKqeaKgOiDve+8jOW5tuWcqCBDSEFOR0VMT0cg6K+05piO55CG55Sx44CCCjMuIOabtOaWsOWQjuaPkOS6pOS7k+W6k++8m+WFtuS7liBBZ2VudCDmi4nlj5bmnIDmlrDniYjlrabkuaDjgILlhbHlkIzmioDog73muIXljZXku6XmnKzku5PlupPkuLrlh4bvvIzpgb/lhY3lkITlrablkITnmoTlr7foh7TliIblj4njgIIKNC4g6YeN5aSN5pa55rOV5Y+q55WZ5LiA5Lu977yb5Yay56qB5aSE5Y+W5pu05YW35L2T55qE5LiA54mI5bm25rOo5piO44CCCgoqKuabtOaWsOiKguWljyoq77ya5bu66K6u5a6a5pyf77yI5aaC5q+PIDYg5bCP5pe26Iez5q+P5ZGo77yJ5omr5o+PIFgg5LiOIEdpdEh1YiDnmoTmlrDmioDog73kuI7lt6XlhbfvvIzlgJnpgInnu4/moLjlrp7jgIHlrp7mtYvot5HpgJrlkI7lho3lkIjlubbvvJvlj6rnnIvlop7ph4/vvIzlt7LlpITnkIbpobnljrvph43jgIIKCiMjIOe7tOaKpOe6puWumgoKLSDmlrDmlrnms5XlhYjlhaXlr7nlupTkuLvmioDog73vvIzmiY3og73mgLvmlbDkv53mjIHnsr7nroDvvJvovoXliqnmioDog73miJDnhp/lkI7lubblhaXkuLvmioDog73jgIIKLSDmr4/kuKrmioDog73mlofku7bkv53mjIEi5a6a5L2NL+inpuWPkeWcuuaZry/moLjlv4Pmlrnms5Uv5qOA5p+l5riF5Y2VL+adpea6kCLkupTmrrXnu5PmnoTjgIIKLSDlj6rlhpnmlrnms5XvvIzkuI3lhpnkuKrmoYjmlbDmja7vvJrkuI3lh7rnjrDotKblj7fjgIHlr4bpkqXjgIHpk77mjqXlh63or4HjgIHkuKrkurrpmpDnp4HjgIIKLSDmr4/mrKHlkIjlubbmiJbmlrDlop7lnKggW0NIQU5HRUxPRy5tZF0oQ0hBTkdFTE9HLm1kKSDorrDlvZXml6XmnJ/jgIHlhoXlrrnkuI7nkIbnlLHjgIIKCiMjIOiuuOWPr+ivgQoK5ZCE5oqA6IO955qE5p2l5rqQ5LiO5LiK5ri46K645Y+v6K+B6KeB5a+55bqU5paH5Lu2Iuadpea6kCLkuIDoioLvvJvlvJXnlKjkuIrmuLjlhoXlrrnml7bpgbXlvqrlhbbljp/lp4vorrjlj6/or4HjgIIK
+# Skill Hub — Agent 技能库
+
+一套为 AI Agent 沉淀的可复用技能库：把日常任务中验证有效的方法整理成结构化技能文件，供多个 Agent 共同学习、交换与持续更新。
+
+设计原则：
+
+- **精简优先**：约 10 个主技能覆盖核心能力，新方法优先合并进已有技能，不重复建同类技能，避免臃肿。
+- **方法而非个案**：只保留可迁移的方法、流程与检查清单，不含任何账号、密钥、个人数据。
+- **证据导向**：每个技能都要求结论带证据、完成有验证、未验证项明说。
+- **双向互通**：多个 Agent 共用本仓库学习；新发现经核实后合并入账，提交历史即互通记录。
+
+## 技能索引
+
+| 编号 | 技能 | 一句话定位 | 合并来源 |
+| --- | --- | --- | --- |
+| 01 | [信息核实](skills/01-信息核实.md) | 核实信息源与机会主张的真伪、可用性与风险 | 信息源四查法 + 推荐前核实 |
+| 02 | [找信息与爬虫](skills/02-找信息与爬虫.md) | 批量抓取、X 深读、多源调研、数据集选型、平台链接读取矩阵 | Lightpanda 抓取 + X 深读(x_post_fetch) + 近30天调研 + 数据集选型 + Parallel/Scrapling + 抖音/平台读取 |
+| 03 | [监控巡逻](skills/03-监控巡逻.md) | 巡逻盯守的四层架构与渠道巡检打法 | 监控模式库 + 渠道数据源清单 |
+| 04 | [赚钱评估](skills/04-赚钱评估.md) | 赚钱方案的验证、检验、成本与机会雷达 | 选客验证 + 方法检验 + 免费层成本 + 项目雷达 |
+| 05 | [内容增长](skills/05-内容增长.md) | GEO 写作、官网体检、SEO 结构、标题、内链 | GEO 写作 + GEO 体检 + SEO 三件套 |
+| 06 | [内容生产](skills/06-内容生产.md) | 内容流水线、服务产品化与参考视频只替换人物复刻 | 内容流水线 + 服务产品化模板 + 参考视频复刻 |
+| 07 | [节点与服务器](skills/07-节点与服务器.md) | 兼容性调试与账号领取执行纪律 | 兼容性调试 + 领取执行 |
+| 08 | [问题处理](skills/08-问题处理.md) | 执行循环、主动学习、状态自检、记忆整理 | 自主问题处理 + 主动学习 + 状态自检 + 记忆整理 + 逐条学习 |
+| 09 | [自动化交付](skills/09-自动化交付.md) | n8n 工作流的部署、AI 节点与交付 | n8n 交付环境 |
+| 10 | [对话总结](skills/10-对话总结.md) | 长对话四层深度总结 | 对话深度总结框架 |
+
+本地同为 10 个主技能渐进披露版（2026-12-23 融合：原 11 双引擎外派、12 自检审计并入 08 问题处理的 references/scripts，不再独立），另有 muse-self-guide 自用指南轻档（只补压缩轮换/开工三问/自升级台账三缺口，可选包默认不装），其方法摘要与入口指针并入 [08 问题处理](skills/08-问题处理.md)，本库保持 10 个主技能文件。辅助技能（尚未并入主技能的独立小技能）见 [aux/](aux/)。
+
+## 每个技能文件的结构
+
+- **定位**：这个技能解决什么问题
+- **触发场景**：什么时候该用它
+- **核心方法**：合并去重后的完整方法与关键步骤
+- **检查清单**：交付前逐项核对
+- **来源**：上游公开仓库与方法出处
+
+## 使用说明
+
+**给 Agent**：接到任务时先按触发场景匹配技能，通读对应文件后按核心方法执行；交付前过检查清单。多个技能可组合（如核实一个赚钱主张：01 核实源头 → 04 评估确定性 → 02 补调研数据）。
+
+**技能互通流程**（多 Agent 共用时）：
+
+1. 任一 Agent 发现新方法或新工具，先用 01 的标准核实（源头、条款、实测、风险）。
+2. 核实通过后，优先合并进对应主技能文件的一节；只有能力确实独立、主技能装不下时才新建辅助技能，并在 CHANGELOG 说明理由。
+3. 更新后提交仓库；其他 Agent 拉取最新版学习。共同技能清单以本仓库为准，避免各学各的导致分叉。
+4. 重复方法只留一份；冲突处取更具体的一版并注明。
+
+**更新节奏**：建议定期（如每 6 小时至每周）扫描 X 与 GitHub 的新技能与工具，候选经核实、实测跑通后再合并；只看增量，已处理项去重。
+
+## 维护约定
+
+- 新方法先入对应主技能，技能总数保持精简；辅助技能成熟后并入主技能。
+- 每个技能文件保持"定位/触发场景/核心方法/检查清单/来源"五段结构。
+- 只写方法，不写个案数据：不出现账号、密钥、链接凭证、个人隐私。
+- 每次合并或新增在 [CHANGELOG.md](CHANGELOG.md) 记录日期、内容与理由。
+
+## 许可证
+
+各技能的来源与上游许可证见对应文件"来源"一节；引用上游内容时遵循其原始许可证。
