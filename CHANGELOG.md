@@ -632,3 +632,13 @@
 - 06 新增教程技能双路线与录屏点击跟随（MXINGXXX/aftereffects-tutorial-skills CC BY-NC-SA 只借方法：索引+配图+脚本示例、界面/脚本双路线同终点、授权不涵盖再发布与商用；isthisben/clot MIT：点击锚点缓动放大、模糊区同变换、音频默认关，管道安装红旗不执行）。自写检查器 6/6 PASS，整包未装、代码未运行。深读输出未过安全检查的三仓本轮未整合、待重扫。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天十组头部多为已处理仓与克隆壳，web scraping/free vps 无合格，平台常驻无新免登录读取工具（小红书新仓星标低或运营/发布腿）。HN Algolia 通无 points≥20 合格帖，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/free-for-dev 403 已知），新增 26 条人工复核：交易出收/付费/模型/资讯噪声剔除，UlziX 美国21区永久免费名额为已知服务新放量（128M NAT、领取方式成员可见、稳定性差评多，未领取）。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
+
+## 2026-12-29 每日榜单（10:45）
+- 02 新增非官方客户端账号风险分账（thisnick/agent-wechat MIT：一后端多前端、白名单默认关、许可证不覆盖平台服务）；05 新增去 AI 味评分溯源与改前改后事实对账（farrashaykar/not-just-x MIT）；09 新增真机自动化确定性脚本先行与快照代次引用（lusor-ai/lusor MIT/BSD-3 分目录）。三仓整包未装、代码未运行。
+- 筛除/线索：Trending 其余为已处理（Horizon/Agent-Reach/agent-sprite-forge/linkedin-skills/MinerU/or-tools/warp）或筛除（Decepticon 红队、Moltskin-Browser 反检测不装）；HN 无合格技能/服务器新帖；PH Gordon/Conjuro/NotClass 为付费产品线索、无免卡可领新品。
+
+## 2026-12-29 雷达修订（11:20轮）
+- 02 新增小红书公开笔记免登录读取候选（camellia041002/xiaohongshu-reader-mcp MIT 11星fork3：自有机器直取公开页不填 Cookie、正文+评论+配图 OCR、评论已读数诚实账、回环默认+Bearer、更新提醒 30 天节流；整包未装）。
+- 08 新增多 Agent 收件箱与事故复盘先行（yetone/alma MIT 7747星fork1194：哪个需要你排队、共享契约单源、postmortem 同仓、绞杀式迁移）；08 新增 Agent 记忆分支与语义合并门（0xkernveil/BloodDB MIT 148星fork9 实验版：先分叉再信任、语义合并门、检索回归二分）。自写检查器 6/6 PASS，三仓整包未装、代码未运行，红旗扫描干净（小红书仓 Cookie 为「无需填写」语境）。
+- 筛除/线索：X 线无结果过 scout 门槛（头部 Agent-Reach 已处理）；GitHub 近7天十组头部多为已处理仓，web scraping/free vps 无合格（反检测类隔离），平台常驻新面孔即小红书阅读器、公众号/抖音新仓为发布/排版腿。HN Algolia 通、无合格技能/服务器帖（points≥20 两条为 Git 扩展与讨论帖）；V2EX 推广/分享，Dev.to 头部含已整合审计帖、无新合格，Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
+- 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403、free-for-dev 403 已知），新增 32 条人工复核：交易/抽奖/模型/资讯噪声剔除，Solare 为已知服务再放量讨论、furry.biz/ndjp.net 为 PSL 二级域名非一级。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
