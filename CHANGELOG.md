@@ -1,3 +1,8 @@
+## 2026-12-29 — 技能雷达 17:20 轮整合
+- 08 新增会话语料蒸馏协作规矩与优先级链（QiuChenly/how-qiuchenly-works 283星fork31 无许可证：真实纠正提炼铁律+原话证据、用户当轮>协作规矩>子技能>项目文档>通用实践、不静默回退）；06 新增代码绘制 3D 循环镜头与静帧迭代环（codesiddhant/3d-animator-lite 125星fork23 许可证禁再分发：五线计划、帧为时间纯函数无缝循环、6 静帧迭代后渲整片）；05 新增上线前被动体检与死后端/假表单排查（kenblack322/ai-site-check 14星fork1 许可证口径冲突：被动扫描不提交表单、远程检查器数据外送提醒、CI 高严重度门禁）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多组头部多为已处理仓与克隆壳，web scraping/crawler 无合格（反检测类隔离），free vps 教程/空壳隔离，平台常驻小红书/公众号新仓星标低或运营/发布/排版腿。HN Algolia 通 points>=20 为 Git 扩展与讨论帖无合格，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 14 成功 3 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/free-for-dev 403 已知），新增 24 条人工复核：交易出收/付费/模型/资讯噪声剔除，kdns.fr 为已知二级域名、Weeny 已知服务讨论。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
+
 ## 2026-12-26 — 每日技能整理（23:44，保留 10 主技能，同类合并，备用不删）
 - 盘点：本地 10 主技能 + muse-self-guide 轻档，无新增技能目录；当天雷达四轮（05:20/11:20/17:20/23:20）方法已分别入 02/03/05/06/07/08/09 并各自推送，本轮补齐本地当日改动未合并四项，并把误置于文件尾的 11:20 雷达条目挪回时序位置（内容不变）。
 - 05 并入真实交互录像当参考（找两例、拆触发/锚定/收尾三段、适配不抄像素，open-ui 无许可证只学方法不复制素材）。
@@ -642,13 +647,3 @@
 - 08 新增多 Agent 收件箱与事故复盘先行（yetone/alma MIT 7747星fork1194：哪个需要你排队、共享契约单源、postmortem 同仓、绞杀式迁移）；08 新增 Agent 记忆分支与语义合并门（0xkernveil/BloodDB MIT 148星fork9 实验版：先分叉再信任、语义合并门、检索回归二分）。自写检查器 6/6 PASS，三仓整包未装、代码未运行，红旗扫描干净（小红书仓 Cookie 为「无需填写」语境）。
 - 筛除/线索：X 线无结果过 scout 门槛（头部 Agent-Reach 已处理）；GitHub 近7天十组头部多为已处理仓，web scraping/free vps 无合格（反检测类隔离），平台常驻新面孔即小红书阅读器、公众号/抖音新仓为发布/排版腿。HN Algolia 通、无合格技能/服务器帖（points≥20 两条为 Git 扩展与讨论帖）；V2EX 推广/分享，Dev.to 头部含已整合审计帖、无新合格，Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403、free-for-dev 403 已知），新增 32 条人工复核：交易/抽奖/模型/资讯噪声剔除，Solare 为已知服务再放量讨论、furry.biz/ndjp.net 为 PSL 二级域名非一级。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
-
-## 2026-12-29 雷达修订（12:20轮，技能线）
-- 06 新增粘土定格风格 three.js 动画方法（fournarin/claymation MIT 1109星fork56，HN 672分：时间走 on twos 12fps、姿态保持加每帧 boil、多色粘土各一件与融接、sweep 纸背景与三灯浅景深、update(t) 纯函数同 t 同帧、游戏/模拟才留给有状态）；06 新增口播剪辑 plan 单文件与复听对字（lishanglong90/koubou-video-edit MIT 244星fork48：KEEP 单文件、空档含短响、剪后复听核字、段间换景别与声音叠化、真乐器现拼配乐 -14 LUFS、横竖同设置、源秒与成片秒分账、交片前自动查坏帧/黑场/定格/响度/破音/音画差帧）；02 新增抓取字段级溯源与覆盖率先读（Abomination81/magic-scraper MIT 617星fork82：字段带来源证据与校验和、stop/coverage 先读且 page_limit 非完成、strict 挂起审、200 非成功）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。只借方法，不搬素材与模型。
-- 筛除/线索：GitHub Trending 日榜 11 仓全为已处理/已筛；周榜 Horizon/reverse-api-engineer/OpenHack/Vibe-Trading 已处理；google/GNM（Apache-2.0，参数化 3D 人体模型+渲染栈，非方法类）、NVIDIA/garak（LLM 漏洞扫描器，红队类不装）、openhackai/OpenHack（AGPL-3.0 渗透测试，不装）、paipiange2/ai-minigame-publisher（MIT 367星，13 平台发布+管道安装 install.sh 红旗不执行，发布腿无免登录新法）、Serion89/gamedev / danielwh2/improve / samyin999/busy-clawd（与已收方法同类、无新增）；Product Hunt feed 为产品线索无技能新品；HN points≥20 仅 claymation 合格；Reddit 公开 JSON 403；skillmd.com/agent-skills.cc 首页可达无深读。
-- 免费资源腿：本轮为技能线，未跑。
-
-## 2026-12-29 雷达修订（13:20轮，技能线）
-- 06 新增动效刻度按用途匹配与本地动效体检（Jakubantalik/transitions.dev 自定义许可 NOASSERTION 8603星fork400：按用途取刻度不按最近数字、开合不对称与对称例外、悬停进出/stagger 与延迟、11 类本地确定性体检与最小修法；不复刻其令牌 CSS 与配方，托管修复未用）；06 新增口播渲染前审批页与最多三轮修复门（kurbaitaev/ghost-editor MIT 1712星fork293：每切点每节拍一页审批、preview 先看再全渲、每条各一页不批量模板、QA 逐项附修法最多 3 轮、硬失败不入库、品味与技能规则分账、录屏地址栏令牌带出防线）；05 新增渲染后看图验收与跨屏漂移实测（bitjaru/styleseed MIT 1121星fork104：注册表先行不回落旧包、390×844/1440×900 真截图并读图十问、空/加载/错状态也渲、最多 3 轮修-重渲、多屏 DRIFT 实测基线比）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。只借方法，不搬代码/媒体/模型。
-- 筛除/线索：GitHub Trending 日榜 11 仓全为已处理/已筛（agent-sprite-forge/Horizon/agent-wechat/Decepticon/warp/lusor/or-tools/Moltskin-Browser/Agent-Reach/MinerU/linkedin-skills）；周榜其余为已处理或非方法类（Horizon/reverse-api-engineer/cinetic/OpenHack/Vibe-Trading/anarlog/agent-sprite-forge/echo-dot-assist/Argus/deepseek-ai 3FS/Deep-Live-Cam/mlflow/garak/google/GNM）。nextlevelbuilder/ui-ux-pro-max-skill（MIT 175022星fork18120）旧法已吸收进 05 设计系统生成法，v2 增量（行业推理规则/BM25 检索）仅记线索待深读、本轮不复录；sickn33/agentic-awesome-skills（MIT 55806星）已在 docs 卡片、属 4000+ 聚合索引无独特方法，记线索不新增；bitjaru/styleseed 余项（22 工作流引擎脚本、ss-setup 类）记线索未装。HN points≥20 为 AI 新闻/政策/视频，仅 facebookresearch/stem-fission（音乐源分离模型，非方法类）与 Aligned-Institute/owasp-llm-procurement-checklist（34 分未深读）记线索；V2EX hot 为生活贴、Dev.to 头部无技能/服务器新品、Product Hunt feed 同 12:20 轮无免卡可领技能新品、Reddit 公开 JSON 403、X 线本轮未跑。
-- 免费资源腿：本轮为技能线，未跑。
