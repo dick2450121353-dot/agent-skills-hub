@@ -657,3 +657,9 @@
 - 08 新增多 Agent 收件箱与事故复盘先行（yetone/alma MIT 7747星fork1194：哪个需要你排队、共享契约单源、postmortem 同仓、绞杀式迁移）；08 新增 Agent 记忆分支与语义合并门（0xkernveil/BloodDB MIT 148星fork9 实验版：先分叉再信任、语义合并门、检索回归二分）。自写检查器 6/6 PASS，三仓整包未装、代码未运行，红旗扫描干净（小红书仓 Cookie 为「无需填写」语境）。
 - 筛除/线索：X 线无结果过 scout 门槛（头部 Agent-Reach 已处理）；GitHub 近7天十组头部多为已处理仓，web scraping/free vps 无合格（反检测类隔离），平台常驻新面孔即小红书阅读器、公众号/抖音新仓为发布/排版腿。HN Algolia 通、无合格技能/服务器帖（points≥20 两条为 Git 扩展与讨论帖）；V2EX 推广/分享，Dev.to 头部含已整合审计帖、无新合格，Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。skillmd.com/agent-skills.cc 首页可达无深读。
 - 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403、free-for-dev 403 已知），新增 32 条人工复核：交易/抽奖/模型/资讯噪声剔除，Solare 为已知服务再放量讨论、furry.biz/ndjp.net 为 PSL 二级域名非一级。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
+
+## 2026-12-30 雷达修订（05:20轮）
+- 05 新增界面文案先写按钮、成对改细节验（rileycx/better-microcopy ISC 225星fork4：核代码实际行为、后果时点、成对用例，作者数字未复核）。
+- 08 新增会话记忆规则留存与同题替换（francogalfre/etch MIT 37星fork3：规则留存、替换留历史，curl 管道安装 RED FLAG 不执行，pre-alpha 不装）；08 新增记忆备份清单哈希与导入前验（m4tinbeigi-official/muse-memory-tool MIT 15星fork2：manifest 哈希、密钥扫描拒建包、dry-run/verify）。自写检查器 6/6 PASS，三仓整包未装、代码未运行。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天十组头部多为已处理仓与克隆壳，web scraping/free vps 无合格，平台常驻小红书/公众号/抖音新仓为运营/发布/排版腿、无新免登录读取工具。HN Algolia 断连，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 13 成功 4 失败 1 降级（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403/free-for-dev 403 已知），新增 18 条人工复核：交易/拼车/付费促销/模型/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增，模型类不报不领。
