@@ -1,0 +1,26 @@
+name: apply-1920-sync
+on:
+  push:
+    branches: [main]
+    paths:
+      - '_tmp_patch/apply.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply verified patch and clean up
+        run: |
+          python3 _tmp_patch/apply.py
+          git config user.name "dick2450121353-dot"
+          git config user.email "dick2450121353@gmail.com"
+          git add CHANGELOG.md skills/05-内容增长.md skills/06-内容生产.md skills/08-问题处理.md skills/09-自动化交付.md
+          git rm -rf _tmp_patch
+          git rm -q .github/workflows/apply-1920-sync.yml
+          git commit -m "skills(line2): 2026-12-29 19:20 技能线3条(impeccable/sandbox-runtime/NOCA)并补回12:20/13:20覆盖片段"
+          git push origin main
