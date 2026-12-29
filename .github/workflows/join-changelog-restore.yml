@@ -1,0 +1,23 @@
+name: join-changelog-restore
+on:
+  repository_dispatch:
+    types: [join-changelog]
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Join chunks exactly and commit
+        run: |
+          cat _chunks/p0.txt _chunks/p1.txt _chunks/p2.txt > CHANGELOG.md
+          git config user.name "dick2450121353-dot"
+          git config user.email "dick2450121353@gmail.com"
+          git add CHANGELOG.md
+          git rm -r -q _chunks _tmp || true
+          git rm -q .github/workflows/join-changelog-restore.yml
+          git commit -m "fix: 恢复 CHANGELOG 完整内容并清理临时文件（13:20 技能线）"
+          git push origin main
