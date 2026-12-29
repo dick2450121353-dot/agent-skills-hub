@@ -1,3 +1,8 @@
+## 2026-12-29 每日技能整理（23:44）
+- 盘点：当天雷达/榜单五轮（05:20、10:45、11:20、17:20、23:20）方法已分别入 02/05/06/08/09 并各自推送；本地 custom-skills 当天改动 6 个文件（02 platform-fetch、05 human-touch-writing 与 geo-doctor、06 content-pipeline、08 agent-state-diagnostics、09 automation-delivery SKILL），逐条与本库核对同刻对齐，无未合并项、无重复新建、无功能删除，本地 12 个技能目录（10 主 + account_claim_preflight + muse-self-guide）全映射本库 10 主技能。
+- 候选/备用保留不删：01–09 候选小节均在，含小红书免登录读取候选（02）、Publora 发布层候选（05）、account_claim_preflight 独立保留与 muse-self-guide 可选包默认不装（08 指针，重评触发见 08）；aux 仍空，索引日期刷新至今日。
+- 技能体检 audit_workspace.py PASS（0 errors，21 warnings 为既有膨胀/文档示例）；秘密与占位符扫描无真残留（命中均为方法文本）。
+
 ## 2026-12-29 — 技能雷达 23:20 轮整合
 - 08 新增原则/目标/实证三件闭环与硬检查层（frankchu91/elemental-agent-skills MIT 52星fork9：原则须裁决规则、目标指标+基线+目标+护栏、最便宜证伪检查、adopt/adapt/reject/ask 裁决、稳定 ID 防事后贴标签）；09 新增多 Agent 认领板单调 ID 定胜负与过期认领（omaribrahim6/agent-comms MIT 94星fork15：低评论 ID 赢、静默 45 分钟释放、交接笔记必填、单一事件回放源）；06 新增创作者技能离线 lint 与移植等价校验（8toy/antigravity-skills 128星fork58 MIT 代码/CC BY-NC 文档：标题封面配对 lint、同批输入输出逐字一致、逐目录核上游许可证）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。elsyegvirre/claw-shield 下载链接占位、演示图缺失且含管道安装红旗，筛除不整合。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多组头部多为已处理仓与克隆壳，web scraping/crawler 无合格，free vps 无合格，平台常驻小红书/公众号/抖音新仓为排版/发布/运营腿、无新免登录读取工具。HN Algolia 断连、Firebase top15 为已知新闻，V2EX 推广/分享，Dev.to/Product Hunt 无技能/服务器可领新品，Reddit 公开 JSON 403。
