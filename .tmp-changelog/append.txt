@@ -1,7 +1,0 @@
-
-## 2026-12-30 — 技能线 15:00 轮整合
-- 06 新增情节骨架 BUT/THEREFORE 接头审计（noahmorriz/and-then-but MIT 43星fork9：相邻拍只用 BUT/THEREFORE 推进、MEANWHILE 留未答问题、出现 AND THEN 即改结构；换位与剪掉双测试；一口气复述过关再动笔；真实内容禁编障碍/引语/数字、讲步骤/事实/纯润色不套用；作者自核研究仅作结构审计工具；整包未装未运行）。
-- 08 新增技能文本留出验证门与有界编辑（microsoft/SkillOpt MIT 20399星fork1934：冻住模型下把单份 300–2,000 token `best_skill.md` 当可训练状态做有界 add/delete/replace 编辑；文本学习率预算/被拒编辑缓冲/epoch 慢更新三稳定器；默认仅留出验证集严格改进才收、可选 `gate_no_regression`；留一消融只作报告不归因；收割会话需人工审阅脱敏 `reviewed: true` 再外送、Cursor 工具回放因权限边界未验证暂停；自报 52/52 评测未独立复核；整包未装未运行）。
-- 09 新增单一规则源同步多端与漂移检查（hidsp/dot-agents MIT 125星fork24：`.agents/` 单源生成 12 端文件带 `AUTO-GENERATED` 头；`diff` 统一对比 0/1 退出码可作 CI 门禁、`--dry-run` 只读预览；手写文件写前备份至 `.agents/.backup/`、只读/坏 JSON 拒写、同步先暂存失败回滚；共享 `~/.codex/config.toml` 只动己段+`--profile`；`${VAR}` 占位与 `redacted: true` 不泄密、`--yes` 导入与预设 `npx -y` 需人先审；点名不执行 `npm i -g`、`init/sync`、写 hooks 及改 `~/.codex/config.toml`；整包未装未运行）。
-- 筛除/线索：GitHub Trending 日榜（11 仓）与周榜（18 仓）全部已收录或已筛除（`agent-sprite-forge`/`Horizon`/`agent-wechat`/`Agent-Reach`/`mattpocock/skills`/`impeccable`/`NOCA`/`reverse-api-engineer`/`cinetic`/`ui-ux-pro-max-skill`/`anarlog`/`linkedin-skills`/`Vibe-Trading` 已收或记线索，`Decepticon`/`Deep-Live-Cam`/`raea`/`ragflow`/`HeyPuter/everything`/`hermes-agent`/`GNM`/`mlflow`/`echo-dot-assist` 属红队/深度伪造/FSL+管道/引擎应用类不入库）；三仓方法正文已于 `8113087`、`8b149b7` 入 06/08/09，本轮补齐 CHANGELOG 台账并核对三仓原仓库公开页、0 U+FFFD、0 控制字符、0 密钥命中。
-- 免费资源腿：本轮为技能线，未跑。
