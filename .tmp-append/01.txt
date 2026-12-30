@@ -1,7 +1,0 @@
-
-## MCP 最小权限、工具投毒与分析上限控制（2026-12-30 技能线，源 NVIDIA/SkillSpector Apache-2.0 31210星fork2876 只借方法）
-整包未装、代码未运行；作者所引研究集统计（31,132 个技能中 26.1% 含漏洞、5.2% 疑有恶意意图）为自报数字，未独立复核；`SC4` 联网查询 OSV.dev 与远端仓库/URL 扫描均须在只读沙盒与资源上限内执行。
-- **MCP 最小权限交叉核对（LP1–LP4）**：解析 `SKILL.md` frontmatter 声明的 `permissions[]`，再静态扫描可执行文件中实际调用的能力类别（`shell`、`network` 等 6 类，纯静态无联网无大模型调用），交叉比对报出四类偏差：LP1 代码使用了未声明能力、LP2 声明 `*`/`all` 宽泛通配符、LP3 执行敏感操作却省略权限字段、LP4 声明了代码已不使用的冗余权限。
-- **MCP 工具元数据投毒检测（TP1–TP4）**：将 `name`、`description`、`triggers`、`parameters` 统一抽为 `(text, source_field, is_identifier)`（标识符字段执行更严规则），先跑 3 层快速静态检测、按需辅以 LLM 语义核对：TP1 隐藏指令（注释/零宽字符/编码块）、TP2 Unicode 欺骗（同形字符/RTL 双向覆盖符）、TP3 参数描述注入（借参数说明篡改 Agent 指令）、TP4 描述与真实代码行为不符。
-- **依赖源重定向（SC10）**：只扫可执行脚本与 shell 语种代码块（跳过说明散文及 `evals/evals.json` 等测试数据集），识别 `.npmrc`、`yarn`、`pip.conf`/`PIP_INDEX_URL`/`PIP_EXTRA_INDEX_URL`、`pyproject.toml`、`settings.xml`/`pom.xml`、`.cargo/config.toml` 等包管理源覆盖；同文件字面量变量静态解析不跑 shell，动态目标标 `unresolved` 不放过，URL 内嵌凭据一律脱敏不记日志。
-- **触顶 Fail-Closed 与基线指纹抑制**：对单包发现条目数、遍历深度、解压缓存字节与扫描超时设硬上限，**触顶必须记录部分分析（partial analysis），绝不静默当成干净通过**；使用带审计理由的基线文件（`.skillspector-baseline.yaml`）按指纹抑制已知误报，确保复扫只凸显新增风险，且失败扫描禁止生成基线。
