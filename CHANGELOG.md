@@ -1,3 +1,8 @@
+## 2026-12-31 — 技能雷达 05:20 轮整合
+- 06 新增像素改一处全姿势生效与可编辑层/导出分离（DeadInternetStudios/wet-pixels MIT 1476星fork188：像素溯源看波及姿势、导出表与可编辑层分离、先 inventory 再 plan）；06 新增游戏机制按症状选与常见误用对照（luisMDev/game-mechanics-skill 320星fork23 无许可证非官方转录：按症状挑几条并对照误用、权利分账只借选法）；06 新增本地口播数字人整段留出与只重绘下半脸（sanskarprajapati/free-heygen-avatar MIT 224星fork32：整段留出防虚高、只重绘下半脸其余真素材、训练成本先报）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天 8 组头部多为已处理仓，web scraping 仅代理/作业仓，crawler 含反检测类隔离，free vps 无合格，平台常驻小红书/公众号/抖音新仓为运营/排版/发布腿无新免登录读取工具。HN Algolia 断连，V2EX 最新为分享/讨论，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 26 条人工复核：交易出收/付费促销/模型/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-30 — 每日技能整理（23:44）
 - 盘点：10 主技能齐全，`audit_workspace.py` PASS（0 errors，22 warnings 为既有膨胀/文档示例类）；skills+README+aux 零邮箱、零密钥形态、零 U+FFFD；同名小节仅「来源补充/工作流」通用名，无重复方法节。
 - 合并：06 补入「本地海量图库选片：语义粗排与编号联系表单图挑选」（udayj/visiongrep MIT，只借方法未装）——此前只在本地自定义技能 02 参考与本台账出现、主技能正文缺失，今晚按原文并入并写明重评触发（真要批量选片时先小样验中文描述排序）。
