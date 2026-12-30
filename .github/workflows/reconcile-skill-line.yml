@@ -1,0 +1,25 @@
+name: reconcile-skill-line
+on:
+  push:
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    if: startsWith(github.ref, 'refs/heads/skill-line-1700-reconcile')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          git checkout 46681ff -- skills/05-内容增长.md skills/08-问题处理.md CHANGELOG.md
+          cat skills/05-内容增长.md .tmp-append/05.txt > skills/05.tmp && mv skills/05.tmp skills/05-内容增长.md
+          cat skills/08-问题处理.md .tmp-append/08.txt > skills/08.tmp && mv skills/08.tmp skills/08-问题处理.md
+          cat CHANGELOG.md .tmp-append/changelog.txt > CHANGELOG.tmp && mv CHANGELOG.tmp CHANGELOG.md
+          rm -rf .tmp-append
+          git rm -q .github/workflows/reconcile-skill-line.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "reconcile 6f00596 recovery + 17:00 skill-line entries"
+          git push
