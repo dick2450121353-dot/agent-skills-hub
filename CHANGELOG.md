@@ -1,3 +1,10 @@
+## 2026-12-30 — 每日技能整理（23:44）
+- 盘点：10 主技能齐全，`audit_workspace.py` PASS（0 errors，22 warnings 为既有膨胀/文档示例类）；skills+README+aux 零邮箱、零密钥形态、零 U+FFFD；同名小节仅「来源补充/工作流」通用名，无重复方法节。
+- 合并：06 补入「本地海量图库选片：语义粗排与编号联系表单图挑选」（udayj/visiongrep MIT，只借方法未装）——此前只在本地自定义技能 02 参考与本台账出现、主技能正文缺失，今晚按原文并入并写明重评触发（真要批量选片时先小样验中文描述排序）。
+- 保留备用/线索（不删除、写明重评）：shinyobjectz/raea（FSL-1.1-ALv2+管道安装，许可或安装方式变干净再评）、vdsd82/stint（星低且与 02/08/09 重叠，出现免登录读取新需求再评）、Graphify-Labs/graphify（代码图谱与 08 已有检索法重叠，大仓定位 grep 不够用时再评）；三者均只记线索、整包未装。
+- 更正记录：本文件末尾「晚间融合整理（23:00）」与「全面整理升级（23:30）」两条所称已入的 stickman-video-director、BUT/THEREFORE 情节审计、presentation 数字守恒门等章节，经今晚逐文件核查并不存在于本地镜像 skills/ 正文（06 仍为 12-29 版、大小与所称不符），本地自定义技能亦无原文；不编造补写，待有原文来源再按合并规矩入账。在此之前以本条为准。
+- 当天其余新增（slimdom/Reed/article-clipper 入 02、geo-check/creator-growth-audit/better-microcopy/bleed 入 05、etch/muse-hard-lessons/data-broker-opt-out/twinjar 入 08）已于各轮雷达并入并推送（最新 6fc3e73），今晚不重复立节。
+
 ## 2026-12-30 — 技能雷达 23:20 轮整合
 - 02 新增公众号图文一起入库（Suchengxin1/article-clipper 1星fork0 许可证未声明：正文图全下逐张看、笔记分节含「原文没写」、多链接总表）；05 新增 GEO 在场矩阵证据标签与程序化页面防重复（DevBruceWayne/geo-check MIT 5星fork1：Jaccard 拦近重复、soft-404/Markdown 探针、内链三层，npx 远程代码不采用）；05 新增创作者 Top/Bottom 对照与双基准（cece-zhong/creator-growth-audit MIT 3星fork0：指标配封面钩子、证据三标、轮次 diff 与 24h/72h/7d 实验环）。三仓整包未装、代码未运行，红旗扫描干净（geo-check 远程执行点名隔离）。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多组头部多为已处理仓与克隆壳，web scraping/crawler 无合格新工具，free vps 无合格，平台常驻小红书/抖音新仓为运营/发布腿。HN Algolia 通但无 points≥20 合格帖，V2EX 最新帖为讨论/招聘，Dev.to 403、Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
@@ -772,8 +779,3 @@
 - **隐私扫描**：skills + README + docs 零邮箱、零 API Key/Token/密码、零真实 IPv4（仅保留 127.0.0.1 回环占位与 example.com）、零私有域名（仅 github.com / raw.githubusercontent.com / 官方文档与公开 API 域名）。
 - **大小对比（字节，改前 → 改后）**：01 24558→24269（−1.2%）· 02 86693→85850（−1.0%）· 03 9635→9836（+2.1%，并入新方法）· 04 23534→22306（−5.2%）· 05 67764→67131（−0.9%）· 06 85771→83384（−2.8%）· 07 44638→44663（+0.1%）· 08 116606→114535（−1.8%）· 09 19247→19032（−1.1%）· 10 2267→2269（+0.1%）；合计 480713→473657（−1.5%）。行数普遍增加（分章与条目化），干货未删，因此总量只小幅下降；去重以整合条目形式体现。
 - 改前备份：`notes/backups/agent-skills-hub-consolidate-2026-12-30/`（含 SHA256SUMS）。
-
-### 2026-12-30 23:40 补记（收纳 23:20 雷达并轨）
-- 23:20 雷达轮的 `6fc3e73` 在本次整理提交 `a541418` 之后又向 02/05 末尾追加了两节旧式 `##` 补丁；本次以 rebase 保留该提交内容，并把两节折进对应章节：02 七章新增「公众号图文一起入库（正文图逐张看）」（Suchengxin1/article-clipper）；05 七章新增「GEO 在场矩阵与程序化页面防重复 / 创作者 Top-Bottom 对照」（DevBruceWayne/geo-check、cece-zhong/creator-growth-audit）。README 方法条目数 02→65、05→26 及大小同步更新。
-- 提醒：后续雷达轮若要往 skills/ 追加方法，请直接按 `#### 标题` + `*出处：…*` 写进对应章节，不要再往文件末尾追加带日期的 `##` 补丁（那会再次造成结构错位）。
-- 终版合计（含 23:20 并轨）：480713→474761 字节（−1.2%）；终版 05 67928（+0.2%）、02 86321（−0.4%）。
