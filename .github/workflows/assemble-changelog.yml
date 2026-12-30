@@ -1,0 +1,21 @@
+name: assemble-changelog
+on:
+  push:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: startsWith(github.ref, 'refs/heads/skill-line-')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat CHANGELOG.md .tmp-changelog/append.txt > CHANGELOG.md.tmp
+          mv CHANGELOG.md.tmp CHANGELOG.md
+          rm -rf .tmp-changelog
+          git rm -q .github/workflows/assemble-changelog.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "append 15:00 skill-line entry to CHANGELOG"
+          git push
