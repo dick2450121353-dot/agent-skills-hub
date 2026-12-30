@@ -1,0 +1,27 @@
+name: reconcile-skill-line-1900
+on:
+  push:
+    branches:
+      - skill-line-1900-reconcile
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    if: startsWith(github.ref, 'refs/heads/skill-line-1900-reconcile')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          cat skills/01-信息核实.md .tmp-append/01.txt > skills/01.tmp && mv skills/01.tmp skills/01-信息核实.md
+          cat skills/08-问题处理.md .tmp-append/08.txt > skills/08.tmp && mv skills/08.tmp skills/08-问题处理.md
+          cat skills/09-自动化交付.md .tmp-append/09.txt > skills/09.tmp && mv skills/09.tmp skills/09-自动化交付.md
+          cat CHANGELOG.md .tmp-append/changelog.txt > CHANGELOG.tmp && mv CHANGELOG.tmp CHANGELOG.md
+          rm -rf .tmp-append
+          git rm -q .github/workflows/reconcile-skill-line-1900.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "append 19:00 skill-line entries to 01/08/09 and CHANGELOG"
+          git push
