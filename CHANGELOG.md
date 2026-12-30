@@ -1,3 +1,8 @@
+## 2026-12-30 — 技能雷达 23:20 轮整合
+- 02 新增公众号图文一起入库（Suchengxin1/article-clipper 1星fork0 许可证未声明：正文图全下逐张看、笔记分节含「原文没写」、多链接总表）；05 新增 GEO 在场矩阵证据标签与程序化页面防重复（DevBruceWayne/geo-check MIT 5星fork1：Jaccard 拦近重复、soft-404/Markdown 探针、内链三层，npx 远程代码不采用）；05 新增创作者 Top/Bottom 对照与双基准（cece-zhong/creator-growth-audit MIT 3星fork0：指标配封面钩子、证据三标、轮次 diff 与 24h/72h/7d 实验环）。三仓整包未装、代码未运行，红旗扫描干净（geo-check 远程执行点名隔离）。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天多组头部多为已处理仓与克隆壳，web scraping/crawler 无合格新工具，free vps 无合格，平台常驻小红书/抖音新仓为运营/发布腿。HN Algolia 通但无 points≥20 合格帖，V2EX 最新帖为讨论/招聘，Dev.to 403、Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 30 条人工复核：交易出收/付费促销/模型额度帖噪声剔除（漏洞利用类隔离不碰），UlziX 已知服务。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-29 每日技能整理（23:44）
 - 盘点：当天雷达/榜单五轮（05:20、10:45、11:20、17:20、23:20）方法已分别入 02/05/06/08/09 并各自推送；本地 custom-skills 当天改动 6 个文件（02 platform-fetch、05 human-touch-writing 与 geo-doctor、06 content-pipeline、08 agent-state-diagnostics、09 automation-delivery SKILL），逐条与本库核对同刻对齐，无未合并项、无重复新建、无功能删除，本地 12 个技能目录（10 主 + account_claim_preflight + muse-self-guide）全映射本库 10 主技能。
 - 候选/备用保留不删：01–09 候选小节均在，含小红书免登录读取候选（02）、Publora 发布层候选（05）、account_claim_preflight 独立保留与 muse-self-guide 可选包默认不装（08 指针，重评触发见 08）；aux 仍空，索引日期刷新至今日。
