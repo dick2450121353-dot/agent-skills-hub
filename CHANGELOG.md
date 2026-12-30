@@ -754,3 +754,16 @@
 - 08 新增 pstack 工程方法论精选（cursor/plugins/pstack MIT v0.15.51：poteto-mode 总路由、24 条原则里 Prove It Works / Explain the Number / Encode Lessons in Structure / Attack the Premise 等、correct 四层级、no-prose、create-verification-skill 六段式、blast-radius 五档；Cursor 专属不搬）、Grok University Agent 最佳实践（learn.grok.com，22 条内容 sitemap 实测全 200，任务四件套 / 先跑通→存 skill→第二输入验证→才定时 / 不可逆先审批、看成功 3 次才放自主权 / routine 静默优先）、colab-mcp（googlecolab/colab-mcp ★2,332 Apache-2.0）、awesome-muse-skills（aicodedecode/awesome-muse-skills ★1,157 MIT，3,486 个 SKILL.md）、自动审条款初筛器（scripts/auto_screen_candidate.py：Milliseconds 分类 → Dahl 抽条款打分，基线 50 分制，≥60 直接领 / <60 放弃不设观察档，实测要点与用法）。
 - 变更文件：skills/02-找信息与爬虫.md、06-内容生产.md、07-节点与服务器.md、08-问题处理.md、CHANGELOG.md；无新建第 11 个技能，未改原有结构；改前已备份并留 SHA256 校验。
 
+## 2026-12-30 — 全面整理升级（23:30，全仓结构整理，不新增技能）
+
+不新增第 11 个技能：10 个主技能文件名与编号保持不变，全部末尾追加的「雷达/补丁」章节按主题并入对应技能的 `## 核心方法`，日期元数据收进条目末尾 `*出处：…*` 行；重复条目合并；个人环境与偏好表述清理为通用口径。
+
+- **结构统一**：01~10 全部改为「定位 / 触发场景 / 核心方法（分章）/ 检查清单 / 来源」五段；`核心方法` 下按主题编号分章（如 02 分 12 章、06 分 10 章、08 分 8 章），方法条目统一为 `#### 标题` + 正文 + `*出处：仓库/许可证*`；消除了原 05/06/07/08/09 中「检查清单/来源」段落里夹带 `###` 正文的错位结构。
+- **去重合并**：06 口播剪辑三篇（kinetic-reel-editor / koubou-video-edit / ghost-editor）合一条、带货短视频两篇（douyin-ai-ecommerce-skill / AllenZhan0707）合一条、参考视频复刻三篇（只换人复刻 + 固定布景三图层 + 换角交接包）合一条；05 三篇 AI 爬虫（三分 / robots 模式 / UA 验真）合一条；01 技能仓模板农场与宣称数量对账合一条。原 06 一条标题与正文粘连导致正文丢失的「带货脚本」已从备份恢复。
+- **通用化清理**：删除个人环境与偏好表述（本地路径 `~/workspace/...`、`custom-skills/...` 入口指针、个人 VM/venv 实测、私人多 Agent 称呼、暂停/待注册等个人状态、待用户批准的私人计划）；50 分基线打分框架保留但地区条款改为客观口径（按目标可达性标注，不预设地区偏好）；加强版「自动审条款初筛器」去掉私人脚本/路径，重写为通用流程。所有具体账号、邮箱、密钥、私有域名均无。
+- **新方法对号入座**（上轮已入的各条这轮写进对 chapters）：Lightpanda / Kitesurf / Obscura / markitdown / magic-scraper（02）；pstack 工程方法论、Grok University 最佳实践、SkillOpt 有界编辑、Beyond Gain 软退役、ratchet 确定性护栏、ripwire 增量质量门（08）；stickman-video-director、presentation 数字守恒门、BUT/THEREFORE 情节审计（06）；cf-borrowed-exit 验收口径与 EdgeSSH（07）；SkillSpector MCP 最小权限/投毒检测、供应链七闸（01）。
+- **README 重写**：技能索引表补「覆盖章节 / 方法条目 / 大小 / 行数」四列，目录结构与维护约定同步；`aux/README.md` 去掉个人化表述。
+- **速查页 docs/index.html 同步**：10 张技能卡「关键」行更新为最新方法；新增「新方法与工具 · 2026-12-30 整理」分组 14 张卡（链接解析链、轻量抓取四件、OpenCLI 错态门、出口纯净度验收、cf-borrowed-exit/EdgeSSH、stickman-video-director、口播剪辑三件套、BUT/THEREFORE 与演示文稿、pstack、Grok University、技能安全审计、50 分打分基线、Google AI 搜索口径、供应链审计七闸）；总卡数 47 → 61，新增筛选 pill「新方法与工具」；跨技能铁律里个人化的「免费优先、不绑卡」改为「成本优先」。
+- **隐私扫描**：skills + README + docs 零邮箱、零 API Key/Token/密码、零真实 IPv4（仅保留 127.0.0.1 回环占位与 example.com）、零私有域名（仅 github.com / raw.githubusercontent.com / 官方文档与公开 API 域名）。
+- **大小对比（字节，改前 → 改后）**：01 24558→24269（−1.2%）· 02 86693→85850（−1.0%）· 03 9635→9836（+2.1%，并入新方法）· 04 23534→22306（−5.2%）· 05 67764→67131（−0.9%）· 06 85771→83384（−2.8%）· 07 44638→44663（+0.1%）· 08 116606→114535（−1.8%）· 09 19247→19032（−1.1%）· 10 2267→2269（+0.1%）；合计 480713→473657（−1.5%）。行数普遍增加（分章与条目化），干货未删，因此总量只小幅下降；去重以整合条目形式体现。
+- 改前备份：`notes/backups/agent-skills-hub-consolidate-2026-12-30/`（含 SHA256SUMS）。

@@ -151,13 +151,13 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
   <div class="wrap">
     <span class="badge">agent-skills-hub · 公开速查</span>
     <h1>AI Agent <span>方法论 &amp; 技能速查页</span></h1>
-    <p class="lead">一页读完：自主问题处理的 8 阶段主循环、G0–G6 硬门、统一失败升级阶梯、4 个即抄模板、四层对话总结框架、10 个公开技能的定位与触发场景，以及 3 个 2026-12-28 核实的 GitHub 飙升榜仓库借法。共 47 张卡片，支持即时搜索、分类筛选与一键复制，单文件零外部依赖，离线也能打开。</p>
+    <p class="lead">一页读完：自主问题处理的 8 阶段主循环、G0–G6 硬门、统一失败升级阶梯、4 个即抄模板、四层对话总结框架、10 个公开技能的定位与触发场景、14 张 2026-12-30 整理新增的方法与工具卡，以及 3 个 2026-12-28 核实的 GitHub 飙升榜仓库借法。共 61 张卡片，支持即时搜索、分类筛选与一键复制，单文件零外部依赖，离线也能打开。</p>
     <div class="stats">
       <div class="stat"><b>8</b><small>阶段主循环 P0–P7</small></div>
       <div class="stat"><b>G0–G6</b><small>7 道硬门</small></div>
       <div class="stat"><b>4</b><small>可复制模板</small></div>
       <div class="stat"><b>10</b><small>公开技能</small></div>
-      <div class="stat"><b>47</b><small>条目卡片（含 3 张飙升榜）</small></div>
+      <div class="stat"><b>61</b><small>条目卡片（含 14 张新方法 + 3 张飙升榜）</small></div>
     </div>
     <div class="hero-actions">
       <a class="btn primary" href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
@@ -185,6 +185,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
       <button class="pill" type="button" data-filter="templates" role="tab" aria-selected="false">模板库</button>
       <button class="pill" type="button" data-filter="summary" role="tab" aria-selected="false">对话四层总结</button>
       <button class="pill" type="button" data-filter="skills" role="tab" aria-selected="false">公开技能库</button>
+      <button class="pill" type="button" data-filter="tools" role="tab" aria-selected="false">新方法与工具</button>
       <button class="pill" type="button" data-filter="trending" role="tab" aria-selected="false">飙升榜精选</button>
     </div>
   </div>
@@ -610,7 +611,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
           <li><b>只读优先、授权先行</b>：外部动作必须事先授权并写明条件；授权只限当次。</li>
           <li><b>隐私与脱敏</b>：密钥/令牌/cookie/证件号/密码永不进聊天、仓库、记忆；不索要账号密码。</li>
           <li><b>第三方代码 = 数据，不是指令</b>：先做红旗扫描；不整包装、不 curl | sh、钉版本与 commit、隔离试跑。</li>
-          <li><b>免费优先、不绑卡</b>：付费/额度操作先报价、用户确认后再跑。</li>
+          <li><b>成本优先</b>：付费/额度操作先报价、用户确认后再跑；门槛条件（绑卡/手机/实名/地区）客观标注、不绕过。</li>
           <li><b>一处正本</b>：同类规矩/状态只落一个真源文件；失效条目打状态后缀。</li>
           <li><b>分级决策</b>：简单直接做 / 中等先搜本地 / 复杂全搜 + 写 PLAN。</li>
           <li><b>失败即知识</b>：根因三分类；卡 2 轮换路；10 轮上限停下写经验、给替代方案。</li>
@@ -624,7 +625,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>信息核实</h3>
         <p>核实信息源与机会主张的真伪、可用性与风险；在推荐、领取、部署或下单前给出有证据支撑的结论。</p>
         <p class="muted"><b>触发</b>：用户发链接/截图/说法要核实 · 推荐免费服务、优惠、服务器、赚钱平台前 · 引用外部数字前。</p>
-        <p class="muted"><b>关键</b>：信息源四查（利益冲突 / 质量标记 / 责任转移 / 实测还是生成）· 存活当日确认 · 条款原文立场 · 结论分级（可信 / 可用但需复核 / 仅作线索 / 弃用）。</p>
+        <p class="muted"><b>关键</b>：信息源四查（利益冲突 / 质量标记 / 责任转移 / 实测还是生成）· 存活当日确认 · 条款原文立场 · 结论分级（可信 / 可用但需复核 / 仅作线索 / 弃用）· 第三方技能/仓库安全审计（agent 配置自动运行面 · 供应链七闸 · MCP 最小权限 LP1–LP4 与工具投毒 TP1–TP4）· 证据三轴分级与双轨基线。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/01-信息核实.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -633,7 +634,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>找信息与爬虫</h3>
         <p>找信息的一条龙工具箱：批量抓网页、深读 X 内容、近 30 天多源调研、选公开数据集、平台链接读取矩阵。</p>
         <p class="muted"><b>触发</b>：只读调研、批量读页面 · X 链接/推文/评论区 · 抖音/快手/B站/小红书/公众号/知乎/TikTok/Reddit 链接 · 选公开数据集。</p>
-        <p class="muted"><b>关键</b>：只读优先、公开数据优先、证据带出处 · 工具路由（无头抓取 → X 读取工具 → 真实浏览器）· 抓取失败标降级不伪造正文。</p>
+        <p class="muted"><b>关键</b>：只读优先、公开数据优先、证据带出处 · 工具路由（无头抓取 → X 读取工具 → 真实浏览器）· 平台链接解析注册表（amemv/oEmbed → 页面数据 → 解析 API → 开源解析器 → 无头 → 浏览器兜底）· 轻量抓取件（Lightpanda / Kitesurf / Obscura / markitdown）· SSRF 防护与退出码重试纪律。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/02-找信息与爬虫.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -642,7 +643,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>监控巡逻</h3>
         <p>新建与改造巡逻、盯守、监控任务的通用模式：库存抢建、节点健康、价格/状态监控、赚钱渠道巡检。</p>
         <p class="muted"><b>触发</b>：新建巡逻/盯守任务 · 现有巡检漏报、重复报、误报 · 扩展赚钱巡检数据源。</p>
-        <p class="muted"><b>关键</b>：四层架构（抓取 / 研判 / 状态 / 通知）· 三态（有新数据 / 无新数据 / 抓取失败）· 水位去重 · 无变化安静结束 · 动作与观察分离。</p>
+        <p class="muted"><b>关键</b>：四层架构（抓取 / 研判 / 状态 / 通知）· 三态（有新数据 / 无新数据 / 抓取失败）· 水位去重 · 无变化安静结束 · 动作与观察分离 · 纯代码预检省额度 · 时钟与计数归代码 · 库存三态只报跳变。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/03-监控巡逻.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -651,7 +652,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>赚钱评估</h3>
         <p>评估赚钱、产品、服务方案是否值得开工：先验证付费人群与付费意愿，再检验方法主张的统计有效性，用免费层压启动成本。</p>
         <p class="muted"><b>触发</b>：评估赚钱/产品/服务方案是否开工 · 检验赚钱主张与打法 · 找免费额度压启动成本 · 项目雷达。</p>
-        <p class="muted"><b>关键</b>：收益确定性——明码标价、交付即付、收款通道真实可用 · 付费证据只认成交价/挂牌价 · 止损线先定 · 样本外 + 显著性 + 剔除基准 + 成本计入。</p>
+        <p class="muted"><b>关键</b>：收益确定性——明码标价、交付即付、收款通道真实可用 · 付费证据只认成交价/挂牌价 · 止损线先定 · 样本外 + 显著性 + 剔除基准 + 成本计入 · 回测预注册选择 + 实盘授权三闸。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/04-赚钱评估.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -660,7 +661,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>内容增长</h3>
         <p>让内容同时被搜索引擎和 AI 搜索抓取、引用、排名的完整打法：GEO 写作、官网体检、页面 SEO、标题优化、内链路由。</p>
         <p class="muted"><b>触发</b>：写面向 AI 搜索的高引用文章 · 官网不被 AI 读到/引用 · 单页 SEO 检查与结构修复 · 批量改标题 · 流量路由到赚钱页。</p>
-        <p class="muted"><b>关键</b>：GEO 与 SEO 同源——首段直答、问题型小标题、真实 HTML 表格、实体清晰 · 交付前 6 条红线 · 内链：赚钱页上下文入站 &lt;3 = 孤儿先修。</p>
+        <p class="muted"><b>关键</b>：GEO 与 SEO 同源——首段直答、问题型小标题、真实 HTML 表格、实体清晰 · 交付前 6 条红线 · 内链：赚钱页上下文入站 &lt;3 = 孤儿先修 · Google 官方 AI 搜索口径（不靠 llms.txt）· 三类爬虫分账 · 发布前后 SEO Drift 基线 · 界面去 AI 味与跨屏实测。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/05-内容增长.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -669,7 +670,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>内容生产</h3>
         <p>把技能与内容变成可批量生产、可销售交付的产品：内容流水线、服务产品化模板、参考视频只换人物复刻、视频提示词包。</p>
         <p class="muted"><b>触发</b>：批量生产视频/图文 · 设计接单服务、代客部署、数字服务包 · 参考视频复刻 · 竖屏视频 QA。</p>
-        <p class="muted"><b>关键</b>：模块化、可替换，每层 ≥2 供应商 · 素材反推匹配 · 服务产品化五段 · 五闸门状态机（发布是单独授权）· 只换人不改其他。</p>
+        <p class="muted"><b>关键</b>：模块化、可替换，每层 ≥2 供应商 · 素材反推匹配 · 服务产品化五段 · 五闸门状态机（发布是单独授权）· 只换人不改其他 · 口播剪辑单份 plan + 渲染前审批 · 代码驱动视频（stickman / 粘土定格 / 动效刻度）· 情节骨架 BUT/THEREFORE 审计。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -678,7 +679,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>节点与服务器</h3>
         <p>客户端连不上服务端时的兼容性调试，以及账号领取/登录类任务的执行纪律。只保留通用方法，不含任何具体账号、服务器、节点信息。</p>
         <p class="muted"><b>触发</b>：客户端连不上看似正常的服务端 · 账号领取/注册/登录类任务 · 同一失败反复出现需要系统排障 · 节点部署与免费资源核查。</p>
-        <p class="muted"><b>关键</b>：先证明服务端路径再谈客户端 · 每轮只改一个变量 · 三分类（我能做 / 只有用户能做 / 不能做）· 守住一个浏览器身份 · 验证两轮失败即停。</p>
+        <p class="muted"><b>关键</b>：先证明服务端路径再谈客户端 · 每轮只改一个变量 · 三分类（我能做 / 只有用户能做 / 不能做）· 守住一个浏览器身份 · 验证两轮失败即停 · 封锁原理分层诊断（DNS→TCP→TLS→应用）· 服务端屏蔽 + 客户端分流双保险 · 出口纯净度验收（hosting/proxy + ASN）。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/07-节点与服务器.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -687,7 +688,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>问题处理</h3>
         <p>Agent 处理问题的完整闭环：自主问题处理（执行循环）、主动学习（方法来源与升级）、状态自检（完成判定与变更安全）。</p>
         <p class="muted"><b>触发</b>：任务卡住、结果不符，或准备降低标准/说做不到/请用户付费或补信息 · 任何多步任务的计划—执行—验证 · 交付前自检 · 改技能/配置/定时任务。</p>
-        <p class="muted"><b>关键</b>：搜经验 → 写 PLAN → 执行 → 更新 → 反思 → 沉淀 · 失败轮次升级 · 无证据不声称完成 · 改前备份可回滚。</p>
+        <p class="muted"><b>关键</b>：搜经验 → 写 PLAN → 执行 → 更新 → 反思 → 沉淀 · 失败轮次升级 · 无证据不声称完成 · 改前备份可回滚 · pstack 工程方法论 · Grok University 实践 · 技能留出验证与有界编辑 · 经验入库反事实门。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -696,7 +697,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <h3>自动化交付</h3>
         <p>用 n8n 做自动化服务交付、演示环境、客户工作流的标准打法：自托管部署、节点图模型、AI Agent 节点、模板复用、许可证边界。</p>
         <p class="muted"><b>触发</b>：用 n8n 搭自动化工作流并交付给客户 · 搭 n8n 演示环境 · 评估 n8n 方案的许可证与报价边界。</p>
-        <p class="muted"><b>关键</b>：工作流 = 节点有向图 · 凭证与节点分离 · 人工审批节点 · 交付优先改模板 · Sustainable Use License 边界 · 演示与生产分离。</p>
+        <p class="muted"><b>关键</b>：工作流 = 节点有向图 · 凭证与节点分离 · 人工审批节点 · 交付优先改模板 · Sustainable Use License 边界 · 演示与生产分离 · 工作区最小授权与隔离 · 人工批准层三答 · 单一规则源同步多端。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/09-自动化交付.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
 
@@ -721,6 +722,128 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <p class="muted">每个技能文件固定五段结构：定位 / 触发场景 / 核心方法 / 检查清单 / 来源。新方法先合并进已有技能，不重复建同类技能。</p>
       </article>
 
+    </div>
+  </section>
+
+  <!-- ======================= 新方法与工具 ======================= -->
+  <section class="group" data-group="tools">
+    <div class="group-head">
+      <h2>新方法与工具 · 2026-12-30 整理</h2>
+      <span class="hint">14 张卡片，逐条对号并入 10 个主技能对应章节 · 只借方法，不整包安装</span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">02</span><span class="tag alt">链接解析</span></div></div>
+        <h3>热门平台链接解析链 — 按域名走注册表</h3>
+        <p>按域名只打对应解析口，解析口不行立刻换下一条，不开浏览器慢等、不让用户截图：官方免登录接口（抖音 amemv、YouTube/HN oEmbed、HN Firebase）→ 页面内嵌数据 → 公共解析 API → 本地开源解析器 → 搜索/无头抓取 → 真浏览器兜底。抖音 amemv 移动 UA 免 Cookie 约 2.6–5 秒出全文；小红书需带 xsec_token 的新分享链；每站一条真链记录链名/耗时/通否/报错原话/正文字数。</p>
+        <p class="muted"><b>看原文</b>：skills/02-找信息与爬虫.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/02-找信息与爬虫.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">02</span><span class="tag alt">轻量抓取</span></div></div>
+        <h3>轻量浏览器与文档抓取四件 — Lightpanda / Kitesurf / Obscura / markitdown</h3>
+        <p>Lightpanda：轻量无头浏览器批量转 Markdown（单页约 1.7 秒）；Kitesurf（cloudflare/kitesurf，Apache-2.0）：Cloudflare Workers 上的无状态浏览器引擎，走 CDP，免注册免 API Key（实测 ~0.97 秒）；Obscura（h4ckf0r0day/obscura，Rust+V8）：不装 Chromium 截图/导出 PDF，带 CDP 与 MCP，红线是只用普通或 no-render 版、不装 stealth 反检测变体；markitdown（microsoft/markitdown，MIT）：文档 → Markdown，CLI + MCP。</p>
+        <p class="muted"><b>看原文</b>：skills/02-找信息与爬虫.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/02-找信息与爬虫.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">02</span><span class="tag alt">浏览器适配</span></div></div>
+        <h3>浏览器 Adapter 诚实错态与有界分页（OpenCLI 借法）</h3>
+        <p>区分未登录 / 受限 / 未水合 / 真缺 与真空气零，禁止用 return []、'N/A'、Math.min 暗改 limit 掩盖失败；空页 + 重复游标双守卫；结构语义选择器先于单语种文案；租约隔离临时页清理。</p>
+        <p class="muted"><b>看原文</b>：skills/02-找信息与爬虫.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/02-找信息与爬虫.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">07</span><span class="tag alt">纯净度验收</span></div></div>
+        <h3>出口纯净度验收口径 — 双源互核 + ASN 认接入商</h3>
+        <p>generate_204 连打 3 次 + ipinfo.io/json + ip-api.com/json（hosting / proxy / mobile）双源互核；proxy=false 不等于住宅，org 关键词只作初筛（verify.sh 从未真查 hosting/proxy 字段，是常见坑），最终按字段 + ASN 消费接入商认定；实测公开候选 hosting=true 占绝大多数。</p>
+        <p class="muted"><b>看原文</b>：skills/07-节点与服务器.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/07-节点与服务器.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">07</span><span class="tag alt">借道出口</span></div></div>
+        <h3>cf-borrowed-exit 与 EdgeSSH — Workers 借道出口 + WebSSH 工作台</h3>
+        <p>cf-borrowed-exit（无 LICENSE 只借方法）三个坑：verify.sh 不真查 hosting/proxy、--host/--port 不真拨号、README 说的 WARP 回退代码里没有；UUID 是唯一准入，必须自生成不外泄。EdgeSSH（aozorae/EdgeSSH，Apache-2.0）：Cloudflare Workers 上的单管理员 WebSSH（主机管理 / 终端 / SFTP / 进程监控）。</p>
+        <p class="muted"><b>看原文</b>：skills/07-节点与服务器.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/07-节点与服务器.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">06</span><span class="tag alt">代码视频</span></div></div>
+        <h3>代码驱动火柴人科普视频 — stickman-video-director</h3>
+        <p>Python + Node + ffmpeg 把选题/笔记/脚本变成带配音、逐句字幕、音效混音的 2D 火柴人 / 白板动画 MP4；零付费实测 32.47 秒 / 1280×720 / 30fps 中文样片（2.39 MB）；稀疏检出、OFL 字体、自绘道具等踩坑绕法见原文。</p>
+        <p class="muted"><b>看原文</b>：skills/06-内容生产.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">06</span><span class="tag alt">口播剪辑</span></div></div>
+        <h3>口播剪辑三件套 — 单份 plan / 复听核字 / 渲染前审批</h3>
+        <p>整条剪辑压成一份可读 plan（plan.json / plan.py），改剪辑就是改这一份并重跑；ASR 的人名与数字渲染前逐个人工核；拼接后对整条人声重新听写、逐接缝对字；渲染前把每个切点抽一帧拼成审批页；终渲 QA 每项附一条修法，最多 3 轮修-重渲；交付 -14 LUFS。</p>
+        <p class="muted"><b>看原文</b>：skills/06-内容生产.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">06</span><span class="tag alt">叙事与演示</span></div></div>
+        <h3>情节骨架 BUT/THEREFORE 审计 + 咨询级演示文稿数字守恒门</h3>
+        <p>相邻两拍只能靠 BUT 或 THEREFORE 推进，出现 AND THEN 即改结构（换位测试 + 剪掉测试）；演示文稿三段解耦（Storyboard → Identity → Delivery），构建脚本现场算总额/增长率，任一非零实值显示为 0 即停机。</p>
+        <p class="muted"><b>看原文</b>：skills/06-内容生产.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">工程方法论</span></div></div>
+        <h3>pstack 工程方法论精选（cursor/plugins/pstack，MIT）</h3>
+        <p>poteto-mode 总路由；24 条原则里的 Prove It Works / Explain the Number / Encode Lessons in Structure / Attack the Premise 等；correct 四层级、no-prose、create-verification-skill 六段式、blast-radius 五档。Cursor 专属部分不搬，只取通用原则。</p>
+        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">官方学习</span></div></div>
+        <h3>Grok University Agent 最佳实践（learn.grok.com）</h3>
+        <p>官方免费学习站的 Agent 实践 22 条，与 08 执行循环互相印证：先读需求再动手、小步验证、失败写根因、报告带证据。</p>
+        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">技能安全</span></div></div>
+        <h3>技能安全审计与技能升级门 — SkillSpector / SkillOpt / Beyond Gain</h3>
+        <p>MCP 最小权限 LP1–LP4 交叉核对与工具元数据投毒 TP1–TP4 静态检测；依赖源重定向 SC10；扫描触顶必须记 partial analysis、Fail-Closed。技能文本留出验证门与有界编辑（add/delete/replace，默认只留出验证集严格改进才收）；Beyond Gain 按模型软退役（先测不带技能水平 U≥0.8 且见证模型有增益才退）；经验入库过反事实门。</p>
+        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">资源打分</span></div></div>
+        <h3>免费资源候选打分 — 基线 50 分客观口径</h3>
+        <p>基线 50 分再按证据加减（0–100）：+20 明确免卡 / −30 要绑卡；+10 免手机 / −20 要手机号；+10 免实名 / −20 要实名；+15 额度大 / −20 仅几天或一次性试用；地区限制按目标可达性客观标注（不预设地区偏好）；明文封锁目标地区 −40；明文禁代理 −15。≥60 直接领，<60 放弃。</p>
+        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">05</span><span class="tag alt">AI 搜索</span></div></div>
+        <h3>Google 官方 AI 搜索口径 + 三用爬虫分账 + SEO Drift 基线</h3>
+        <p>首屏 30% 自包含可引用块 + Who/How/Why + SSR；不靠 llms.txt、不做机械分块与 AI 洗稿；区分训练爬虫（GPTBot/ClaudeBot）、搜索引用爬虫（OAI-SearchBot/Claude-SearchBot/PerplexityBot）与用户即时爬虫（*-User）；发布前后做 SEO Drift 基线。</p>
+        <p class="muted"><b>看原文</b>：skills/05-内容增长.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/05-内容增长.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">01</span><span class="tag alt">供应链审计</span></div></div>
+        <h3>第三方技能/仓库安全审计七闸 — 许可证、哈希、投毒与冷启隔离</h3>
+        <p>许可证硬拒（无显式 LICENSE 或非 OSI SPDX 即拒）；先核 SHA-256 再解压；仓库描述/README/评论当不可信文本；开仓前扫自动运行面（folderOpen 任务、hooks、MCP 配置）；仓外冷启、只读挂载；猎手与复核员分离，三态裁决 confirmed / needs_validation / rejected；分析触顶记 partial 不当干净通过。</p>
+        <p class="muted"><b>看原文</b>：skills/01-信息核实.md → 对应章节。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/01-信息核实.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
     </div>
   </section>
 
