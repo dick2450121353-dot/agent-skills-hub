@@ -1,3 +1,12 @@
+## 2026-12-31 — 技能雷达 23:20 轮整合
+- 02 新增本地图片结构化检索（sunmodza/picgrep MIT 180星fork5：对象计数/空间关系/排除/OCR正则/位置/质量过滤同一查询、CLIP语义兜底、只回路径或编号contact sheet、近重复离线零模型；curl管道安装RED FLAG不执行）；01 新增评测本身也要被审计（Benchmarks-Last-Exam/BenchAuditor MIT 175星fork6：题目/环境/判分代码三者对账、规则与分数双向追踪、复核找反证三态裁决）；08 新增机械门禁棘轮与文档对活树核验（rissalhedna/skills MIT 14星fork1：上限只降不升、文档路径链接命令对活树验证、只跑相关门）。三仓整包未装、代码未运行，作者数字未复核。
+- 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天 10 组头部多为已处理仓与克隆壳，web scraping 仅作业/代理仓，crawler 无合格，free vps 无合格，平台常驻小红书新仓协议逆向类隔离、公众号/抖音为运营/排版/发布腿无新免登录读取工具。HN Algolia 断连，V2EX 最新为分享/讨论，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403），新增 21 条人工复核：付费促销/讨论/模型/资讯噪声剔除，zzo.kr 为二级域名线索。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2026-12-31 — 技能雷达 17:20 轮整合（补记：上轮正文已入 02/05/08 并推送 5c3e18c，CHANGELOG 漏记本轮补上）
+- 02 新增 B站字幕优先与游标分页（HFZL4444/agy-bili MIT 110星fork7：字幕 overview/cursor/at_time/lang/query 分页、多P定位、评论热门/最新双轨、直连剥代理；管道安装与会话凭据保存 RED FLAG 隔离）；08 新增两端约束冻结与跨模型族复核（coder-xieshijie/dev-skills MIT 52星fork4：规格验收冻结记哈希、跨模型族新会话复核、不可逆停等真人）；05 新增界面先放待办一框起步（mys1erious/ux-playbook MIT 28星fork0：待办优先、一框起步、一屏一实心按钮）。三仓整包未装、代码未运行。
+- 免费资源腿：18 源 15 成功 3 失败，新增 28 条人工复核，无新的免卡可领 VPS/云/一级域名。
+
 ## 2026-12-31 — 技能雷达 11:20 轮整合
 - 08 新增离线日志扫描只报计数与时间、入侵先看应用层（kkmookhey/outpace Apache-2.0代码/CC BY 4.0指标 72星fork15：扫描器永不打印日志原文、高危终端告警迟到数天先查 WAF/应用/数据库层、指标带分级与出处）；05 新增多平台发布逐站预检与回执分账（liupig/easy-geo MIT 1星fork0：真账号登录才算已验证、提交前核名称/版本/链接与重复帖、受理≠可见只记可核实回执）；04 新增渠道决策看留存后单客成本（smukh/founder-decisions MIT 21星fork3：留存后单客成本判加投、先列能翻转结论的证据）。三仓整包未装、代码未运行，红旗扫描干净（npx 远程安装不执行）。
 - 筛除/线索：X 线无结果过 scout 门槛（头部为索要 auth_token/stealth 类，已隔离）；GitHub 近7天 8 组+topic 检索头部多为已处理仓，web scraping 仅代理/作业仓，free vps 无合格，平台常驻小红书/公众号/抖音新仓为运营/排版/发布腿无新免登录读取工具。HN Algolia 通但 points≥20 为讨论/蜜罐/反验证码类无合格，V2EX 最新为推广/分享，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
