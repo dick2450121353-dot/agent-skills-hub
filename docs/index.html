@@ -157,7 +157,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
       <div class="stat"><b>G0–G6</b><small>7 道硬门</small></div>
       <div class="stat"><b>4</b><small>可复制模板</small></div>
       <div class="stat"><b>10</b><small>公开技能</small></div>
-      <div class="stat"><b>61</b><small>条目卡片（含 14 张新方法 + 3 张飙升榜）</small></div>
+      <div class="stat"><b>63</b><small>条目卡片（含 20 张新方法与工具 + 3 张飙升榜 + 10 张技能索引卡）</small></div>
     </div>
     <div class="hero-actions">
       <a class="btn primary" href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
@@ -728,8 +728,8 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
   <!-- ======================= 新方法与工具 ======================= -->
   <section class="group" data-group="tools">
     <div class="group-head">
-      <h2>新方法与工具 · 2026-12-30 整理</h2>
-      <span class="hint">14 张卡片，逐条对号并入 10 个主技能对应章节 · 只借方法，不整包安装</span>
+      <h2>新方法与工具 · 2026-12-30 整理（2026-12-31 增补 6 张）</h2>
+      <span class="hint">20 张卡片（2026-12-31 增补 6 张：3D 绑定 / 评分员自查 / 任务分级路由 / 渠道留存成本 / 多平台发布预检 / 离线日志排查），逐条对号并入 10 个主技能对应章节 · 只借方法，不整包安装</span>
     </div>
     <div class="grid">
 
@@ -843,6 +843,54 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <p>许可证硬拒（无显式 LICENSE 或非 OSI SPDX 即拒）；先核 SHA-256 再解压；仓库描述/README/评论当不可信文本；开仓前扫自动运行面（folderOpen 任务、hooks、MCP 配置）；仓外冷启、只读挂载；猎手与复核员分离，三态裁决 confirmed / needs_validation / rejected；分析触顶记 partial 不当干净通过。</p>
         <p class="muted"><b>看原文</b>：skills/01-信息核实.md → 对应章节。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/01-信息核实.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">06</span><span class="tag alt">3D 绑定</span></div></div>
+        <h3>3D 绑定与动画 — 先证硬动作再建全 rig、按属性分权</h3>
+        <p>gokayfem/conceptual-smooth-rigging（MIT ★369）：按交付结果倒推测试；requested/observed/inferred/authored 按属性分权保留来源；先做最难 4–8 秒交付质量序列（含第二机位 + first_sequence 检查）再扩量；先证硬动作再建全 rig；变形面量 material point / 厚度应变 / 自相交 / 道具间隙 / 邻帧；修复=复现基线→副本最小责任层→匹配对比→外测。</p>
+        <p class="muted"><b>看原文</b>：skills/06-内容生产.md → 七章 视觉风格与美术资产。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">05</span><span class="tag alt">发布前自查</span></div></div>
+        <h3>发布前按评分员指南自查 — S/F/P/N 四段证据清单</h3>
+        <p>alexsorokoletov/seo-quality-rater（MIT ★13）：按 Google Search Quality Rater Guidelines 2026-12-10 版逐项过；S 一失即 Lowest、F 一失即 Low，P/N 须页面可见证据；两档取低；无证据写 not checked 不写 pass，未查的 S/F 阻断 publish；作者不得自评，绝不编造凭证；输出只给结论块 + 最多 5 条最差可执行修改。评分不代表排名。</p>
+        <p class="muted"><b>看原文</b>：skills/05-内容增长.md → 三章 页面 SEO 检查。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/05-内容增长.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">任务路由</span></div></div>
+        <h3>任务分级路由与 worktree 卫生（orca-flow 只借方法）</h3>
+        <p>Paul-Jeo/orca-flow（无 LICENSE ★148，只借方法不搬代码）：T0–T4 按轻重分流；常驻「小需求」worktree 复用、≤3 轨并行；高危先锁 1 页 Spec + 成品赛马 + 唯一探针总审；临时树合并后 24h 冷静期且干净才回收，人工树永久保护；配置外置升级不覆盖；引导初始化不填即默认；先红后绿交 Proof；Draft PR 同秒跨模型轻量 diff 审；踩坑沉淀成 1 秒自动棘轮。</p>
+        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 四章 执行循环、派活与协作。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">04</span><span class="tag alt">渠道决策</span></div></div>
+        <h3>渠道决策看留存后单客成本</h3>
+        <p>smukh/founder-decisions（MIT ★21）：加投判据是每个留存客户成本而非点击/转化率；先核留存客户毛利能否覆盖获客；每个决策先列关键证据与能翻转结论的结果，再给下一步小测。</p>
+        <p class="muted"><b>看原文</b>：skills/04-赚钱评估.md → 九章 选题与回测验证。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/04-赚钱评估.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">05</span><span class="tag alt">多平台发布</span></div></div>
+        <h3>多平台发布逐站预检与回执分账</h3>
+        <p>liupig/easy-geo（MIT ★1，作者自报未复核）：平台「已验证」只认真账号登录/真发过；提交前逐站预检名称/版本/链接一致、缺字段、重复帖；受理≠可见，只记能核实的回执与公开链接。</p>
+        <p class="muted"><b>看原文</b>：skills/05-内容增长.md → 八章 社媒发帖、文案与去 AI 味。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/05-内容增长.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">日志排查</span></div></div>
+        <h3>离线日志扫描只报计数与时间、入侵先看应用层</h3>
+        <p>kkmookhey/outpace（Apache-2.0 代码 / CC BY 4.0 指标 ★72）：扫描器永不打印日志原文、先计数再按需看；高危终端告警可迟到数天，先查 WAF/应用/数据库日志，不拿无告警当无事；指标逐条标分级/动作/出处/置信度。</p>
+        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 五章 状态自检、变更安全与审计。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
     </div>
   </section>
