@@ -1,3 +1,8 @@
+## 2026-12-31 — 每日技能整理（23:44，保留 10 主技能，同类合并，备用不删）
+- 盘点：10 主技能齐全（01–10 + aux），本地 12 个技能目录（10 主 + account_claim_preflight + muse-self-guide）全映射 10 主；当天雷达/榜单方法已分轮入 01–09 并推送，audit_workspace.py PASS（0 errors，23 warnings 为既有膨胀/文档示例）；同名小节仅「来源补充」通用名，skills+README+aux 零邮箱/密钥形态、零 U+FFFD，占位符命中均为方法文本。
+- 补合并本地未入主技能三项：01 模型裁判不能给改稿放行（SlopBench 预印本，触发/作者数字未复核/膨胀警报/重评条件齐）；05 共享产品上下文地基（marketingskills 只借方法，SEO 与 GEO 分账、实验先写假设）；08 本地日志审计与独立复算（Left on README 只借方法，独立复算/盲区明示/日志过期/等价成本分账）。均保留触发条件、证据口径与已知坑，不删除功能。
+- 候选/备用保留不删：account_claim_preflight 独立保留（08 指针）、muse-self-guide 可选包默认不装、stickman 存档视频叫停不启用、colab-mcp 暂不装、marketingskills 付费获客类不吸收；重评触发见各节。aux 仍空，无功能删除、无新建第 11 技能。
+
 ## 2026-12-31 — 技能雷达 23:20 轮整合
 - 02 新增本地图片结构化检索（sunmodza/picgrep MIT 180星fork5：对象计数/空间关系/排除/OCR正则/位置/质量过滤同一查询、CLIP语义兜底、只回路径或编号contact sheet、近重复离线零模型；curl管道安装RED FLAG不执行）；01 新增评测本身也要被审计（Benchmarks-Last-Exam/BenchAuditor MIT 175星fork6：题目/环境/判分代码三者对账、规则与分数双向追踪、复核找反证三态裁决）；08 新增机械门禁棘轮与文档对活树核验（rissalhedna/skills MIT 14星fork1：上限只降不升、文档路径链接命令对活树验证、只跑相关门）。三仓整包未装、代码未运行，作者数字未复核。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天 10 组头部多为已处理仓与克隆壳，web scraping 仅作业/代理仓，crawler 无合格，free vps 无合格，平台常驻小红书新仓协议逆向类隔离、公众号/抖音为运营/排版/发布腿无新免登录读取工具。HN Algolia 断连，V2EX 最新为分享/讨论，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
