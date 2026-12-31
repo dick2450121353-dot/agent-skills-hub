@@ -157,7 +157,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
       <div class="stat"><b>G0–G6</b><small>7 道硬门</small></div>
       <div class="stat"><b>4</b><small>可复制模板</small></div>
       <div class="stat"><b>10</b><small>公开技能</small></div>
-      <div class="stat"><b>63</b><small>条目卡片（含 20 张新方法与工具 + 3 张飙升榜 + 10 张技能索引卡）</small></div>
+      <div class="stat"><b>66</b><small>条目卡片（含 23 张新方法与工具 + 3 张飙升榜 + 10 张技能索引卡）</small></div>
     </div>
     <div class="hero-actions">
       <a class="btn primary" href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
@@ -728,8 +728,8 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
   <!-- ======================= 新方法与工具 ======================= -->
   <section class="group" data-group="tools">
     <div class="group-head">
-      <h2>新方法与工具 · 2026-12-30 整理（2026-12-31 增补 6 张）</h2>
-      <span class="hint">20 张卡片（2026-12-31 增补 6 张：3D 绑定 / 评分员自查 / 任务分级路由 / 渠道留存成本 / 多平台发布预检 / 离线日志排查），逐条对号并入 10 个主技能对应章节 · 只借方法，不整包安装</span>
+      <h2>新方法与工具 · 2026-12-30 整理（2026-12-31 增补 9 张）</h2>
+      <span class="hint">23 张卡片（2026-12-31 增补 9 张：3D 绑定 / 评分员自查 / 任务分级路由 / 渠道留存成本 / 多平台发布预检 / 离线日志排查 / 宣传片八阶段 / 三文件续跑 / 完成回执核算），逐条对号并入 10 个主技能对应章节 · 只借方法，不整包安装</span>
     </div>
     <div class="grid">
 
@@ -891,6 +891,30 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
         <p>kkmookhey/outpace（Apache-2.0 代码 / CC BY 4.0 指标 ★72）：扫描器永不打印日志原文、先计数再按需看；高危终端告警可迟到数天，先查 WAF/应用/数据库日志，不拿无告警当无事；指标逐条标分级/动作/出处/置信度。</p>
         <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 五章 状态自检、变更安全与审计。</p>
         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">06</span><span class="tag alt">宣传片</span></div></div>
+        <h3>产品宣传片八阶段 — 先锁静帧方向与动效性格，再按镜头卡实现</h3>
+        <p>Vincentwei1021/video-shotcraft（Apache-2.0 ★30,039）：方向性问题不进逐镜头阶段；styleframe 用 2–3 张静态 HTML 挡方向、不写视频代码；品牌→动效参数两轴（能量×调性）从预设起步；分镜即放行（#｜时间｜镜头｜关键动效），每镜头静帧验收、终检只是正式报告；参考片只逐层读结构再换主体。</p>
+        <p class="muted"><b>看原文</b>：skills/06-内容生产.md → 五章 代码驱动视频、动效与口播。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">续跑</span></div></div>
+        <h3>三文件续跑 — 计划扛住 /clear 与交接，通过≠已验证</h3>
+        <p>OthmanAdi/planning-with-files（MIT ★28,894）：task_plan/findings/progress 三件套各治上下文漂移/计划漂移/假完成；用户纠正按 correct 追加不覆盖旧要求、retire 显式退役；checks: passed 与 verified:false 可并存，pending 列失效/过期/未覆盖项；回归证明用隔离副本只撤一个修复；交接前回读三件套，未决权限不算完。</p>
+        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 四章 执行循环、派活与协作。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <div class="card-top"><div class="tags"><span class="tag">09</span><span class="tag alt">完成回执</span></div></div>
+        <h3>完成回执只认可复算证据 — 交付终检的八条拒绝规则</h3>
+        <p>DeadInternetStudios/100x-engineer-skill（MIT ★12,673）：总结由证据算出、手填数字直接拒；证据须真实非空 PNG、测的是本原型、指向 commit/文件/命令/数字且计数对得上；每条发现 accept/reject/defer 写理由；未关闭破损发现不给通过；评审没跑完写 UNREVIEWED；模型可被演，截图+检查+评审最后一句摊到最前给人眼看。</p>
+        <p class="muted"><b>看原文</b>：skills/09-自动化交付.md → 八章 测试与交付工程。</p>
+        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/09-自动化交付.md" target="_blank" rel="noopener">查看原文 ↗</a>
       </article>
     </div>
   </section>
