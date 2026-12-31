@@ -1,37 +1,6 @@
-## 2026-12-31 — 技能线 13:20 轮整合
-
-- **本轮新增 3 条方法**（整包均未装、代码未运行；星标为 2026-12-31 API 实测；许可证均核对 LICENSE 原文）：
-  - 06 新增「产品宣传片八阶段：先锁静帧方向与动效性格，再按镜头卡实现」——Vincentwei1021/video-shotcraft（★30,039 / Fork 2,761 / Apache-2.0）：方向性问题不进逐镜头阶段；styleframe 用 2–3 张静态 HTML 挡方向、不写视频代码；品牌→动效参数两轴（能量×调性）从预设起步；分镜即放行（`#｜时间｜镜头｜关键动效` 四列），每镜头静帧验收、终检只是正式报告；参考片逐层读结构再换主体。许可雷点：Remotion 另按公司席位收费、Freesound 音效逐个带 CC 归属、模板演示素材须换。
-  - 08 新增「三文件续跑与证据过期校验：让计划扛住 /clear 与交接」——OthmanAdi/planning-with-files（★28,894 / Fork 2,387 / MIT）：`task_plan`/`findings`/`progress` 各治上下文漂移/计划漂移/假完成；纠正按 correct 追加不覆盖旧要求、retire 显式退役；`checks: passed` 与 `verified: false` 可并存，pending 列失效/过期/未覆盖项；回归证明用隔离副本只撤一个修复；交接前回读三件套。未运行其 `verify-plan.py`、未执行 hooks 注入。
-  - 09 新增「完成回执只认可复算证据：交付终检的八条拒绝规则」——DeadInternetStudios/100x-engineer-skill（★12,673 / Fork 732 / MIT）：总结由证据算出、手填数字直接拒；证据须真实非空 PNG、指向 commit/文件/命令/数字且计数对得上；每条发现 accept/reject/defer 写理由；未关闭破损发现不给通过；评审没跑完写 `UNREVIEWED`；模型可被演，截图+检查+评审最后一句摊最前给人看。作者自报「植入 92 个单点缺陷抓到 85」为自报未复核。
-- 筛除/线索：`Leonxlnx/taste-skill`（MIT ★135,581：art direction/参考图/去 slop，与 05 九章已有「设计品味账」「UI 去 AI 味减法清单」重叠）；`Nutlope/hallmark`（MIT ★73,887：anti-slop 设计技能，同上重叠）；`nexu-io/openmotion`（Apache-2.0 ★21,814：参考视频反推可编辑工程 + Motion.md，与 06 已有「参考视频复刻/双引擎同契约」重叠，记线索）；`KnowifyLab/Understand-Anything`（MIT ★98,461：代码转交互知识图谱，与 08 已有图谱类条目重叠）。
-- 免费资源腿：本轮为技能线，未跑。
-- 自检：10 文件五段齐全（`####` 条目 01:16 / 02:65 / 03:1 / 04:8 / 05:28 / 06:68 / 07:10 / 08:74 / 09:20 = 290，本轮 +3）；0 U+FFFD、0 控制字符；无邮箱/密钥形态；README 统计与 docs 卡片（66 张，含 23 张新方法工具）同步；未整包安装、未写用户凭据。
-
-## 2026-12-31 — 技能线 11:40 轮整合
-
-- **同步 11:20 雷达轮（`a1e31b0`）**：远端又多出一笔 11:20 提交，它把这笔新轮里 04 整篇又回滚成旧式 `##` 结构（+58/−67，`### 6 应收` 以下全部失效）、在 05/08 末尾追加旧式 `##` 段落并删掉 05 的「GEO 在场矩阵」既有条目——同样按 `52e4479` 恢复 04，并把其真实新增的 3 条方法（`smukh/founder-decisions` MIT ★21 → 04 九章「渠道决策看留存后单客成本」；`liupig/easy-geo` MIT ★1 → 05 八章末「多平台发布逐站预检与回执分账」；`kkmookhey/outpace` Apache-2.0/CC BY 4.0 ★72 → 08 五章末「离线日志扫描只报计数与时间、入侵先看应用层」）改为 `####` 条目折回，CHANGELOG 的 11:20 节保留原文并加注。
-- **恢复被回滚的 7 个文件**：远端 `819357b`（“absorb 11 tools”）把 01/02/03/06/07/08/09 整体回滚到 12-29 旧版（+420/−880 行），`24582f0` 回滚 06、`1960b66` 往文件尾部追加旧式 `##` 补丁，CHANGELOG 未同步——三者使仓库最新 3 个提交处于损坏状态。以最后完好版 `52e4479`（12-30 23:27 压轴终版，五段结构齐全）为基线恢复全部 7 个技能文件 + CHANGELOG，`819357b` 中被删的 CHANGELOG 历史节一并收回，并把 `819357b` 标题所称“11 tools”的真实内容核对后按 `#### 标题` 折回对应章节（并非整包回滚，旧式 `##` 补丁全部改写为五段结构内的条目）。
-- **本轮新增 3 条方法**（技能线新选题；整包均未装、代码未运行；星标为 2026-12-31 API 实测）：
-  - 06 新增「3D 绑定与动画：先证硬动作再建全 rig、按属性分权」——gokayfem/conceptual-smooth-rigging（★369 / Fork 37 / MIT，Blender 5.2.2：按交付结果倒推测试、requested/observed/inferred/authored 按属性分权、先做最难 4–8 秒交付质量序列 + 第二机位 + `first_sequence.py`、最便宜可证伪路线分流、变形面 material point/厚度应变/自相交/道具间隙/邻帧实测、修复=复现基线→副本最小责任层→匹配对比→外测；许可雷点：MIT 不覆盖 `Warrior.blend`/`Weir.blend` 演示资产，GVHMR 权重禁商用，未实测 Blender）。
-  - 05 新增「发布前按评分员指南自查：S/F/P/N 四段证据清单」——alexsorokoletov/seo-quality-rater（★13 / Fork 0 / MIT，依据 Google Search Quality Rater Guidelines 2026-12-10 版：S 10 项一失即 Lowest、F 12 项一失即 Low、P/N 须页面可见证据、两档取低、无证据写 `not checked` 不写 pass、未查项阻断 publish、作者不得自评、绝不编造凭证、输出只给结论块 + ≤5 条最差可执行修改；评分不代表排名提升）。
-  - 08 新增「任务分级路由与 worktree 卫生」——Paul-Jeo/orca-flow（★148 / Fork 11 / **仓库无 LICENSE**，只借方法不搬代码不部署：T0–T4 分流、常驻小需求 worktree、≤3 轨并行、高危先锁 1 页 Spec + 成品赛马 + 唯一探针总审、24h 冷静期且干净才回收临时树、人工树永久保护、配置外置升级不覆盖、引导初始化不填即默认、先红后绿交 Proof、Draft PR 同秒跨模型轻量 diff 审、1 秒自动棘轮沉淀）。
-- **12-31 真实新增折回**（均为 12-31 实际提交里新增、但被回滚或写成旧式 `##` 的内容，按五段结构归位）：
-  - 01 七章新增「第三方技能快照安全门」（固定版本快照不跟随上游、刷新前四类扫描、`curl|sh` 改 download-inspect-run、诚实兼容标签 primary/format-compatible/manual-copy/not-tested、install 数只测触达）；同节并入 JFrog 2026-12-21 披露的 LeaderboardCoup（3,778 个假技能 + 约 1.01 亿可疑安装刷上 skills.sh Hot 榜、GitHub `-kit` 仓先干净后植入、审计漏报）。
-  - 02 三新件节补 12-31 实测：Obscura 普通版 v0.3.0 实测成功（stealth 永不启用）、Kitesurf 免注册 `/html?url=` 实测 200 可只读兜底但过不了 Turnstile、magic-scraper 只见字段溯源/覆盖率门/checksum 续采、markitdown 最小 extras 隔离 venv 实测 docx/HTML 正确且插件默认关；互动评分节补「模型 API 打分筛选小样跑通（AMD DeepSeek-V4.1-Flash）」。
-  - 03 六章末补 Routine 缺源规则与每周审计（无变化不发；源失败报失败不拿旧数据冒充；新 routine 观察 3 次；每周查 broken/duplicate/闲置/用量，pause/merge/automate 批准后才改）。
-  - 06 七章新增「像素改一处全姿势生效与可编辑层/导出分离」（DeadInternetStudios/wet-pixels，★2,193 / Fork 195 / MIT）、「游戏机制按症状选与常见误用对照」（luisMDev/game-mechanics-skill，★408 / Fork 33 / 无许可证只借选法）、五章新增「本地口播数字人：整段留出与只重绘下半脸」（sanskarprajapati/free-heygen-avatar，★231 / Fork 32 / MIT，视频线叫停仅存档）；stickman 节并入双引擎与样片门存档四条（不重开新节）。
-  - 07「借道出口验收与 Workers WebSSH」并入：五字段验收（固定 204 / 打码出口 / ASN / hosting-proxy 标记 / Residential-Datacentre-Unverified 分类、标签按天复验、服务端通不算交付须手机实测）+ EdgeSSH 借鉴边界（TOFU 指纹门 / Origin 隔离 / mtime 防覆盖 / CLI 超时上限；凭据进 D1 风险大不部署）+ cf-borrowed-exit 无许可证不搬代码不部署。
-  - 08 pstack 节补纠错先修架构/测试后文档 + 执行机制表、派活四行 Brief + Never 禁区行、技能目录健康检查与验证技能漂移维护；colab-mcp 节补三方法（动态工具解锁 `tools/list_changed`、Cell-ID 闭环、接入前能力预检；云端形态对不上，真用 GPU 时再启用）。
-  - 09 新增「候选：colab-mcp 动态工具解锁与 Cell-ID 闭环」（暂不装）；顺带把误夹在章节中间的 `## 检查清单` 与 `## 来源` 归位到文件末尾（52e4479 遗留结构错位，非本轮新增）。
-  - 05 修正 `rileycx/better-microcopy` 许可证标注 ISC → 0BSD（复核 LICENSE 正文为 0BSD）。
-- 筛除/线索：`ayi-ai/viral-video-director`（MIT ★33：35 词同源锁帧 + ≤50 词图生视频 + 两段逆向扒片 prompt，与 06 已有「参考视频复刻」「六段式视频提示词法」重叠）记线索不另立节；`mys1erious/ux-playbook`（MIT ★18，UI 规则与 05 九章重叠）、`AtiaAbk/repo-ready`（MIT ★7，agent 配置审计与 01/08 已收重叠）低星线索；其余 <20★ 未入选。
-- 免费资源腿：本轮为技能线，未跑。
-- 自检：10 文件五段齐全（`####` 条目：52e4479 基线 275 → 本轮 +9 = 284（01+1、03+1、05+1、06+4、08+1、09+1）→ 合并 11:20 轮 +3 = 287）；0 U+FFFD、0 控制字符；无邮箱/密钥形态；新增条目标题不带日期、出处行齐全；本轮新条目数与上限（≤3）一致。
-
-## 2026-12-31 — 技能雷达 11:20 轮整合（2026-12-31 技能线 11:40 补回并改写为五段结构）
-- 04 新增「渠道决策看留存后单客成本」（smukh/founder-decisions MIT 21星fork3：留存后单客成本判加投、先列可翻转证据与下一步小测）；05 新增「多平台发布逐站预检与回执分账」（liupig/easy-geo MIT 1星fork0：真账号登录才算已验证、提交前核名称/版本/链接与重复帖、受理≠可见只记可核实回执）；08 新增「离线日志扫描只报计数与时间、入侵先看应用层」（kkmookhey/outpace Apache-2.0/CC BY 4.0 72星fork15：扫描器不打印日志原文、高危终端告警迟到数天先查 WAF/应用/数据库、指标带分级与出处）。三仓整包未装、代码未运行，只借方法。
-- 注：本节原提交 `a1e31b0` 把 04 整篇回滚为旧式 `##` 结构、05 的「GEO 在场矩阵」既有条目被整段删掉、三条新增写成文件尾部旧式 `##` 段落；2026-12-31 技能线 11:40 已按 `52e4479` 恢复 04/05 并把三条改写为五段结构内的 `####` 条目（见顶部 11:40 节）。
+## 2026-12-31 — 技能雷达 11:20 轮整合
+- 08 新增离线日志扫描只报计数与时间、入侵先看应用层（kkmookhey/outpace Apache-2.0代码/CC BY 4.0指标 72星fork15：扫描器永不打印日志原文、高危终端告警迟到数天先查 WAF/应用/数据库层、指标带分级与出处）；05 新增多平台发布逐站预检与回执分账（liupig/easy-geo MIT 1星fork0：真账号登录才算已验证、提交前核名称/版本/链接与重复帖、受理≠可见只记可核实回执）；04 新增渠道决策看留存后单客成本（smukh/founder-decisions MIT 21星fork3：留存后单客成本判加投、先列能翻转结论的证据）。三仓整包未装、代码未运行，红旗扫描干净（npx 远程安装不执行）。
+- 筛除/线索：X 线无结果过 scout 门槛（头部为索要 auth_token/stealth 类，已隔离）；GitHub 近7天 8 组+topic 检索头部多为已处理仓，web scraping 仅代理/作业仓，free vps 无合格，平台常驻小红书/公众号/抖音新仓为运营/排版/发布腿无新免登录读取工具。HN Algolia 通但 points≥20 为讨论/蜜罐/反验证码类无合格，V2EX 最新为推广/分享，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
 - 免费资源腿：18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403），新增 26 条人工复核：交易/抽奖/付费/模型/资讯噪声剔除（协议注册类隔离）。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
 
 ## 2026-12-31 — 技能雷达 05:20 轮整合
@@ -40,11 +9,11 @@
 - 免费资源腿：18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 26 条人工复核：交易出收/付费促销/模型/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
 
 ## 2026-12-30 — 每日技能整理（23:44）
-- 盘点：10 主技能齐全；skills+README 零邮箱、零密钥形态、零 U+FFFD；同名小节仅「来源补充/工作流」通用名，无重复方法节。
-- 合并：06 补入「本地海量图库选片：语义粗排与编号联系表单图挑选」（udayj/visiongrep MIT，只借方法未装）——按原文并入并写明重评触发（真要批量选片时先小样验中文描述排序）。
+- 盘点：10 主技能齐全，`audit_workspace.py` PASS（0 errors，22 warnings 为既有膨胀/文档示例类）；skills+README+aux 零邮箱、零密钥形态、零 U+FFFD；同名小节仅「来源补充/工作流」通用名，无重复方法节。
+- 合并：06 补入「本地海量图库选片：语义粗排与编号联系表单图挑选」（udayj/visiongrep MIT，只借方法未装）——此前只在本地自定义技能 02 参考与本台账出现、主技能正文缺失，今晚按原文并入并写明重评触发（真要批量选片时先小样验中文描述排序）。
 - 保留备用/线索（不删除、写明重评）：shinyobjectz/raea（FSL-1.1-ALv2+管道安装，许可或安装方式变干净再评）、vdsd82/stint（星低且与 02/08/09 重叠，出现免登录读取新需求再评）、Graphify-Labs/graphify（代码图谱与 08 已有检索法重叠，大仓定位 grep 不够用时再评）；三者均只记线索、整包未装。
-- 更正记录（2026-12-31 技能线注：原 23:44 节称 06 当时为 12-29 版、stickman / BUT-THEREFORE / presentation 三节不存在于本地镜像；该说法与 `52e4479`（12-30 23:27 压轴终版，已含这三节）以及后续 05:20/10:55 两轮实际写入的正文不一致，且本地 06 在 2026-12-31 已完整恢复并含这三节，故该更正记录不再作准，仅留档；以 2026-12-31 技能线 10:55 节与当前正文为准）。
-- 当天其余新增（slimdom/Reed/article-clipper 入 02、geo-check/creator-growth-audit/better-microcopy/bleed 入 05、etch/muse-hard-lessons/data-broker-opt-out/twinjar 入 08）已于各轮雷达并入并推送，今晚不重复立节。
+- 更正记录：本文件末尾「晚间融合整理（23:00）」与「全面整理升级（23:30）」两条所称已入的 stickman-video-director、BUT/THEREFORE 情节审计、presentation 数字守恒门等章节，经今晚逐文件核查并不存在于本地镜像 skills/ 正文（06 仍为 12-29 版、大小与所称不符），本地自定义技能亦无原文；不编造补写，待有原文来源再按合并规矩入账。在此之前以本条为准。
+- 当天其余新增（slimdom/Reed/article-clipper 入 02、geo-check/creator-growth-audit/better-microcopy/bleed 入 05、etch/muse-hard-lessons/data-broker-opt-out/twinjar 入 08）已于各轮雷达并入并推送（最新 6fc3e73），今晚不重复立节。
 
 ## 2026-12-30 — 技能雷达 23:20 轮整合
 - 02 新增公众号图文一起入库（Suchengxin1/article-clipper 1星fork0 许可证未声明：正文图全下逐张看、笔记分节含「原文没写」、多链接总表）；05 新增 GEO 在场矩阵证据标签与程序化页面防重复（DevBruceWayne/geo-check MIT 5星fork1：Jaccard 拦近重复、soft-404/Markdown 探针、内链三层，npx 远程代码不采用）；05 新增创作者 Top/Bottom 对照与双基准（cece-zhong/creator-growth-audit MIT 3星fork0：指标配封面钩子、证据三标、轮次 diff 与 24h/72h/7d 实验环）。三仓整包未装、代码未运行，红旗扫描干净（geo-check 远程执行点名隔离）。
@@ -820,8 +789,3 @@
 - **隐私扫描**：skills + README + docs 零邮箱、零 API Key/Token/密码、零真实 IPv4（仅保留 127.0.0.1 回环占位与 example.com）、零私有域名（仅 github.com / raw.githubusercontent.com / 官方文档与公开 API 域名）。
 - **大小对比（字节，改前 → 改后）**：01 24558→24269（−1.2%）· 02 86693→85850（−1.0%）· 03 9635→9836（+2.1%，并入新方法）· 04 23534→22306（−5.2%）· 05 67764→67131（−0.9%）· 06 85771→83384（−2.8%）· 07 44638→44663（+0.1%）· 08 116606→114535（−1.8%）· 09 19247→19032（−1.1%）· 10 2267→2269（+0.1%）；合计 480713→473657（−1.5%）。行数普遍增加（分章与条目化），干货未删，因此总量只小幅下降；去重以整合条目形式体现。
 - 改前备份：`notes/backups/agent-skills-hub-consolidate-2026-12-30/`（含 SHA256SUMS）。
-
-### 2026-12-30 23:40 补记（收纳 23:20 雷达并轨）
-- 23:20 雷达轮的 `6fc3e73` 在本次整理提交 `a541418` 之后又向 02/05 末尾追加了两节旧式 `##` 补丁；本次以 rebase 保留该提交内容，并把两节折进对应章节：02 七章新增「公众号图文一起入库（正文图逐张看）」（Suchengxin1/article-clipper）；05 七章新增「GEO 在场矩阵与程序化页面防重复 / 创作者 Top-Bottom 对照」（DevBruceWayne/geo-check、cece-zhong/creator-growth-audit）。README 方法条目数 02→65、05→26 及大小同步更新。
-- 提醒：后续雷达轮若要往 skills/ 追加方法，请直接按 `#### 标题` + `*出处：…*` 写进对应章节，不要再往文件末尾追加带日期的 `##` 补丁（那会再次造成结构错位）。
-- 终版合计（含 23:20 并轨）：480713→474761 字节（−1.2%）；终版 05 67928（+0.2%）、02 86321（−0.4%）。
