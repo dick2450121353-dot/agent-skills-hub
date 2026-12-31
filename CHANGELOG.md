@@ -803,3 +803,10 @@
 - **隐私扫描**：skills + README + docs 零邮箱、零 API Key/Token/密码、零真实 IPv4（仅保留 127.0.0.1 回环占位与 example.com）、零私有域名（仅 github.com / raw.githubusercontent.com / 官方文档与公开 API 域名）。
 - **大小对比（字节，改前 → 改后）**：01 24558→24269（−1.2%）· 02 86693→85850（−1.0%）· 03 9635→9836（+2.1%，并入新方法）· 04 23534→22306（−5.2%）· 05 67764→67131（−0.9%）· 06 85771→83384（−2.8%）· 07 44638→44663（+0.1%）· 08 116606→114535（−1.8%）· 09 19247→19032（−1.1%）· 10 2267→2269（+0.1%）；合计 480713→473657（−1.5%）。行数普遍增加（分章与条目化），干货未删，因此总量只小幅下降；去重以整合条目形式体现。
 - 改前备份：`notes/backups/agent-skills-hub-consolidate-2026-12-30/`（含 SHA256SUMS）。
+
+## 2027-01-01 — 技能雷达 05:20 轮整合
+- 05 新增仪表盘去 slop：先列内容清单逐层改末尾对账（yasirnoori/unslop-dashboard MIT 281星fork13：空间→颜色→图标→字号→图表逐层顺序、一卡一事、颜色只在有语义处、图表用真实数据、改版前后名称数字日期对账；整包未装未运行）。
+- 08 新增信任工厂每句自称配机械检查（smixs/fabrika Apache-2.0 56星fork13：答案落盘才解锁、变异测试杀不死不算覆盖、第二 agent 搞破坏、批准回查原话、上线问版本号坏了回滚、重复错误变自动检查、LIMITS 明写抓不到什么；整包未装、hooks 未运行）。
+- 04 新增选品离线复算三纪律（KrisWuli006/amazon-product-research-skill MIT 106星fork66：品牌先合并再算 CR3、评论按 ID 去重多标签不直加、缺数返回 null 列缺失字段、已核实事实与研究假设分开交接、保本量公式；样本虚构、自写检查器复算 6/6 PASS，整包未装未运行）。
+- 筛除/线索：X 线无帖过互动门槛；HN points≥20 多为讨论/蜜罐/反验证码类（germondai/trawl 绕验证码类隔离不采用）；GitHub 其余新仓中 bugbounty/红队类、代理抓取类、克隆壳与运营发布腿不收，xiaoheilian123/jianji-skills（视频剪辑）与 bulkgrid/bulkcrawl（Rust 爬虫）记线索按需重评；平台常驻小红书/公众号/抖音无新免登录读取工具。V2EX/Dev.to/Product Hunt 推荐流无合格新品，Reddit 公开 JSON 403。
+- 免费资源腿：freebie-radar collect 18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 25 条人工复核为新年帖/付费促销/抽奖噪声，台湾家宽落地为付费出售帖剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
