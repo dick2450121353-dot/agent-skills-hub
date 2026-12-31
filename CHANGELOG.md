@@ -1,3 +1,8 @@
+## 2026-12-31 — 技能雷达 11:20 轮整合
+- 08 新增离线日志扫描只报计数与时间、入侵先看应用层（kkmookhey/outpace Apache-2.0代码/CC BY 4.0指标 72星fork15：扫描器永不打印日志原文、高危终端告警迟到数天先查 WAF/应用/数据库层、指标带分级与出处）；05 新增多平台发布逐站预检与回执分账（liupig/easy-geo MIT 1星fork0：真账号登录才算已验证、提交前核名称/版本/链接与重复帖、受理≠可见只记可核实回执）；04 新增渠道决策看留存后单客成本（smukh/founder-decisions MIT 21星fork3：留存后单客成本判加投、先列能翻转结论的证据）。三仓整包未装、代码未运行，红旗扫描干净（npx 远程安装不执行）。
+- 筛除/线索：X 线无结果过 scout 门槛（头部为索要 auth_token/stealth 类，已隔离）；GitHub 近7天 8 组+topic 检索头部多为已处理仓，web scraping 仅代理/作业仓，free vps 无合格，平台常驻小红书/公众号/抖音新仓为运营/排版/发布腿无新免登录读取工具。HN Algolia 通但 points≥20 为讨论/蜜罐/反验证码类无合格，V2EX 最新为推广/分享，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403），新增 26 条人工复核：交易/抽奖/付费/模型/资讯噪声剔除（协议注册类隔离）。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
 ## 2026-12-31 — 技能雷达 05:20 轮整合
 - 06 新增像素改一处全姿势生效与可编辑层/导出分离（DeadInternetStudios/wet-pixels MIT 1476星fork188：像素溯源看波及姿势、导出表与可编辑层分离、先 inventory 再 plan）；06 新增游戏机制按症状选与常见误用对照（luisMDev/game-mechanics-skill 320星fork23 无许可证非官方转录：按症状挑几条并对照误用、权利分账只借选法）；06 新增本地口播数字人整段留出与只重绘下半脸（sanskarprajapati/free-heygen-avatar MIT 224星fork32：整段留出防虚高、只重绘下半脸其余真素材、训练成本先报）。三仓整包未装、代码未运行，自写检查器 6/6 PASS。
 - 筛除/线索：X 线无结果过 scout 门槛；GitHub 近7天 8 组头部多为已处理仓，web scraping 仅代理/作业仓，crawler 含反检测类隔离，free vps 无合格，平台常驻小红书/公众号/抖音新仓为运营/排版/发布腿无新免登录读取工具。HN Algolia 断连，V2EX 最新为分享/讨论，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
