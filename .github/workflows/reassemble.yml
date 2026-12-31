@@ -1,0 +1,11 @@
+name: reassemble-test
+on:
+  workflow_dispatch:
+    inputs:
+      dummy:
+        required: false
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
