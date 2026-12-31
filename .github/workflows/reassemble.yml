@@ -11,7 +11,7 @@ jobs:
       - name: Reassemble rendered files from gzip chunks
         run: |
           python3 - <<'PY'
-          import base64, glob, gzip, hashlib, sys
+          import glob, gzip, hashlib, sys
           items = [
               ('changelog', 'CHANGELOG.md', 'aba7fc90d100b895924437617f19abfea38d2982c508da74cea46784a5d5a1fc'),
               ('docs', 'docs/index.html', 'fbb4d15eb97a62a653ffbf50fef04a64e4dcc02ef3b04da09f759101241971eb'),
@@ -20,8 +20,8 @@ jobs:
               files = sorted(glob.glob('.reassemble/%s.*.b64' % key), key=lambda p: int(p.rsplit('.', 2)[1]))
               if not files:
                   sys.exit('no chunks for ' + key)
-              blob = b''.join(open(f, 'rb').read().strip() for f in files)
-              raw = gzip.decompress(base64.b64decode(blob))
+              blob = b''.join(open(f, 'rb').read() for f in files)
+              raw = gzip.decompress(blob)
               got = hashlib.sha256(raw).hexdigest()
               if got != want:
                   sys.exit('sha256 mismatch for %s: %s' % (path, got))
