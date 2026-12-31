@@ -1,0 +1,37 @@
+name: apply-sync
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply patch and verify sha256
+        run: |
+          git apply --check .sync.patch
+          git apply .sync.patch
+          python3 - <<'PY'
+          import hashlib, sys
+          expected = {
+              'CHANGELOG.md': 'a04a671022cadb21a28388dc57be99e22fbc1c0f1ee759e81726c8a1a0a98a9f',
+              'docs/index.html': 'af17899f9ccc86652bcea7d8ce01e5d32e33686e2ab53f3d9081e30a1171a57b',
+              'skills/06-内容生产.md': '8fbe02167e4473cc14953c986e328ab88ea65c4e092c84dd06162b3a095742b9',
+              'skills/08-问题处理.md': '91b6b5c724b4ed96afb31fc74c07a55362e3af29c25a9ca780df1d9c7b6d4bfa',
+              'skills/09-自动化交付.md': '08dbff473a053f0f17d5db2bdd94e9faa603ee9ee4556e22b7331bc1eed250b9',
+          }
+          for path, want in expected.items():
+              got = hashlib.sha256(open(path, 'rb').read()).hexdigest()
+              if got != want:
+                  sys.exit(f'sha256 mismatch for {path}: {got} != {want}')
+              print('OK', path, got[:12])
+          PY
+      - name: Commit and remove temp files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CHANGELOG.md docs/index.html skills/06-内容生产.md skills/08-问题处理.md skills/09-自动化交付.md
+          git rm --quiet .sync.patch .github/workflows/apply-sync.yml
+          git commit -m "2026-12-31 技能线 13:20：新增 3 条方法并同步 docs 与 CHANGELOG"
+          git push

@@ -1,0 +1,154 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index c644eb9..d0f1a95 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,3 +1,13 @@
++## 2026-12-31 — 技能线 13:20 轮整合
++
++- **本轮新增 3 条方法**（整包均未装、代码未运行；星标为 2026-12-31 API 实测；许可证均核对 LICENSE 原文）：
++  - 06 新增「产品宣传片八阶段：先锁静帧方向与动效性格，再按镜头卡实现」——Vincentwei1021/video-shotcraft（★30,039 / Fork 2,761 / Apache-2.0）：方向性问题不进逐镜头阶段；styleframe 用 2–3 张静态 HTML 挡方向、不写视频代码；品牌→动效参数两轴（能量×调性）从预设起步；分镜即放行（`#｜时间｜镜头｜关键动效` 四列），每镜头静帧验收、终检只是正式报告；参考片逐层读结构再换主体。许可雷点：Remotion 另按公司席位收费、Freesound 音效逐个带 CC 归属、模板演示素材须换。
++  - 08 新增「三文件续跑与证据过期校验：让计划扛住 /clear 与交接」——OthmanAdi/planning-with-files（★28,894 / Fork 2,387 / MIT）：`task_plan`/`findings`/`progress` 各治上下文漂移/计划漂移/假完成；纠正按 correct 追加不覆盖旧要求、retire 显式退役；`checks: passed` 与 `verified: false` 可并存，pending 列失效/过期/未覆盖项；回归证明用隔离副本只撤一个修复；交接前回读三件套。未运行其 `verify-plan.py`、未执行 hooks 注入。
++  - 09 新增「完成回执只认可复算证据：交付终检的八条拒绝规则」——DeadInternetStudios/100x-engineer-skill（★12,673 / Fork 732 / MIT）：总结由证据算出、手填数字直接拒；证据须真实非空 PNG、指向 commit/文件/命令/数字且计数对得上；每条发现 accept/reject/defer 写理由；未关闭破损发现不给通过；评审没跑完写 `UNREVIEWED`；模型可被演，截图+检查+评审最后一句摊最前给人看。作者自报「植入 92 个单点缺陷抓到 85」为自报未复核。
++- 筛除/线索：`Leonxlnx/taste-skill`（MIT ★135,581：art direction/参考图/去 slop，与 05 九章已有「设计品味账」「UI 去 AI 味减法清单」重叠）；`Nutlope/hallmark`（MIT ★73,887：anti-slop 设计技能，同上重叠）；`nexu-io/openmotion`（Apache-2.0 ★21,814：参考视频反推可编辑工程 + Motion.md，与 06 已有「参考视频复刻/双引擎同契约」重叠，记线索）；`KnowifyLab/Understand-Anything`（MIT ★98,461：代码转交互知识图谱，与 08 已有图谱类条目重叠）。
++- 免费资源腿：本轮为技能线，未跑。
++- 自检：10 文件五段齐全（`####` 条目 01:16 / 02:65 / 03:1 / 04:8 / 05:28 / 06:68 / 07:10 / 08:74 / 09:20 = 290，本轮 +3）；0 U+FFFD、0 控制字符；无邮箱/密钥形态；README 统计与 docs 卡片（66 张，含 23 张新方法工具）同步；未整包安装、未写用户凭据。
++
+ ## 2026-12-31 — 技能线 11:40 轮整合
+ 
+ - **同步 11:20 雷达轮（`a1e31b0`）**：远端又多出一笔 11:20 提交，它把这笔新轮里 04 整篇又回滚成旧式 `##` 结构（+58/−67，`### 6 应收` 以下全部失效）、在 05/08 末尾追加旧式 `##` 段落并删掉 05 的「GEO 在场矩阵」既有条目——同样按 `52e4479` 恢复 04，并把其真实新增的 3 条方法（`smukh/founder-decisions` MIT ★21 → 04 九章「渠道决策看留存后单客成本」；`liupig/easy-geo` MIT ★1 → 05 八章末「多平台发布逐站预检与回执分账」；`kkmookhey/outpace` Apache-2.0/CC BY 4.0 ★72 → 08 五章末「离线日志扫描只报计数与时间、入侵先看应用层」）改为 `####` 条目折回，CHANGELOG 的 11:20 节保留原文并加注。
+diff --git a/docs/index.html b/docs/index.html
+index 6d0fa00..509df16 100644
+--- a/docs/index.html
++++ b/docs/index.html
+@@ -157,7 +157,7 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
+       <div class="stat"><b>G0–G6</b><small>7 道硬门</small></div>
+       <div class="stat"><b>4</b><small>可复制模板</small></div>
+       <div class="stat"><b>10</b><small>公开技能</small></div>
+-      <div class="stat"><b>63</b><small>条目卡片（含 20 张新方法与工具 + 3 张飙升榜 + 10 张技能索引卡）</small></div>
++      <div class="stat"><b>66</b><small>条目卡片（含 23 张新方法与工具 + 3 张飙升榜 + 10 张技能索引卡）</small></div>
+     </div>
+     <div class="hero-actions">
+       <a class="btn primary" href="https://github.com/dick2450121353-dot/agent-skills-hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+@@ -728,8 +728,8 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
+   <!-- ======================= 新方法与工具 ======================= -->
+   <section class="group" data-group="tools">
+     <div class="group-head">
+-      <h2>新方法与工具 · 2026-12-30 整理（2026-12-31 增补 6 张）</h2>
+-      <span class="hint">20 张卡片（2026-12-31 增补 6 张：3D 绑定 / 评分员自查 / 任务分级路由 / 渠道留存成本 / 多平台发布预检 / 离线日志排查），逐条对号并入 10 个主技能对应章节 · 只借方法，不整包安装</span>
++      <h2>新方法与工具 · 2026-12-30 整理（2026-12-31 增补 9 张）</h2>
++      <span class="hint">23 张卡片（2026-12-31 增补 9 张：3D 绑定 / 评分员自查 / 任务分级路由 / 渠道留存成本 / 多平台发布预检 / 离线日志排查 / 宣传片八阶段 / 三文件续跑 / 完成回执核算），逐条对号并入 10 个主技能对应章节 · 只借方法，不整包安装</span>
+     </div>
+     <div class="grid">
+ 
+@@ -892,6 +892,30 @@ mark.hit{background:#ffe58f;color:#1a1d29;border-radius:3px;padding:0 1px}
+         <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 五章 状态自检、变更安全与审计。</p>
+         <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
+       </article>
++
++      <article class="card" data-cat="tools">
++        <div class="card-top"><div class="tags"><span class="tag">06</span><span class="tag alt">宣传片</span></div></div>
++        <h3>产品宣传片八阶段 — 先锁静帧方向与动效性格，再按镜头卡实现</h3>
++        <p>Vincentwei1021/video-shotcraft（Apache-2.0 ★30,039）：方向性问题不进逐镜头阶段；styleframe 用 2–3 张静态 HTML 挡方向、不写视频代码；品牌→动效参数两轴（能量×调性）从预设起步；分镜即放行（#｜时间｜镜头｜关键动效），每镜头静帧验收、终检只是正式报告；参考片只逐层读结构再换主体。</p>
++        <p class="muted"><b>看原文</b>：skills/06-内容生产.md → 五章 代码驱动视频、动效与口播。</p>
++        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/06-内容生产.md" target="_blank" rel="noopener">查看原文 ↗</a>
++      </article>
++
++      <article class="card" data-cat="tools">
++        <div class="card-top"><div class="tags"><span class="tag">08</span><span class="tag alt">续跑</span></div></div>
++        <h3>三文件续跑 — 计划扛住 /clear 与交接，通过≠已验证</h3>
++        <p>OthmanAdi/planning-with-files（MIT ★28,894）：task_plan/findings/progress 三件套各治上下文漂移/计划漂移/假完成；用户纠正按 correct 追加不覆盖旧要求、retire 显式退役；checks: passed 与 verified:false 可并存，pending 列失效/过期/未覆盖项；回归证明用隔离副本只撤一个修复；交接前回读三件套，未决权限不算完。</p>
++        <p class="muted"><b>看原文</b>：skills/08-问题处理.md → 四章 执行循环、派活与协作。</p>
++        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/08-问题处理.md" target="_blank" rel="noopener">查看原文 ↗</a>
++      </article>
++
++      <article class="card" data-cat="tools">
++        <div class="card-top"><div class="tags"><span class="tag">09</span><span class="tag alt">完成回执</span></div></div>
++        <h3>完成回执只认可复算证据 — 交付终检的八条拒绝规则</h3>
++        <p>DeadInternetStudios/100x-engineer-skill（MIT ★12,673）：总结由证据算出、手填数字直接拒；证据须真实非空 PNG、测的是本原型、指向 commit/文件/命令/数字且计数对得上；每条发现 accept/reject/defer 写理由；未关闭破损发现不给通过；评审没跑完写 UNREVIEWED；模型可被演，截图+检查+评审最后一句摊到最前给人眼看。</p>
++        <p class="muted"><b>看原文</b>：skills/09-自动化交付.md → 八章 测试与交付工程。</p>
++        <a class="src-link" href="https://github.com/dick2450121353-dot/agent-skills-hub/blob/main/skills/09-自动化交付.md" target="_blank" rel="noopener">查看原文 ↗</a>
++      </article>
+     </div>
+   </section>
+ 
+diff --git "a/skills/06-\345\206\205\345\256\271\347\224\237\344\272\247.md" "b/skills/06-\345\206\205\345\256\271\347\224\237\344\272\247.md"
+index 9287b3b..91c63ca 100644
+--- "a/skills/06-\345\206\205\345\256\271\347\224\237\344\272\247.md"
++++ "b/skills/06-\345\206\205\345\256\271\347\224\237\344\272\247.md"
+@@ -386,6 +386,17 @@ harry0703/MoneyPrinterTurbo：2026-12-13 实查 148,957 星、24,066 fork、MIT
+ 
+ *出处：`doorlessai/stickman-video-director`，MIT*
+ 
++#### 产品宣传片八阶段：先锁静帧方向与动效性格，再按镜头卡实现
++
++整包未装、代码未运行、未实测（2026-12-31 API 实测 ★30,039 / Fork 2,761，Apache-2.0；注意其 `references/` 全为中文长文、仓库主体 124 张镜头配方卡）。只借生产管线与判据，不搬卡：
++- **方向性问题不进逐镜头阶段**：八阶段为 产品理解与执行约束 → 视觉方向与 styleframe → 功能到镜头映射 → 分镜与制作放行 → 最终素材采集 → 逐镜头实现 → 声音设计 → 独立终检；风格争论在便宜阶段解决，逐镜头阶段只实现。
++- **styleframe 用静态 HTML 挡方向**：选定方向不写视频代码，只出 2–3 张 1920×1080 静态关键画面 + 动效性格 token；色板/字体 token 与动效 token 写进同一份设计 spec，同一套 token 管入场/转场/hold（一个品牌一种动效嗓音，混用两套=拼盘）。有参考片才拉片：抽 ~100 帧拼 contact sheet，逐动画/转场写「手法｜参考实现｜取舍」三列表，选择性适配不套用。
++- **品牌 → 动效参数两轴推导**：能量轴（沉稳↔运动）× 调性轴（严肃↔活泼），从最近预设起步（如专业信赖 21f/bezier(0,0,0.2,1)/不过冲，活力大胆 18f/过冲 1.12/squash 0.25），再按两轴微调；预设与硬判例冲突时判例赢。
++- **分镜即放行，验收贯穿全程**：分镜表固定四列 `#｜时间｜镜头｜关键动效`；每个镜头以静帧肉眼验收收尾（按版本归档），反馈修改后整片重渲；终检只是升格为对照 aesthetic-rules 的正式报告，不是第一次验收。
++- **参考先看结构再换主体**：从参考片读钩子/镜头结构/动效节奏/字体识别/声音韵律五层，逐层写清「保留什么、替换什么」，缺素材先补再生。
++
++*出处：`Vincentwei1021/video-shotcraft`，Apache-2.0*
++
+ ### 六、图文排版、图表与发布门
+ 
+ #### 小红书图文轮播：分镜单停点+母版渲染检查
+@@ -736,3 +747,4 @@ harry0703/MoneyPrinterTurbo：2026-12-13 实查 148,957 星、24,066 fork、MIT
+ - 内容流水线：源自 AI 短视频端到端流水线样本：https://github.com/harry0703/MoneyPrinterTurbo
+ - 服务产品化：源自 AI 赚钱手册的服务拆解结构：https://github.com/XiaomingX/ai-money-maker-handbook
+ - 六段式视频提示词法：https://github.com/masonmosen/muse-video-prompt-skill （六段式模板、多段拼接与抽帧验收）
++- 产品宣传片八阶段与动效性格两轴：https://github.com/Vincentwei1021/video-shotcraft （Apache-2.0，只借管线与判据）
+diff --git "a/skills/08-\351\227\256\351\242\230\345\244\204\347\220\206.md" "b/skills/08-\351\227\256\351\242\230\345\244\204\347\220\206.md"
+index 719bedf..f2a38c9 100644
+--- "a/skills/08-\351\227\256\351\242\230\345\244\204\347\220\206.md"
++++ "b/skills/08-\351\227\256\351\242\230\345\244\204\347\220\206.md"
+@@ -373,6 +373,17 @@ Mem0（Apache-2.0，70k 星）是给 Agent 应用的记忆基础设施：ADD-onl
+ 
+ *出处：`Paul-Jeo/orca-flow`（无许可证，只借方法，不搬代码）*
+ 
++#### 三文件续跑与证据过期校验：让计划扛住 /clear 与交接
++
++整包未装、代码未运行（其 `npx skills add` 安装与 hooks 注入不执行）；只借落盘三件套与证据时效逻辑，未运行其 `verify-plan.py`（2026-12-31 API 实测 ★28,894 / Fork 2,387，MIT）。
++- **三条漂移分三种盘**：上下文漂移 → `task_plan.md` 存目标/约束/下一步；计划漂移（新请求悄悄顶掉旧要求）→ `findings.md` 存决策与理由；假完成 → `progress.md` 存跑了什么/失败了什么/验的是哪一版。每条要求配一条「漏了就会失败」的检查。
++- **纠正按顺序记账、不覆盖旧要求**：用户改口用 `correct` 追加带 distinguishing example 的新要求（旧检查测的仍是旧字节，不能自动覆盖新规则），`retire` 显式退役并列理由（不准因为检查挂了就退役）；`--scope` 摘要由宿主侧保管、恢复时不静默换摘要。
++- **通过 ≠ 已验证**：`checks: passed` 与 `verified: false` 可并存；`pending` 列出失败、过期（`revision_matches` 不匹配）或未覆盖当前规则的检查。回归证明用隔离副本只撤一个修复看对应测试是否按预期原因失败，绝不回滚用户工作区。
++- **独立检查从一开始就写**：重任务实现前先定区分性样例并写下预期输出，再拿它测；每次 guard 带 `--independent`，改 scope/改输入/中断/回执无 scope 都不算新鲜证据。
++- **交接前回读三件套**：自动恢复只读项目计划文件，不读早前会话记录；有失败或断掉的尝试必须标出缺口，绝不认证通过；未决访问权限不同检查全过也不算完（`--unresolved` 返回 handoff）。
++
++*出处：`OthmanAdi/planning-with-files`，MIT*
++
+ ### 五、状态自检、变更安全与审计
+ 
+ #### MCP 接入前实测验证
+@@ -857,3 +868,4 @@ bytedance/deer-flow，86,402 星、MIT，2.0 重写版。LangGraph+LangChain 底
+ - 记忆整理与失效判断：https://github.com/Rick-newbit/memory-curator （MIT）
+ - 犯错即记与成功蒸馏概念：https://github.com/dylanma8232-art/Daming-OS （CC BY-NC-SA，仅概念）
+ - 记忆层候选：https://github.com/mem0ai/mem0 （Apache-2.0，未安装）
++- 三文件续跑与证据过期校验：https://github.com/OthmanAdi/planning-with-files （MIT，只借落盘三件套与时效逻辑）
+diff --git "a/skills/09-\350\207\252\345\212\250\345\214\226\344\272\244\344\273\230.md" "b/skills/09-\350\207\252\345\212\250\345\214\226\344\272\244\344\273\230.md"
+index c40cbeb..74a23f0 100644
+--- "a/skills/09-\350\207\252\345\212\250\345\214\226\344\272\244\344\273\230.md"
++++ "b/skills/09-\350\207\252\345\212\250\345\214\226\344\272\244\344\273\230.md"
+@@ -146,6 +146,17 @@
+ 
+ *出处：`kunchenguid/firstmate`，MIT*
+ 
++#### 完成回执只认可复算证据：交付终检的八条拒绝规则
++
++整包未装、代码未运行（其 CLI `100x install` 会写家目录并装 hooks，不执行；只借终检判据）；作者自测「植入 92 个单人改动缺陷抓到 85/静默漏 7」为自报未复核（2026-12-31 API 实测 ★12,673 / Fork 732，MIT）。
++- **手填数字不算证据**：完成总结由 `finish` 从盘上证据算出——屏幕尺寸运行由工具签名、手敲数字直接拒；must-not-break 检查没有输出、或输出来自运行前，一律拒。
++- **验收证据要能过五问**：hero 必须是项目内真实非空 PNG；截图证明测的是这个原型不是别的页；证据须指向 commit/文件/命令/数字之一，计数互相对得上；打磨前后对比必须同口径。
++- **每条发现必须裁决**：报告内每条发现给 accept/reject/defer 之一并写理由，不接受沉默通过；`ship` 时有未关闭的破损发现就不给通过。
++- **绿灯有定义**：只有「看过且未否决」的 ship 裁决 + 零失败检查才算绿；评审轮没跑完的报告写 `UNREVIEWED`（评审可能看的是更早一版）。
++- **诚实承认模型可被演**：agent 与人共机时仍可造假，所以把「屏幕截图 + 检查 + 评审最后一句」摊到报告最前面给人眼看——你的眼睛是最后一关。
++
++*出处：`DeadInternetStudios/100x-engineer-skill`，MIT*
++
+ ### 九、连接器、硬件与候选观察
+ 
+ #### 候选：DeerFlow 部署形态
+@@ -215,3 +226,4 @@ Docker 一键（make setup 向导写 config.yaml/.env，make docker-init 拉沙
+ 
+ - n8n：https://github.com/n8n-io/n8n
+ - 社区模板：https://n8n.io/workflows
++- 完成回执与证据核算：https://github.com/DeadInternetStudios/100x-engineer-skill （MIT，只借终检判据，未装未跑）
