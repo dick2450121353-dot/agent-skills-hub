@@ -1,11 +1,38 @@
-name: reassemble-test
+name: reassemble
 on:
   workflow_dispatch:
-    inputs:
-      dummy:
-        required: false
+permissions:
+  contents: write
 jobs:
-  noop:
+  reassemble:
     runs-on: ubuntu-latest
     steps:
-      - run: echo ok
+      - uses: actions/checkout@v4
+      - name: Reassemble rendered files from gzip chunks
+        run: |
+          python3 - <<'PY'
+          import base64, glob, gzip, hashlib, sys
+          items = [
+              ('changelog', 'CHANGELOG.md', 'aba7fc90d100b895924437617f19abfea38d2982c508da74cea46784a5d5a1fc'),
+              ('docs', 'docs/index.html', 'fbb4d15eb97a62a653ffbf50fef04a64e4dcc02ef3b04da09f759101241971eb'),
+          ]
+          for key, path, want in items:
+              files = sorted(glob.glob('.reassemble/%s.*.b64' % key), key=lambda p: int(p.rsplit('.', 2)[1]))
+              if not files:
+                  sys.exit('no chunks for ' + key)
+              blob = b''.join(open(f, 'rb').read().strip() for f in files)
+              raw = gzip.decompress(base64.b64decode(blob))
+              got = hashlib.sha256(raw).hexdigest()
+              if got != want:
+                  sys.exit('sha256 mismatch for %s: %s' % (path, got))
+              open(path, 'wb').write(raw)
+              print('wrote', path, len(raw), got[:12])
+          PY
+      - name: Commit and remove temp files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CHANGELOG.md docs/index.html
+          git rm -r --quiet .reassemble .github/workflows/reassemble.yml
+          git commit -m "2026-12-31 技能线 11:40：CHANGELOG 与 docs 同步（分块上传经 workflow 重组并 sha256 校验）"
+          git push
