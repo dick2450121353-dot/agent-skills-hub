@@ -841,3 +841,10 @@
 - 盘点：10 主技能齐全（01–10 + aux），本地 12 个技能目录（10 主 + account_claim_preflight + muse-self-guide）全映射 10 主，account_claim_preflight 与 muse-self-guide 在 08 留入口指针、独立保留不抄全文；当天五轮（05:20 雷达、10:45 榜单、11:20/17:20/23:20 雷达）方法已分轮并入 01/02/04/05/06/08 并各自推送（34c569c、2992c70、89446ca、203b911，10:45 轮随后续轮次文件一并推送），本地 custom-skills 对应 references 与本库同刻对齐，无未合并项、无重复新建、无功能删除。
 - 体检：audit_workspace.py PASS（0 errors，23 warnings 为既有膨胀/文档示例类）；同名小节仅 01「来源补充」通用名，无重复方法节；skills 零密钥形态、零 U+FFFD。
 - 候选/备用保留不删：06 hyperframes 候选、stickman 存档（视频叫停不启用）、08 DeerFlow/Muse4AI/garak 候选、09 DeerFlow/Muse4AI 候选、muse-self-guide 可选包默认不装；重评触发见各节。aux 仍空，无新建第 11 技能。
+
+## 2027-01-02 — 技能雷达 05:20 轮整合
+- 05 新增单文件 HTML 改前/改后回归（chillchill416/single-file-html-qa MIT 86星fork0：改前备份、保护文案计数对账、四态断言 SKIP 不假装通过、多视口溢出与打印文本逐字比对；整包未装）。
+- 08 新增跨文件值追踪与配对实测报收益（chenhonggang-dev/astra-playbook MIT 156星fork18：跟一个输入走到决定结果处、false 与未填不可区分点、配对交替实测单任务不外推；整包未装，作者数字未复核）。
+- 08 新增外部技能嫁接审计（PerryLink/dsh-skill-graft Apache-2.0 18星fork0：入库静态审计、内容寻址快照、脚本 SHA-256 审批加执行前复核、最小环境变量；声明 credentials:read 宽权限，整包未装）。
+- 筛除/线索：X 线无帖过互动门槛（头部为付费 X API 技能与会话类隔离）；GitHub 其余新仓为克隆壳、代理清单、游戏/视频/学习路线图等垂直或已处理，free vps 无合格新服务，平台常驻小红书新仓协议逆向类隔离、公众号/抖音无新免登录读取工具。HN/V2EX/Dev.to/Product Hunt 搜索无合格新品，Reddit 公开线未新增。
+- 免费资源腿：freebie-radar collect 18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 23 条人工复核为交易出收/付费促销/抽奖/资讯噪声，tz.kg 为已知二级域名服务动态。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
