@@ -829,3 +829,10 @@
 - 06 新增真人 3D 头猜测清单明示与素材先检（f/face-3d-skill MIT 247星fork18：猜测逐项明示、拍摄单先检后做、下载先列单、反馈回原帧量；整包未装，视频叫停只作存档）。
 - 筛除/线索：X 线无帖过互动门槛（头部为会话/cookie 抓取类隔离）；GitHub 其余新仓为克隆壳、代理清单、刷机/游戏/学习路线图等垂直或已处理，free vps 无合格，平台常驻小红书/公众号/抖音无新免登录读取工具（运营/排版/发布腿）。HN points≥20 为许可证讨论与 3D 打印，V2EX/Dev.to/Product Hunt 无合格新品，Reddit 公开 JSON 403。
 - 免费资源腿：freebie-radar collect 18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 20 条人工复核为付费促销/抽奖/年度报告/交易噪声，RR.KG 为二级域名限时配额线索（站方刚封禁 AI 批量注册，未领取）。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2027-01-01 — 技能雷达 23:20 轮整合
+- 05 新增书页图文内容样式分离（dososo/blcaptain-book-pages Apache-2.0 34星fork12：内容文件只写内容、字不缩小只删短拆页、出图自检不过不出成品、1首推+2备选停下等人定；整包未装）。
+- 05 新增拼贴封面关系先行与渠道分带字无字（ChefZihengChen/collage-cover-design MIT 48星fork1：公共领域/CC0/CC BY 博物馆原作拼贴附 CREDITS、发现流带字平台已渲染标题渠道无字、对比度守卫衬底≥6:1；整包未装，自写检查器 6/6 PASS）。
+- 08 新增多 agent 配置同步审计预览掩码 diff（hidsp/dot-agents-mcp MIT 35星fork11：status/doctor 先审计、dryRun 预览批准后写、--read-only 强制、MCP diff 只比名不露值、凭据只写变量占位；整包未装）。
+- 筛除/线索：X 线无帖过互动门槛（头部为会话/cookie 抓取与付费 API 类隔离）；GitHub 其余新仓为克隆壳、代理清单、游戏/视频/学习路线图等垂直或已处理，free vps 无合格新服务，平台常驻小红书/公众号/抖音无新免登录读取工具（运营/发布/排版腿）。HN Algolia 断连，V2EX/Dev.to/Product Hunt 无合格新品，Reddit 公开 JSON 403。
+- 免费资源腿：freebie-radar collect 18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 31 条人工复核为交易出收/付费促销/抽奖/模型额度噪声，Munito 须验手机号排除，RR.KG 二级域名为已知线索。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
