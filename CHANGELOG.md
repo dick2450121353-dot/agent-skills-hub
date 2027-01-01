@@ -836,3 +836,8 @@
 - 08 新增多 agent 配置同步审计预览掩码 diff（hidsp/dot-agents-mcp MIT 35星fork11：status/doctor 先审计、dryRun 预览批准后写、--read-only 强制、MCP diff 只比名不露值、凭据只写变量占位；整包未装）。
 - 筛除/线索：X 线无帖过互动门槛（头部为会话/cookie 抓取与付费 API 类隔离）；GitHub 其余新仓为克隆壳、代理清单、游戏/视频/学习路线图等垂直或已处理，free vps 无合格新服务，平台常驻小红书/公众号/抖音无新免登录读取工具（运营/发布/排版腿）。HN Algolia 断连，V2EX/Dev.to/Product Hunt 无合格新品，Reddit 公开 JSON 403。
 - 免费资源腿：freebie-radar collect 18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 31 条人工复核为交易出收/付费促销/抽奖/模型额度噪声，Munito 须验手机号排除，RR.KG 二级域名为已知线索。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2027-01-01 — 每日技能整理（23:44，保留 10 主技能，同类合并，备用不删）
+- 盘点：10 主技能齐全（01–10 + aux），本地 12 个技能目录（10 主 + account_claim_preflight + muse-self-guide）全映射 10 主，account_claim_preflight 与 muse-self-guide 在 08 留入口指针、独立保留不抄全文；当天五轮（05:20 雷达、10:45 榜单、11:20/17:20/23:20 雷达）方法已分轮并入 01/02/04/05/06/08 并各自推送（34c569c、2992c70、89446ca、203b911，10:45 轮随后续轮次文件一并推送），本地 custom-skills 对应 references 与本库同刻对齐，无未合并项、无重复新建、无功能删除。
+- 体检：audit_workspace.py PASS（0 errors，23 warnings 为既有膨胀/文档示例类）；同名小节仅 01「来源补充」通用名，无重复方法节；skills 零密钥形态、零 U+FFFD。
+- 候选/备用保留不删：06 hyperframes 候选、stickman 存档（视频叫停不启用）、08 DeerFlow/Muse4AI/garak 候选、09 DeerFlow/Muse4AI 候选、muse-self-guide 可选包默认不装；重评触发见各节。aux 仍空，无新建第 11 技能。
