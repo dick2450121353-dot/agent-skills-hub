@@ -810,3 +810,15 @@
 - 04 新增选品离线复算三纪律（KrisWuli006/amazon-product-research-skill MIT 106星fork66：品牌先合并再算 CR3、评论按 ID 去重多标签不直加、缺数返回 null 列缺失字段、已核实事实与研究假设分开交接、保本量公式；样本虚构、自写检查器复算 6/6 PASS，整包未装未运行）。
 - 筛除/线索：X 线无帖过互动门槛；HN points≥20 多为讨论/蜜罐/反验证码类（germondai/trawl 绕验证码类隔离不采用）；GitHub 其余新仓中 bugbounty/红队类、代理抓取类、克隆壳与运营发布腿不收，xiaoheilian123/jianji-skills（视频剪辑）与 bulkgrid/bulkcrawl（Rust 爬虫）记线索按需重评；平台常驻小红书/公众号/抖音无新免登录读取工具。V2EX/Dev.to/Product Hunt 推荐流无合格新品，Reddit 公开 JSON 403。
 - 免费资源腿：freebie-radar collect 18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 25 条人工复核为新年帖/付费促销/抽奖噪声，台湾家宽落地为付费出售帖剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2027-01-01 — 每日榜单 10:45 轮整合
+- 02 新增本地离线转写小模型与许可证认来源（dkaraush/tinyasr：INT4 每语种约30–38MiB/75语言/流式+二遍，2026-12-29 GPL-3.0改Apache-2.0含模型但包仓库旧版仍标GPL，装前核实际来源那份；整包未装模型未下载，作者数字未复核）。
+- 08 新增长程 agent 框架与耐久队列选型账（bytedance/deer-flow MIT：harness非框架、网关管理员≈主机执行、工具审批默认关；hatchet-dev/hatchet MIT：Postgres一库做运行时+可观测，curl管道安装不执行；整包均未装）。
+- 筛除/已知：Trending 其余 agent-sprite-forge/mattpocock/skills/MinerU/firecrawl/raea/wet-pixels/picgrep/blood/blood-browser/orca 已处理或已知，KeygraphHQ/shannon 红队类、soxoj/maigret 用户名 OSINT、physicsdolphin/nv-uefi-unlocker 硬件解锁筛除，OpenBMB/MiniCPM-o 模型类按规矩跳过；HN Show 新帖无合格技能/服务器（Sgyal 本地 agent 含 curl 管道安装、Whodis 访客识别为付费线索）；Product Hunt 当日无技能/服务器可领新品（Factorai 为桌面监督工具线索）。
+
+## 2027-01-01 — 技能雷达 11:20 轮整合
+- 05 新增商品图分镜卖点核实（KrisWuli006/ecommerce-product-image-skill MIT 104星fork66：claim 与 verified_facts 精确匹配、假设不进提示词、简报 rendered=false、首图锚定与返工正向约束；整包未装）。
+- 01 新增档案证据纪律与在世隐私（starl3xx/ethical-genealogy-agent-kit MIT 97星fork6：原始页胜索引、虚线与不确定标记、查无须阳性对照、出生年未知按在世；整包未装）。
+- 08 新增桌面操控三层分流与数据出境表（KinGao294/voicedive 302星fork64 PolyForm Noncommercial：本地口令零模型、高危硬闸门仅亲口明说、记忆明文不写密码；整包未装，作者成本未复核）。
+- 筛除/线索：X 线无帖过互动门槛；HN points≥20 为许可证讨论与推文线索，V2EX/Dev.to/Product Hunt 无合格新品，Reddit 公开 JSON 403；GitHub 其余新仓中 bug bounty/红队、克隆壳、视频/3D/健康等垂直或已停方向不收，平台常驻小红书/公众号/抖音无新免登录读取工具。
+- 免费资源腿：freebie-radar collect 18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 26 条人工复核为抽奖/年度报告/付费模型额度/已知服务讨论。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
