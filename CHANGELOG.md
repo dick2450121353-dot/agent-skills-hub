@@ -822,3 +822,10 @@
 - 08 新增桌面操控三层分流与数据出境表（KinGao294/voicedive 302星fork64 PolyForm Noncommercial：本地口令零模型、高危硬闸门仅亲口明说、记忆明文不写密码；整包未装，作者成本未复核）。
 - 筛除/线索：X 线无帖过互动门槛；HN points≥20 为许可证讨论与推文线索，V2EX/Dev.to/Product Hunt 无合格新品，Reddit 公开 JSON 403；GitHub 其余新仓中 bug bounty/红队、克隆壳、视频/3D/健康等垂直或已停方向不收，平台常驻小红书/公众号/抖音无新免登录读取工具。
 - 免费资源腿：freebie-radar collect 18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 26 条人工复核为抽奖/年度报告/付费模型额度/已知服务讨论。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2027-01-01 — 技能雷达 17:20 轮整合
+- 02 新增抓取 HTML 先行、按需渲染与链接先收集（bulkgrid/bulkcrawl MIT 13星fork0：HTTP 先行 JS 才渲染、sitemap/llms.txt 种子与三限额、链接清洗前收集去重记父页深度、Markdown 带来源元数据；stealth/代理回退不采用，整包未装作者数字未复核）。
+- 01 新增授权范围与提交前验证门（Aldapratama17/bugbounty-skillpack MIT 59星fork20：授权三选一范围外不碰、付款/KYC/提交守卫、验证门过后才报告、自主轮换停等；payload 内容不吸收，整包未装）。
+- 06 新增真人 3D 头猜测清单明示与素材先检（f/face-3d-skill MIT 247星fork18：猜测逐项明示、拍摄单先检后做、下载先列单、反馈回原帧量；整包未装，视频叫停只作存档）。
+- 筛除/线索：X 线无帖过互动门槛（头部为会话/cookie 抓取类隔离）；GitHub 其余新仓为克隆壳、代理清单、刷机/游戏/学习路线图等垂直或已处理，free vps 无合格，平台常驻小红书/公众号/抖音无新免登录读取工具（运营/排版/发布腿）。HN points≥20 为许可证讨论与 3D 打印，V2EX/Dev.to/Product Hunt 无合格新品，Reddit 公开 JSON 403。
+- 免费资源腿：freebie-radar collect 18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知），新增 20 条人工复核为付费促销/抽奖/年度报告/交易噪声，RR.KG 为二级域名限时配额线索（站方刚封禁 AI 批量注册，未领取）。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
