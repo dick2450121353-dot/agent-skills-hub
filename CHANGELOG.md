@@ -1,3 +1,8 @@
+## 2027-01-02 — 技能雷达 17:20 轮整合
+- 05 新增社媒建议先用自家帖回测与钩子折叠线检查（PestoPost/claude-marketing-skills README 自述 MIT 91星fork21：40 篇门槛旧/新两段回测、审计带证据只先修前三、品牌档案一次写多技能共读）；06 新增程序化动画静帧先行五层升级（MarcelinoBudiman/make-disney-animation MIT 129星fork9）与互动叙事全状态可达性证明、单文件开放格式（Pominis/pominis AGPL-3.0 183星fork47，只借方法）。三仓整包未装、代码未运行，作者数字未复核，自写检查器 6/6 PASS。
+- 筛除/线索：X 线无结果过 scout 门槛（头部为会话抓取/付费 API 类隔离）；GitHub 近7天 10 组头部多为已处理仓，web scraping 仅代理清单，crawler 低星，free vps 无合格新服务，平台常驻小红书/公众号/抖音无新免登录读取工具（运营/排版/发布腿）。HN points 均低无合格，V2EX 最新为讨论/分享，Dev.to ai/webdev 无合格新帖，Product Hunt feed 无技能/服务器可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知，free-for-dev 403 降级），新增 21 条人工复核：付费 VPS 促销/账号交易/模型额度/资讯噪声剔除。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增。
+
 ## 2026-12-31 — 每日技能整理（23:44，保留 10 主技能，同类合并，备用不删）
 - 盘点：10 主技能齐全（01–10 + aux），本地 12 个技能目录（10 主 + account_claim_preflight + muse-self-guide）全映射 10 主；当天雷达/榜单方法已分轮入 01–09 并推送，audit_workspace.py PASS（0 errors，23 warnings 为既有膨胀/文档示例）；同名小节仅「来源补充」通用名，skills+README+aux 零邮箱/密钥形态、零 U+FFFD，占位符命中均为方法文本。
 - 补合并本地未入主技能三项：01 模型裁判不能给改稿放行（SlopBench 预印本，触发/作者数字未复核/膨胀警报/重评条件齐）；05 共享产品上下文地基（marketingskills 只借方法，SEO 与 GEO 分账、实验先写假设）；08 本地日志审计与独立复算（Left on README 只借方法，独立复算/盲区明示/日志过期/等价成本分账）。均保留触发条件、证据口径与已知坑，不删除功能。
