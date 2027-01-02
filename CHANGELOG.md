@@ -848,3 +848,15 @@
 - 08 新增外部技能嫁接审计（PerryLink/dsh-skill-graft Apache-2.0 18星fork0：入库静态审计、内容寻址快照、脚本 SHA-256 审批加执行前复核、最小环境变量；声明 credentials:read 宽权限，整包未装）。
 - 筛除/线索：X 线无帖过互动门槛（头部为付费 X API 技能与会话类隔离）；GitHub 其余新仓为克隆壳、代理清单、游戏/视频/学习路线图等垂直或已处理，free vps 无合格新服务，平台常驻小红书新仓协议逆向类隔离、公众号/抖音无新免登录读取工具。HN/V2EX/Dev.to/Product Hunt 搜索无合格新品，Reddit 公开线未新增。
 - 免费资源腿：freebie-radar collect 18 源 15 成功 3 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429 已知），新增 23 条人工复核为交易出收/付费促销/抽奖/资讯噪声，tz.kg 为已知二级域名服务动态。无新的免卡可领 VPS/云/一级域名，要卡清单无。free-for-dev/OpenRouter 无新增。
+
+## 2027-01-02 — 每日榜单 10:45 轮整合
+- 08 新增技能评测三层分账与依赖漏洞装前扫（NVIDIA/SkillEvaluator Apache-2.0：Tier1 结构安全离线/Tier2 重叠需 key/Tier3 带不带技能实跑，没跑 Tier3 不说有效，会下载第三方扫描器整包未装；google/osv-scanner Apache-2.0：lockfile 对 OSV.dev、许可证白名单、包名出境与 fix 跑脚本警告，整包未装）。
+- 05 新增动手前搜真实设计参照（Skope，PH 2027-01-01 #1：按界面类型搜成品、标注点手法、参照非组件库、禁批量复制，未连接 MCP）。
+- 筛除/已知：Trending 其余为已处理（mattpocock/firecrawl/wet-pixels/hatchet/graphify 等）、模型类跳过、红队/OSINT/UEFI 解锁/反检测筛除；HN Show 无合格新品；PH 其余为桌面 agent 工具无可领服务器/技能包。
+
+## 2027-01-02 — 技能雷达 11:20 轮整合
+- 07 新增免费 VPS 搭节点分工与无 systemd 守护（changrichu/muse-free-vps-vpn-node MIT 34星fork6：验证本人做、建机记四项、秘密服务器生成 chmod 600、守护脚本明说重启手动跑；整包未装）。
+- 06 新增口播剪辑预览静帧门与价格事实不编造（lutfur-rahman-build/ai-talking-head-reel-editor 免费版许可证 188星fork5：一次问齐、预览批准再渲染、字幕代码渲染、B-roll 自有优先；整包未装）。
+- 05 新增真实地点像素场景参照溯源与推断分账（DanisFabric/pixel-city-atlas MIT 99星fork15：地图照片参照写 credits、实证与想象分账、离线源文件交付；整包未装）。
+- 筛除/线索：X 线无帖过互动门槛（会话抓取/付费 API 类隔离）；GitHub 其余为代理清单/作业/运营排版发布腿，平台常驻小红书/公众号/抖音无新免登录读取工具。HN points≥20 为讨论/同步工具，V2EX 分享讨论，Dev.to/PH 无可领新品，Reddit 公开 JSON 403。
+- 免费资源腿：freebie-radar collect 18 源 14 成功 4 失败（DeepFlood 403/laozuo 410/LowEndSpirit 429/NodeSeek 403 已知，free-for-dev 403 降级），新增 22 条人工复核为抽奖/年度报告/付费促销/模型额度/资讯噪声。无新的免卡可领 VPS/云/一级域名，要卡清单无。OpenRouter 无新增。
